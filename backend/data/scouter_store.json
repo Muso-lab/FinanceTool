@@ -13707,7 +13707,7 @@
       "status": "APERTO",
       "created_at": "2026-11-19T08:01:44.133741+00:00",
       "last_live_price_usd": 28.59,
-      "last_monitored_at": "2026-12-01T04:09:58.021632+00:00",
+      "last_monitored_at": "2026-12-01T04:50:30.399467+00:00",
       "price_history": [
         {
           "ts": "2026-11-19T08:01:44.133741+00:00",
@@ -13858,6 +13858,12 @@
           "price_usd": 28.59,
           "pnl_pct": 16.69,
           "ai_score": 77
+        },
+        {
+          "ts": "2026-12-01T04:50:30.399467+00:00",
+          "price_usd": 28.59,
+          "pnl_pct": 16.69,
+          "ai_score": 77
         }
       ],
       "take_profit_pct": 80.0,
@@ -13879,7 +13885,7 @@
       "status": "APERTO",
       "created_at": "2026-11-19T08:01:44.148135+00:00",
       "last_live_price_usd": 6.73,
-      "last_monitored_at": "2026-12-01T04:09:58.021632+00:00",
+      "last_monitored_at": "2026-12-01T04:50:30.399467+00:00",
       "price_history": [
         {
           "ts": "2026-11-19T08:01:44.148135+00:00",
@@ -14030,6 +14036,12 @@
           "price_usd": 6.73,
           "pnl_pct": 5.16,
           "ai_score": 73
+        },
+        {
+          "ts": "2026-12-01T04:50:30.399467+00:00",
+          "price_usd": 6.73,
+          "pnl_pct": 5.16,
+          "ai_score": 73
         }
       ],
       "take_profit_pct": 80.0,
@@ -14050,7 +14062,7 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 54.27,
-      "last_monitored_at": "2026-12-01T04:09:58.021632+00:00",
+      "last_monitored_at": "2026-12-01T04:50:30.399467+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
@@ -14193,6 +14205,12 @@
           "price_usd": 54.27,
           "pnl_pct": 2.26,
           "ai_score": 76
+        },
+        {
+          "ts": "2026-12-01T04:50:30.399467+00:00",
+          "price_usd": 54.27,
+          "pnl_pct": 2.26,
+          "ai_score": 76
         }
       ],
       "initial_thesis": "1. Tesi Core: Rocket Lab Corporation (RKLB) tratta a -64.85% dal picco post-IPO; driver principale: Crescita Ricavi YoY +72.7% vs Prezzo Scontato (-64.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +72.7% con cassa di $4.61B e runway di 99.0 mesi (Net Cash $4.49B).",
@@ -14221,7 +14239,7 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 244.19,
-      "last_monitored_at": "2026-12-01T04:09:58.021632+00:00",
+      "last_monitored_at": "2026-12-01T04:50:30.399467+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
@@ -14262,6 +14280,12 @@
           "price_usd": 244.19,
           "pnl_pct": 3.71,
           "ai_score": 75
+        },
+        {
+          "ts": "2026-12-01T04:50:30.399467+00:00",
+          "price_usd": 244.19,
+          "pnl_pct": 3.71,
+          "ai_score": 75
         }
       ],
       "initial_thesis": "1. Tesi Core: Dave Inc. (DAVE) tratta a -52.05% dal picco post-IPO; driver principale: Crescita Ricavi YoY +31.2% vs Prezzo Scontato (-52.0% dal picco). 2. Sopravvivenza: Ricavi YoY a +31.2% con cassa di $334.1M e Cash Flow Positivo (Net Cash $65.3M).",
@@ -14289,7 +14313,7 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 95.97,
-      "last_monitored_at": "2026-12-01T04:09:58.021632+00:00",
+      "last_monitored_at": "2026-12-01T04:50:30.399467+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
@@ -14315,6 +14339,12 @@
         },
         {
           "ts": "2026-12-01T04:09:58.021632+00:00",
+          "price_usd": 95.97,
+          "pnl_pct": 1.71,
+          "ai_score": 77
+        },
+        {
+          "ts": "2026-12-01T04:50:30.399467+00:00",
           "price_usd": 95.97,
           "pnl_pct": 1.71,
           "ai_score": 77
@@ -14345,7 +14375,7 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 7.95,
-      "last_monitored_at": "2026-12-01T04:09:58.926243+00:00",
+      "last_monitored_at": "2026-12-01T04:50:30.399467+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
@@ -14353,6 +14383,12 @@
       "price_history": [
         {
           "ts": "2026-12-01T04:09:58.926243+00:00",
+          "price_usd": 7.95,
+          "pnl_pct": 0.0,
+          "ai_score": 79
+        },
+        {
+          "ts": "2026-12-01T04:50:30.399467+00:00",
           "price_usd": 7.95,
           "pnl_pct": 0.0,
           "ai_score": 79
@@ -16976,7 +17012,7 @@
       "errors": []
     }
   ],
-  "updated_at": "2026-12-01T04:09:59.326590+00:00",
+  "updated_at": "2026-12-01T04:50:31.452785+00:00",
   "autopilot_config": {
     "enabled": true,
     "background_monitor_enabled": false,
@@ -17007,6 +17043,17 @@
     "notify_telegram": true
   },
   "autopilot_logs": [
+    {
+      "id": "cf1caa55",
+      "ts": "2026-12-01T04:50:31.448467+00:00",
+      "action": "MONITOR_CHECK",
+      "ticker": "EMBC,TMDX,DAVE,RKLB,RDW,ASTS",
+      "summary": "Monitorate 6 posizioni aperte (6 quote aggiornate, 0 TP1 parziali, 0 chiusure).",
+      "details": {
+        "checked_count": 6,
+        "rescan_ai": false
+      }
+    },
     {
       "id": "ce7e7a41",
       "ts": "2026-12-01T04:09:58.936594+00:00",
