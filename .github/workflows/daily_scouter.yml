@@ -28,6 +28,8 @@ concurrency:
 jobs:
   run-scouter:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit_state.outputs.changed }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -85,6 +87,7 @@ jobs:
         run: rm -f backend/firebase-sa.json
 
       - name: Commit updated store & static snapshot back to repo
+        id: commit_state
         run: |
           git config user.name "scouter-autopilot-bot"
           git config user.email "scouter-bot@users.noreply.github.com"
@@ -93,8 +96,10 @@ jobs:
             git commit -m "chore(bot): daily scouter scan & autopilot state [skip ci]"
             git pull --rebase --autostash origin "${{ github.ref_name }}"
             git push origin "HEAD:${{ github.ref_name }}"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "No state changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Upload Scouter Results Artifact
@@ -107,7 +112,7 @@ jobs:
 
   deploy-pages:
     needs: run-scouter
-    if: success()
+    if: success() && needs.run-scouter.outputs.changed == 'true'
     permissions:
       contents: read
       pages: write

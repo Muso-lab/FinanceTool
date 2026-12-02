@@ -226,6 +226,10 @@ export default function AutoPilotPanel({
       auto_close_on_tp_sl: Boolean(formCfg.auto_close_on_tp_sl),
       auto_close_on_thesis_degrade: Boolean(formCfg.auto_close_on_thesis_degrade),
       thesis_degrade_min_score: Number(formCfg.thesis_degrade_min_score),
+      enable_dynamic_sizing: Boolean(formCfg.enable_dynamic_sizing),
+      max_positions_per_sector: Number(formCfg.max_positions_per_sector || 4),
+      enable_time_stop: Boolean(formCfg.enable_time_stop),
+      time_stop_days: Number(formCfg.time_stop_days || 60),
     });
   };
 
@@ -633,7 +637,11 @@ export default function AutoPilotPanel({
                 />
               </label>
               <label className="flex items-center justify-between gap-2 text-slate-300">
-                <span>Dynamic Position Sizing (scala con AI Score: 80+ &rarr; 1.4x, 90+ &rarr; 2.0x)</span>
+                <span>
+                  Dynamic Sizing (€{Math.round(Number(formCfg.default_ticket_eur || 80))} / €
+                  {Math.round(Number(formCfg.default_ticket_eur || 80) * Number(formCfg.dynamic_size_score_80_multiplier || 1.4375))} (80+) / €
+                  {Math.round(Number(formCfg.default_ticket_eur || 80) * Number(formCfg.dynamic_size_score_90_multiplier || 1.875))} (90+))
+                </span>
                 <input
                   type="checkbox"
                   checked={Boolean(formCfg.enable_dynamic_sizing)}

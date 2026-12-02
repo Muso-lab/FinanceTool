@@ -58,10 +58,10 @@ export default function HowItWorksBanner() {
               <div className="flex items-center gap-2 font-semibold text-cyan-300">
                 <span className="flex h-5 w-5 items-center justify-center rounded-full bg-cyan-500/20 text-[10px]">1</span>
                 <Filter className="h-4 w-4" />
-                <span>Screening Rigoroso</span>
+                <span>Radar &amp; Funnel</span>
               </div>
               <p className="mt-2 text-[11px] leading-relaxed text-slate-400">
-                Filtra aziende quotate negli ultimi <strong className="text-slate-200">6–24 mesi</strong> con calo post-IPO <strong className="text-slate-200">&ge; 15%</strong>. Verifica crescita ricavi YoY positiva, cassa sufficiente (<strong className="text-slate-200">runway &gt; 12 mesi</strong>) e assenza di debiti tossici.
+                Pre-filtra <strong className="text-slate-200">36 candidati/giorno</strong> (IPO Finnhub, Radar SEC live &amp; rotazione 7gg) con calo post-IPO <strong className="text-slate-200">&ge; 15%</strong>, ricavi YoY positivi, <strong className="text-slate-200">runway &gt; 12m</strong> e zero debiti tossici.
               </p>
             </div>
 
@@ -85,7 +85,7 @@ export default function HowItWorksBanner() {
                 <span>Dibattito 4 Agenti</span>
               </div>
               <p className="mt-2 text-[11px] leading-relaxed text-slate-400">
-                L'<strong className="text-emerald-400">Agente Bull</strong> cerca i catalizzatori. L'<strong className="text-rose-400">Agente Bear</strong> cerca diluizione e red flag. L'<strong className="text-amber-400">Auditor</strong> verifica i fatti e il <strong className="text-purple-300">Giudice</strong> sintetizza con lo score da 1 a 100.
+                I top 6 finalisti passano ai 4 agenti AI: <strong className="text-emerald-400">Bull</strong> (catalizzatori), <strong className="text-rose-400">Bear</strong> (diluizione/rischi), <strong className="text-amber-400">Auditor</strong> (contro-verifica) e <strong className="text-purple-300">Giudice</strong> (score 1–100).
               </p>
             </div>
 
@@ -97,7 +97,7 @@ export default function HowItWorksBanner() {
                 <span>Paper Auto-Pilot</span>
               </div>
               <p className="mt-2 text-[11px] leading-relaxed text-slate-400">
-                Se lo score è <strong className="text-emerald-400">&ge; 75</strong>, acquista quote frazionate sul budget virtuale (\$1.000). Gestisce uscite asimmetriche: <strong className="text-emerald-300">TP1 a +25%</strong> (vende il 50% e lascia correre a costo zero), <strong className="text-cyan-300">TP2 a +50%</strong> e <strong className="text-rose-400">Trailing Stop a -15%</strong>.
+                Con score <strong className="text-emerald-400">&ge; 75</strong> alloca ticket dinamici (<strong className="text-slate-200">€80 / €115 / €150</strong>, max 4/settore) dal budget €1.000: <strong className="text-emerald-300">TP1 +35%</strong> Free-Ride (50% + SL 0%), <strong className="text-cyan-300">TP2 +80%</strong>, <strong className="text-amber-300">Trailing -15%</strong>, <strong className="text-rose-400">SL -30%</strong> &amp; Time-Stop 60gg.
               </p>
             </div>
 
@@ -109,7 +109,7 @@ export default function HowItWorksBanner() {
                 <span>Telegram & Cloud</span>
               </div>
               <p className="mt-2 text-[11px] leading-relaxed text-slate-400">
-                Gira su <strong className="text-slate-200">GitHub Actions a PC spento</strong>. Notifica su Telegram in tempo reale ogni nuovo acquisto e ogni uscita TP/SL, aggiornando la dashboard online e tenendo traccia del P&L e delle revenue.
+                Gira su <strong className="text-slate-200">GitHub Actions a PC spento</strong>. Notifica su Telegram briefing mattutino, nuovi ordini e uscite TP/SL, aggiornando la dashboard online con equity e P&amp;L.
               </p>
             </div>
           </div>
@@ -119,12 +119,12 @@ export default function HowItWorksBanner() {
             <div className="flex items-center gap-2 text-slate-300">
               <ShieldAlert className="h-4 w-4 text-amber-400 shrink-0" />
               <span>
-                <strong>Perché max 10 ordini al mese?</strong> Disciplina di portafoglio: evita l'over-trading su titoli rischiosi e concentra il budget (\$1.000) solo sulle asimmetrie a più alta convinzione.
+                <strong>Perché max 10 ordini al mese?</strong> Disciplina di portafoglio: evita l'over-trading su titoli rischiosi e concentra il budget (€1.000) solo sulle asimmetrie a più alta convinzione.
               </span>
             </div>
             <div className="flex items-center gap-2 text-slate-400">
               <TrendingUp className="h-4 w-4 text-emerald-400 shrink-0" />
-              <span><strong>TP1 "Free Ride":</strong> a +25% si incassa il capitale investito; il resto corre a rischio zero.</span>
+              <span><strong>TP1 "Free Ride":</strong> a +35% si vende metà quota e si sposta lo SL a 0%; il resto corre a rischio zero.</span>
             </div>
           </div>
         </div>

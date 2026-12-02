@@ -254,13 +254,14 @@ def test_journal_crud_and_monthly_limit_enforcement(tmp_path: Path, monkeypatch)
     monkeypatch.setattr(api, "storage", temp_store)
 
     client = TestClient(api.app)
+    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     created_ids = []
     for i in range(10):
         resp = client.post(
             "/api/journal",
             json={
                 "ticker": "RDW",
-                "order_date": "2026-11-19",
+                "order_date": today_str,
                 "amount_eur": 35.0,
                 "entry_price_usd": 10.0,
                 "broker": "Trading 212",
@@ -278,7 +279,7 @@ def test_journal_crud_and_monthly_limit_enforcement(tmp_path: Path, monkeypatch)
         "/api/journal",
         json={
             "ticker": "RDW",
-            "order_date": "2026-11-19",
+            "order_date": today_str,
             "amount_eur": 35.0,
             "entry_price_usd": 10.0,
             "broker": "Trading 212",
@@ -603,6 +604,7 @@ def test_virtual_budget_tp1_free_ride_and_trailing_stop(tmp_path: Path) -> None:
         {
             "virtual_budget_eur": 60.0,
             "default_ticket_eur": 40.0,
+            "enable_dynamic_sizing": False,
             "enable_partial_tp1": True,
             "tp1_pct": 35.0,
             "tp1_sell_ratio_pct": 50.0,
@@ -974,6 +976,33 @@ def test_gemini_503_retry_uses_time_module_without_nameerror(monkeypatch) -> Non
     res = scouter_pipeline._call_gemini_agent(_FakeClient(), "sys", {"a": 1}, "gemini-3.8-flash")
     assert res == {"ok": True}
     assert slept == [2]
+
+
+def test_api_autopilot_config_persists_advanced_balanced_fields(monkeypatch, tmp_path: Path) -> None:
+    """Verify PUT /api/autopilot/config accepts and persists Balanced Dynamic Sizing & Sector Cap fields."""
+    store = ScouterStorage(store_path=tmp_path / "api_balanced.json")
+    monkeypatch.setattr(api, "storage", store)
+    client = TestClient(api.app)
+
+    payload = {
+        "default_ticket_eur": 80.0,
+        "enable_dynamic_sizing": True,
+        "dynamic_size_score_80_multiplier": 1.4375,
+        "dynamic_size_score_90_multiplier": 1.875,
+        "max_positions_per_sector": 4,
+        "enable_time_stop": True,
+        "time_stop_days": 60,
+    }
+    resp = client.put("/api/autopilot/config", json=payload)
+    assert resp.status_code == 200
+    cfg = resp.json()["config"]
+    assert cfg["default_ticket_eur"] == 80.0
+    assert cfg["enable_dynamic_sizing"] is True
+    assert cfg["dynamic_size_score_80_multiplier"] == 1.4375
+    assert cfg["dynamic_size_score_90_multiplier"] == 1.875
+    assert cfg["max_positions_per_sector"] == 4
+    assert cfg["time_stop_days"] == 60
+
 
 
 

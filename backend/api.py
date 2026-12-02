@@ -69,7 +69,8 @@ app.add_middleware(
 
 class PipelineRunRequest(BaseModel):
     tickers: list[str] | None = None
-    max_candidates: int = Field(default=8, ge=1, le=25)
+    max_candidates: int = Field(default=36, ge=1, le=50)
+    max_deep_analyze: int = Field(default=6, ge=1, le=20)
     notify: bool = False
     auto_register: bool = False
     auto_monitor: bool = False
@@ -137,6 +138,13 @@ class AutopilotConfigUpdate(BaseModel):
     thesis_degrade_min_score: int | None = Field(default=None, ge=1, le=99)
     thesis_degrade_drop_pts: int | None = Field(default=None, ge=5, le=80)
     notify_telegram: bool | None = None
+    enable_dynamic_sizing: bool | None = None
+    dynamic_size_score_80_multiplier: float | None = Field(default=None, ge=1.0, le=5.0)
+    dynamic_size_score_90_multiplier: float | None = Field(default=None, ge=1.0, le=5.0)
+    max_positions_per_sector: int | None = Field(default=None, ge=1, le=10)
+    enable_time_stop: bool | None = None
+    time_stop_days: int | None = Field(default=None, ge=15, le=365)
+    time_stop_max_pnl_pct: float | None = Field(default=None, ge=1.0, le=50.0)
 
 
 class MonitorRunRequest(BaseModel):
@@ -209,6 +217,7 @@ def trigger_pipeline(body: PipelineRunRequest) -> dict[str, Any]:
         return run_daily_pipeline(
             tickers=body.tickers,
             max_candidates=body.max_candidates,
+            max_deep_analyze=body.max_deep_analyze,
             notify=body.notify,
             auto_register=body.auto_register,
             auto_monitor=body.auto_monitor,

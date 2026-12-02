@@ -68,6 +68,7 @@ export default function OpportunityFeed({
   opportunities,
   journalSummary,
   orders = [],
+  autopilotConfig = {},
   onSelectTicker,
   onQuickLogOrder,
   onGoToJournal,
@@ -75,12 +76,21 @@ export default function OpportunityFeed({
 }) {
   const [minScoreFilter, setMinScoreFilter] = useState(0);
   const [tagFilter, setTagFilter] = useState("ALL");
+  const [sortBy, setSortBy] = useState("score");
   const [searchQuery, setSearchQuery] = useState("");
 
   const openOrders = useMemo(
     () => orders.filter((o) => (o.status || "APERTO") === "APERTO"),
     [orders]
   );
+
+  const oppByTicker = useMemo(() => {
+    const map = {};
+    opportunities.forEach((o) => {
+      if (o.ticker) map[o.ticker.toUpperCase()] = o;
+    });
+    return map;
+  }, [opportunities]);
 
   const availableTags = useMemo(() => {
     const set = new Set();
@@ -89,7 +99,7 @@ export default function OpportunityFeed({
   }, [opportunities]);
 
   const filtered = useMemo(() => {
-    return opportunities.filter((item) => {
+    const list = opportunities.filter((item) => {
       if ((item.asymmetry_score || 0) < minScoreFilter) return false;
       if (tagFilter !== "ALL" && !(item.signal_tags || []).includes(tagFilter)) return false;
       if (searchQuery.trim()) {
@@ -103,7 +113,19 @@ export default function OpportunityFeed({
       }
       return true;
     });
-  }, [opportunities, minScoreFilter, tagFilter, searchQuery]);
+
+    return [...list].sort((a, b) => {
+      if (sortBy === "recent") {
+        return (b.analyzed_at || "").localeCompare(a.analyzed_at || "");
+      }
+      if (sortBy === "drawdown") {
+        const ddA = a.quant_metrics?.post_ipo_drawdown_pct ?? 0;
+        const ddB = b.quant_metrics?.post_ipo_drawdown_pct ?? 0;
+        return ddA - ddB; // more negative drawdown first
+      }
+      return (b.asymmetry_score || 0) - (a.asymmetry_score || 0);
+    });
+  }, [opportunities, minScoreFilter, tagFilter, sortBy, searchQuery]);
 
   const topDaily = useMemo(
     () => opportunities.filter((o) => (o.asymmetry_score || 0) >= 55).slice(0, 5),
@@ -168,118 +190,162 @@ export default function OpportunityFeed({
             <Clock className="h-4 w-4 text-indigo-400" />
           </div>
           <div className="mt-2 text-xs leading-relaxed text-slate-300">
-            Micro-ticket <span className="font-mono-num font-semibold text-emerald-300">€25–€50</span> frazionati · Orizzonte lento 12–24m
+            {(() => {
+              const baseT = Math.round(Number(autopilotConfig?.default_ticket_eur || 80));
+              const maxT = autopilotConfig?.enable_dynamic_sizing
+                ? Math.round(baseT * Number(autopilotConfig?.dynamic_size_score_90_multiplier || 1.875))
+                : baseT;
+              const maxSec = Number(autopilotConfig?.max_positions_per_sector || 4);
+              return (
+                <>
+                  Ticket <span className="font-mono-num font-semibold text-emerald-300">€{baseT}–€{maxT}</span>{" "}
+                  {autopilotConfig?.enable_dynamic_sizing ? "(Dynamic)" : ""} · Max {maxSec}/settore
+                </>
+              );
+            })()}
           </div>
         </div>
       </section>
 
       {/* Portafoglio Attivo (Paper Trading Auto-Pilot) */}
-      {openOrders.length > 0 && (
-        <section className="rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-slate-900/95 via-slate-900/70 to-slate-950 p-4 sm:p-5 shadow-lg shadow-emerald-950/15">
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between border-b border-slate-800/80 pb-3.5">
-            <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 text-emerald-400">
-                <Briefcase className="h-4 w-4" />
-              </div>
-              <div>
-                <div className="flex items-center gap-2">
-                  <h3 className="text-sm font-bold text-slate-100">Il Tuo Portafoglio Attivo</h3>
-                  <span className="rounded-full border border-emerald-500/40 bg-emerald-500/15 px-2 py-0.5 text-[10px] font-semibold text-emerald-300">
-                    {openOrders.length} {openOrders.length === 1 ? "posizione aperta" : "posizioni aperte"}
-                  </span>
-                  <span className="rounded-full border border-cyan-500/40 bg-cyan-500/15 px-2 py-0.5 text-[10px] font-semibold text-cyan-300">
-                    Paper Auto-Pilot
-                  </span>
+      {openOrders.length > 0 && (() => {
+        const vBudget = Number(journalSummary?.virtual_budget_eur ?? 1000);
+        const pInvested = Number(journalSummary?.paper_invested_eur ?? 0);
+        const pCash = Number(journalSummary?.paper_cash_available_eur ?? vBudget);
+        const deployedPct = vBudget > 0 ? Math.min(100, Math.round((pInvested / vBudget) * 100)) : 0;
+
+        return (
+          <section className="rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-slate-900/95 via-slate-900/70 to-slate-950 p-4 sm:p-5 shadow-lg shadow-emerald-950/15">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-b border-slate-800/80 pb-3.5">
+              <div className="flex items-center gap-2.5">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 text-emerald-400">
+                  <Briefcase className="h-4 w-4" />
                 </div>
-                <p className="text-xs text-slate-400">Monitoraggio prezzi in tempo reale con exit strategy asimmetrica</p>
-              </div>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs">
-              <div>
-                <span className="text-slate-400">Equity: </span>
-                <span className="font-mono-num font-bold text-slate-100">€{(journalSummary?.paper_total_equity_eur ?? 1000).toFixed(2)}</span>
-              </div>
-              <div>
-                <span className="text-slate-400">P&L Totale: </span>
-                <span className={`font-mono-num font-bold ${(journalSummary?.total_pnl_pct ?? 0) >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                  {(journalSummary?.total_pnl_pct ?? 0) >= 0 ? "+" : ""}{(journalSummary?.total_pnl_pct ?? 0).toFixed(2)}% (€{((journalSummary?.total_pnl_eur ?? 0) >= 0 ? "+" : "")}{(journalSummary?.total_pnl_eur ?? 0).toFixed(2)})
-                </span>
-              </div>
-              {onGoToJournal && (
-                <button
-                  type="button"
-                  onClick={onGoToJournal}
-                  className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-xs font-medium text-slate-200 hover:border-slate-600 hover:text-white transition"
-                >
-                  Dettagli Diario <ChevronRight className="h-3.5 w-3.5 text-cyan-400" />
-                </button>
-              )}
-            </div>
-          </div>
-
-          {/* Griglia delle posizioni aperte */}
-          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {openOrders.map((ord) => {
-              const pnl = ord.pnl_pct ?? 0;
-              const isProfit = pnl >= 0;
-              const entry = ord.entry_price_usd ? `$${ord.entry_price_usd.toFixed(2)}` : "N/D";
-              const current = ord.latest_price_usd ? `$${ord.latest_price_usd.toFixed(2)}` : entry;
-              const tp1Target = ord.take_profit_pct ? ord.take_profit_pct : 25;
-              const progressTp1 = Math.max(0, Math.min(100, Math.round((pnl / tp1Target) * 100)));
-
-              return (
-                <div
-                  key={ord.id}
-                  className="rounded-xl border border-slate-800/90 bg-slate-900/60 p-3.5 hover:border-slate-700 transition"
-                >
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2">
-                      <span className="font-mono-num text-sm font-bold text-white">{ord.ticker}</span>
-                      <span className="rounded bg-slate-800 px-1.5 py-0.5 text-[10px] text-slate-300">
-                        €{(ord.current_value_eur ?? ord.amount_eur ?? 35).toFixed(2)}
-                      </span>
-                    </div>
-                    <span
-                      className={`rounded-full px-2 py-0.5 font-mono-num text-[11px] font-bold ${
-                        isProfit
-                          ? "border border-emerald-500/40 bg-emerald-500/15 text-emerald-300"
-                          : "border border-rose-500/40 bg-rose-500/15 text-rose-300"
-                      }`}
-                    >
-                      {isProfit ? "+" : ""}{pnl.toFixed(2)}%
+                <div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h3 className="text-sm font-bold text-slate-100">Il Tuo Portafoglio Attivo</h3>
+                    <span className="rounded-full border border-emerald-500/40 bg-emerald-500/15 px-2 py-0.5 text-[10px] font-semibold text-emerald-300">
+                      {openOrders.length} {openOrders.length === 1 ? "posizione aperta" : "posizioni aperte"}
+                    </span>
+                    <span className="rounded-full border border-cyan-500/40 bg-cyan-500/15 px-2 py-0.5 text-[10px] font-semibold text-cyan-300">
+                      Impiego: {deployedPct}% (€{pInvested.toFixed(0)} / €{vBudget.toFixed(0)})
                     </span>
                   </div>
-
-                  <div className="mt-2.5 flex items-center justify-between text-[11px] text-slate-400">
-                    <span>Ingresso: <strong className="text-slate-200">{entry}</strong></span>
-                    <span>Prezzo Live: <strong className="text-slate-200">{current}</strong></span>
-                  </div>
-
-                  {/* Barra di avanzamento verso TP1 */}
-                  <div className="mt-3">
-                    <div className="flex items-center justify-between text-[10px] text-slate-400 mb-1">
-                      <span>Avanzamento TP1 (+{tp1Target}%)</span>
-                      <span className="font-mono-num font-semibold text-emerald-400">{progressTp1}%</span>
+                  <div className="mt-1 flex items-center gap-2 text-xs text-slate-400">
+                    <span>Cassa libera: <strong className="font-mono-num text-slate-200">€{pCash.toFixed(2)}</strong></span>
+                    <div className="hidden sm:block h-1.5 w-28 rounded-full bg-slate-800 overflow-hidden">
+                      <div className="h-full bg-cyan-400 rounded-full" style={{ width: `${deployedPct}%` }} />
                     </div>
-                    <div className="h-1.5 w-full rounded-full bg-slate-800 overflow-hidden">
-                      <div
-                        className="h-full bg-gradient-to-r from-emerald-500 to-cyan-400 rounded-full transition-all duration-500"
-                        style={{ width: `${progressTp1}%` }}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="mt-2.5 flex items-center justify-between text-[10px] text-slate-500 border-t border-slate-800/60 pt-2">
-                    <span>SL: {ord.stop_loss_pct ? `${ord.stop_loss_pct}%` : "-20%"}</span>
-                    <span className="text-slate-400">{ord.broker || "Trading 212 (Paper)"}</span>
                   </div>
                 </div>
-              );
-            })}
-          </div>
-        </section>
-      )}
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs">
+                <div>
+                  <span className="text-slate-400">Equity: </span>
+                  <span className="font-mono-num font-bold text-slate-100">€{(journalSummary?.paper_total_equity_eur ?? 1000).toFixed(2)}</span>
+                </div>
+                <div>
+                  <span className="text-slate-400">P&L Aperto: </span>
+                  <span className={`font-mono-num font-bold ${(journalSummary?.total_pnl_pct ?? 0) >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
+                    {(journalSummary?.total_pnl_pct ?? 0) >= 0 ? "+" : ""}{(journalSummary?.total_pnl_pct ?? 0).toFixed(2)}% (€{((journalSummary?.total_pnl_eur ?? 0) >= 0 ? "+" : "")}{(journalSummary?.total_pnl_eur ?? 0).toFixed(2)})
+                  </span>
+                </div>
+                {onGoToJournal && (
+                  <button
+                    type="button"
+                    onClick={onGoToJournal}
+                    className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-xs font-medium text-slate-200 hover:border-slate-600 hover:text-white transition"
+                  >
+                    Dettagli Diario <ChevronRight className="h-3.5 w-3.5 text-cyan-400" />
+                  </button>
+                )}
+              </div>
+            </div>
+
+            {/* Griglia delle posizioni aperte */}
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {openOrders.map((ord) => {
+                const pnl = ord.pnl_pct ?? 0;
+                const isProfit = pnl >= 0;
+                const entry = ord.entry_price_usd ? `$${ord.entry_price_usd.toFixed(2)}` : "N/D";
+                const current = ord.latest_price_usd ? `$${ord.latest_price_usd.toFixed(2)}` : entry;
+                const tp1Pct = Number(autopilotConfig?.tp1_pct || 35);
+                const tp2Pct = Number(ord.take_profit_pct || autopilotConfig?.take_profit_pct || 80);
+                const activeTarget = ord.tp1_executed ? tp2Pct : tp1Pct;
+                const progressTarget = Math.max(0, Math.min(100, Math.round((pnl / activeTarget) * 100)));
+                const matchingOpp = oppByTicker[(ord.ticker || "").toUpperCase()];
+
+                return (
+                  <div
+                    key={ord.id}
+                    onClick={() => matchingOpp && onSelectTicker && onSelectTicker(matchingOpp)}
+                    role={matchingOpp ? "button" : undefined}
+                    tabIndex={matchingOpp ? 0 : undefined}
+                    onKeyDown={(e) => {
+                      if (matchingOpp && onSelectTicker && (e.key === "Enter" || e.key === " ")) {
+                        e.preventDefault();
+                        onSelectTicker(matchingOpp);
+                      }
+                    }}
+                    title={matchingOpp ? `Apri dibattito AI e documenti SEC per ${ord.ticker}` : undefined}
+                    className={`rounded-xl border border-slate-800/90 bg-slate-900/60 p-3.5 transition ${
+                      matchingOpp ? "cursor-pointer hover:border-emerald-500/50 hover:bg-slate-900/90" : "hover:border-slate-700"
+                    }`}
+                  >
+                    <div className="flex items-center justify-between">
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono-num text-sm font-bold text-white">{ord.ticker}</span>
+                        <span className="rounded bg-slate-800 px-1.5 py-0.5 text-[10px] text-slate-300">
+                          €{(ord.current_value_eur ?? ord.amount_eur ?? 80).toFixed(2)}
+                        </span>
+                        {ord.tp1_executed && (
+                          <span className="rounded bg-emerald-500/15 border border-emerald-500/30 px-1.5 py-0.5 text-[9px] font-semibold text-emerald-300">
+                            Free-Ride
+                          </span>
+                        )}
+                      </div>
+                      <span
+                        className={`rounded-full px-2 py-0.5 font-mono-num text-[11px] font-bold ${
+                          isProfit
+                            ? "border border-emerald-500/40 bg-emerald-500/15 text-emerald-300"
+                            : "border border-rose-500/40 bg-rose-500/15 text-rose-300"
+                        }`}
+                      >
+                        {isProfit ? "+" : ""}{pnl.toFixed(2)}%
+                      </span>
+                    </div>
+
+                    <div className="mt-2.5 flex items-center justify-between text-[11px] text-slate-400">
+                      <span>Ingresso: <strong className="text-slate-200">{entry}</strong></span>
+                      <span>Prezzo Live: <strong className="text-slate-200">{current}</strong></span>
+                    </div>
+
+                    {/* Barra di avanzamento verso TP1 / TP2 */}
+                    <div className="mt-3">
+                      <div className="flex items-center justify-between text-[10px] text-slate-400 mb-1">
+                        <span>{ord.tp1_executed ? `Free-Ride → TP2 (+${tp2Pct}%)` : `Avanzamento TP1 (+${tp1Pct}%)`}</span>
+                        <span className="font-mono-num font-semibold text-emerald-400">{progressTarget}%</span>
+                      </div>
+                      <div className="h-1.5 w-full rounded-full bg-slate-800 overflow-hidden">
+                        <div
+                          className="h-full bg-gradient-to-r from-emerald-500 to-cyan-400 rounded-full transition-all duration-500"
+                          style={{ width: `${progressTarget}%` }}
+                        />
+                      </div>
+                    </div>
+
+                    <div className="mt-2.5 flex items-center justify-between text-[10px] text-slate-500 border-t border-slate-800/60 pt-2">
+                      <span>SL: {ord.stop_loss_pct !== undefined && ord.stop_loss_pct !== null ? `${ord.stop_loss_pct}%` : "-30%"}</span>
+                      <span className="text-slate-400">{matchingOpp ? "Apri scheda AI →" : (ord.broker || "Trading 212 (Paper)")}</span>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })()}
 
       {/* Top 3-5 Daily Opportunities Highlight Strip */}
       {topDaily.length > 0 && (
@@ -388,6 +454,17 @@ export default function OpportunityFeed({
                 {t === "ALL" ? "Tutti i Segnali" : t}
               </option>
             ))}
+          </select>
+
+          <select
+            value={sortBy}
+            onChange={(e) => setSortBy(e.target.value)}
+            aria-label="Ordina opportunità"
+            className="rounded-lg border border-slate-800 bg-slate-900 px-2.5 py-1 text-xs text-slate-200 focus:border-emerald-500 focus:outline-none"
+          >
+            <option value="score">Ordina: Asymmetry Score</option>
+            <option value="recent">Ordina: Più Recenti</option>
+            <option value="drawdown">Ordina: Drawdown Post-IPO</option>
           </select>
         </div>
 

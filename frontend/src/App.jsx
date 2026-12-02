@@ -272,6 +272,7 @@ export default function App() {
             opportunities={opportunities}
             journalSummary={journalData.summary}
             orders={journalData.orders || []}
+            autopilotConfig={autopilotData?.config || {}}
             onSelectTicker={(opp) => setSelectedOpportunity(opp)}
             onQuickLogOrder={handleQuickLogOrder}
             onGoToJournal={() => setActiveTab("journal")}
