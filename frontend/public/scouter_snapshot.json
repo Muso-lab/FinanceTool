@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T12:01:22.342017+00:00",
+  "generated_at": "2026-12-02T12:33:44.495229+00:00",
   "health": {
     "status": "ok",
     "storage_mode": "local_json",
-    "gemini_configured": true,
+    "gemini_configured": false,
     "alert_threshold": 75,
     "monthly_micro_order_limit": 10,
     "static_readonly": true
@@ -18163,7 +18163,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 8.105,
-        "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+        "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -18183,6 +18183,12 @@
           },
           {
             "ts": "2026-12-02T12:01:21.493703+00:00",
+            "price_usd": 8.105,
+            "pnl_pct": 1.95,
+            "ai_score": 79
+          },
+          {
+            "ts": "2026-12-02T12:33:43.310044+00:00",
             "price_usd": 8.105,
             "pnl_pct": 1.95,
             "ai_score": 79
@@ -18222,7 +18228,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 96.66,
-        "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+        "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -18263,6 +18269,12 @@
             "price_usd": 96.66,
             "pnl_pct": 2.44,
             "ai_score": 77
+          },
+          {
+            "ts": "2026-12-02T12:33:43.310044+00:00",
+            "price_usd": 96.66,
+            "pnl_pct": 2.44,
+            "ai_score": 77
           }
         ],
         "initial_thesis": "TransMedics rivoluziona i trapianti d'organo con la piattaforma proprietaria OCS, registrando una crescita esponenziale dei ricavi (+41,1% YoY a $727,6M). Generazione di cassa pienamente positiva con $112,4M di OCF, FCF a $21,9M e $493M di liquidità che azzerano il burn rate e garantiscono autonomia a lungo termine.",
@@ -18299,7 +18311,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 247.88,
-        "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+        "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -18352,6 +18364,12 @@
             "price_usd": 247.88,
             "pnl_pct": 5.27,
             "ai_score": 75
+          },
+          {
+            "ts": "2026-12-02T12:33:43.310044+00:00",
+            "price_usd": 247.88,
+            "pnl_pct": 5.27,
+            "ai_score": 75
           }
         ],
         "initial_thesis": "1. Tesi Core: Dave Inc. (DAVE) tratta a -52.05% dal picco post-IPO; driver principale: Crescita Ricavi YoY +31.2% vs Prezzo Scontato (-52.0% dal picco). 2. Sopravvivenza: Ricavi YoY a +31.2% con cassa di $334.1M e Cash Flow Positivo (Net Cash $65.3M).",
@@ -18383,7 +18401,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 58.19,
-        "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+        "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -18538,6 +18556,12 @@
             "price_usd": 58.19,
             "pnl_pct": 9.65,
             "ai_score": 76
+          },
+          {
+            "ts": "2026-12-02T12:33:43.310044+00:00",
+            "price_usd": 58.19,
+            "pnl_pct": 9.65,
+            "ai_score": 76
           }
         ],
         "initial_thesis": "1. Tesi Core: Rocket Lab Corporation (RKLB) tratta a -64.85% dal picco post-IPO; driver principale: Crescita Ricavi YoY +72.7% vs Prezzo Scontato (-64.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +72.7% con cassa di $4.61B e runway di 99.0 mesi (Net Cash $4.49B).",
@@ -18574,7 +18598,7 @@
         "status": "APERTO",
         "created_at": "2026-11-19T08:01:44.148135+00:00",
         "last_live_price_usd": 7.06,
-        "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+        "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
         "price_history": [
           {
             "ts": "2026-11-19T08:01:44.148135+00:00",
@@ -18737,6 +18761,12 @@
             "price_usd": 7.06,
             "pnl_pct": 10.31,
             "ai_score": 73
+          },
+          {
+            "ts": "2026-12-02T12:33:43.310044+00:00",
+            "price_usd": 7.06,
+            "pnl_pct": 10.31,
+            "ai_score": 73
           }
         ],
         "take_profit_pct": 80.0,
@@ -18772,7 +18802,7 @@
         "status": "APERTO",
         "created_at": "2026-11-19T08:01:44.133741+00:00",
         "last_live_price_usd": 29.55,
-        "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+        "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
         "price_history": [
           {
             "ts": "2026-11-19T08:01:44.133741+00:00",
@@ -18935,6 +18965,12 @@
             "price_usd": 29.55,
             "pnl_pct": 20.61,
             "ai_score": 77
+          },
+          {
+            "ts": "2026-12-02T12:33:43.310044+00:00",
+            "price_usd": 29.55,
+            "pnl_pct": 20.61,
+            "ai_score": 77
           }
         ],
         "take_profit_pct": 80.0,
@@ -19025,6 +19061,17 @@
       "time_stop_max_pnl_pct": 10.0
     },
     "logs": [
+      {
+        "id": "1d8b0c50",
+        "ts": "2026-12-02T12:33:44.438091+00:00",
+        "action": "MONITOR_CHECK",
+        "ticker": "EMBC,TMDX,DAVE,RKLB,RDW,ASTS",
+        "summary": "Monitorate 6 posizioni aperte (6 quote aggiornate, 0 TP1 parziali, 0 chiusure).",
+        "details": {
+          "checked_count": 6,
+          "rescan_ai": false
+        }
+      },
       {
         "id": "0e093ead",
         "ts": "2026-12-02T12:01:22.284335+00:00",
@@ -19511,21 +19558,9 @@
           "checked_count": 3,
           "rescan_ai": false
         }
-      },
-      {
-        "id": "3d41dd95",
-        "ts": "2026-11-19T09:23:22.128408+00:00",
-        "action": "AUTO_REGISTER",
-        "ticker": "RKLB",
-        "summary": "Auto-registrato micro-ordine PAPER_AUTO €35.00 su RKLB @ $53.07 (Score 76/100, Audit 92%).",
-        "details": {
-          "order_id": "a72844b3",
-          "score": 76,
-          "price_usd": 53.07
-        }
       }
     ],
-    "last_monitor_at": "2026-12-02T12:01:22.226217+00:00",
+    "last_monitor_at": "2026-12-02T12:33:44.438091+00:00",
     "journal": {
       "orders": [
         {
@@ -19547,7 +19582,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 8.105,
-          "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+          "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -19567,6 +19602,12 @@
             },
             {
               "ts": "2026-12-02T12:01:21.493703+00:00",
+              "price_usd": 8.105,
+              "pnl_pct": 1.95,
+              "ai_score": 79
+            },
+            {
+              "ts": "2026-12-02T12:33:43.310044+00:00",
               "price_usd": 8.105,
               "pnl_pct": 1.95,
               "ai_score": 79
@@ -19606,7 +19647,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 96.66,
-          "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+          "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -19647,6 +19688,12 @@
               "price_usd": 96.66,
               "pnl_pct": 2.44,
               "ai_score": 77
+            },
+            {
+              "ts": "2026-12-02T12:33:43.310044+00:00",
+              "price_usd": 96.66,
+              "pnl_pct": 2.44,
+              "ai_score": 77
             }
           ],
           "initial_thesis": "TransMedics rivoluziona i trapianti d'organo con la piattaforma proprietaria OCS, registrando una crescita esponenziale dei ricavi (+41,1% YoY a $727,6M). Generazione di cassa pienamente positiva con $112,4M di OCF, FCF a $21,9M e $493M di liquidità che azzerano il burn rate e garantiscono autonomia a lungo termine.",
@@ -19683,7 +19730,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 247.88,
-          "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+          "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -19736,6 +19783,12 @@
               "price_usd": 247.88,
               "pnl_pct": 5.27,
               "ai_score": 75
+            },
+            {
+              "ts": "2026-12-02T12:33:43.310044+00:00",
+              "price_usd": 247.88,
+              "pnl_pct": 5.27,
+              "ai_score": 75
             }
           ],
           "initial_thesis": "1. Tesi Core: Dave Inc. (DAVE) tratta a -52.05% dal picco post-IPO; driver principale: Crescita Ricavi YoY +31.2% vs Prezzo Scontato (-52.0% dal picco). 2. Sopravvivenza: Ricavi YoY a +31.2% con cassa di $334.1M e Cash Flow Positivo (Net Cash $65.3M).",
@@ -19767,7 +19820,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 58.19,
-          "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+          "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -19922,6 +19975,12 @@
               "price_usd": 58.19,
               "pnl_pct": 9.65,
               "ai_score": 76
+            },
+            {
+              "ts": "2026-12-02T12:33:43.310044+00:00",
+              "price_usd": 58.19,
+              "pnl_pct": 9.65,
+              "ai_score": 76
             }
           ],
           "initial_thesis": "1. Tesi Core: Rocket Lab Corporation (RKLB) tratta a -64.85% dal picco post-IPO; driver principale: Crescita Ricavi YoY +72.7% vs Prezzo Scontato (-64.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +72.7% con cassa di $4.61B e runway di 99.0 mesi (Net Cash $4.49B).",
@@ -19958,7 +20017,7 @@
           "status": "APERTO",
           "created_at": "2026-11-19T08:01:44.148135+00:00",
           "last_live_price_usd": 7.06,
-          "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+          "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
           "price_history": [
             {
               "ts": "2026-11-19T08:01:44.148135+00:00",
@@ -20121,6 +20180,12 @@
               "price_usd": 7.06,
               "pnl_pct": 10.31,
               "ai_score": 73
+            },
+            {
+              "ts": "2026-12-02T12:33:43.310044+00:00",
+              "price_usd": 7.06,
+              "pnl_pct": 10.31,
+              "ai_score": 73
             }
           ],
           "take_profit_pct": 80.0,
@@ -20156,7 +20221,7 @@
           "status": "APERTO",
           "created_at": "2026-11-19T08:01:44.133741+00:00",
           "last_live_price_usd": 29.55,
-          "last_monitored_at": "2026-12-02T12:01:21.493703+00:00",
+          "last_monitored_at": "2026-12-02T12:33:43.310044+00:00",
           "price_history": [
             {
               "ts": "2026-11-19T08:01:44.133741+00:00",
@@ -20316,6 +20381,12 @@
             },
             {
               "ts": "2026-12-02T12:01:21.493703+00:00",
+              "price_usd": 29.55,
+              "pnl_pct": 20.61,
+              "ai_score": 77
+            },
+            {
+              "ts": "2026-12-02T12:33:43.310044+00:00",
               "price_usd": 29.55,
               "pnl_pct": 20.61,
               "ai_score": 77
