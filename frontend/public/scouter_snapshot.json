@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T03:07:13.425294+00:00",
+  "generated_at": "2026-12-08T03:42:07.140569+00:00",
   "health": {
     "status": "ok",
     "storage_mode": "local_json",
-    "gemini_configured": true,
+    "gemini_configured": false,
     "alert_threshold": 75,
     "monthly_micro_order_limit": 10,
     "static_readonly": true
@@ -24568,7 +24568,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 2.48,
-        "last_monitored_at": "2026-12-08T03:07:12.874602+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -24576,6 +24576,12 @@
         "price_history": [
           {
             "ts": "2026-12-08T03:07:12.874602+00:00",
+            "price_usd": 2.48,
+            "pnl_pct": 0.0,
+            "ai_score": 78
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
             "price_usd": 2.48,
             "pnl_pct": 0.0,
             "ai_score": 78
@@ -24615,7 +24621,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 46.13,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -24656,6 +24662,12 @@
             "price_usd": 46.13,
             "pnl_pct": -2.12,
             "ai_score": 75
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 46.13,
+            "pnl_pct": -2.12,
+            "ai_score": 75
           }
         ],
         "initial_thesis": "1. Tesi Core: Helios Technologies, Inc. (HLIO) tratta a -57.51% dal picco post-IPO; driver principale: Crescita Ricavi YoY +4.3% vs Prezzo Scontato (-57.5% dal picco). 2. Sopravvivenza: Ricavi YoY a +4.3% con cassa di $72.6M e Cash Flow Positivo (Net Cash -$272.4M).",
@@ -24692,7 +24704,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 3.96,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -24733,6 +24745,12 @@
             "price_usd": 3.96,
             "pnl_pct": 15.79,
             "ai_score": 86
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 3.96,
+            "pnl_pct": 15.79,
+            "ai_score": 86
           }
         ],
         "initial_thesis": "1. Tesi Core: Teamshares Inc. (TMS) tratta a -74.13% dal picco post-IPO; driver principale: Crescita Ricavi YoY +24.1% vs Prezzo Scontato (-74.1% dal picco). 2. Sopravvivenza: Ricavi YoY a +24.1% con cassa di $267.2M e runway di 71.4 mesi (Net Cash -$85.1M).",
@@ -24769,7 +24787,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 11.58,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -24816,6 +24834,12 @@
             "price_usd": 11.58,
             "pnl_pct": -4.85,
             "ai_score": 77
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 11.58,
+            "pnl_pct": -4.85,
+            "ai_score": 77
           }
         ],
         "initial_thesis": "Piattaforma leader in digital forensics con catalizzatore asimmetrico nel passaggio al modello SaaS e integrazione di suite investigative basate su AI (Inseyets). Fondamentali eccellenti con $460M di cassa netta, FCF positivo a $131,4M, margini lordi all'82% e ricavi in espansione del +18,2% YoY senza burn rate.",
@@ -24852,7 +24876,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 14.95,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -24899,6 +24923,12 @@
             "price_usd": 14.95,
             "pnl_pct": -2.29,
             "ai_score": 78
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 14.95,
+            "pnl_pct": -2.29,
+            "ai_score": 78
           }
         ],
         "initial_thesis": "1. Tesi Core: Nurix Therapeutics, Inc. (NRIX) tratta a -70.79% dal picco post-IPO; driver principale: Crescita Ricavi YoY +8426.3% vs Prezzo Scontato (-70.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +8426.3% con cassa di $1.05B e Cash Flow Positivo (Net Cash $982.9M).",
@@ -24935,7 +24965,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 3.94,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -24982,6 +25012,12 @@
             "price_usd": 3.94,
             "pnl_pct": 0.51,
             "ai_score": 81
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 3.94,
+            "pnl_pct": 0.51,
+            "ai_score": 81
           }
         ],
         "initial_thesis": "1. Tesi Core: Auna SA (AUNA) tratta a -63.87% dal picco post-IPO; driver principale: Crescita Ricavi YoY +18.6% vs Prezzo Scontato (-63.9% dal picco). 2. Sopravvivenza: Ricavi YoY a +18.6% con cassa di $616.6M e Cash Flow Positivo (Net Cash -$3.18B).",
@@ -25018,7 +25054,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 7.78,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -25089,6 +25125,12 @@
             "price_usd": 7.78,
             "pnl_pct": -2.14,
             "ai_score": 79
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 7.78,
+            "pnl_pct": -2.14,
+            "ai_score": 79
           }
         ],
         "initial_thesis": "1. Tesi Core: Embecta Corp. (EMBC) tratta a -81.25% dal picco post-IPO; driver principale: Crescita Ricavi YoY +13.1% vs Prezzo Scontato (-81.2% dal picco). 2. Sopravvivenza: Ricavi YoY a +13.1% con cassa di $184.0M e Cash Flow Positivo (Net Cash -$1.27B).",
@@ -25125,7 +25167,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 94.46,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -25214,6 +25256,12 @@
             "price_usd": 94.46,
             "pnl_pct": 0.11,
             "ai_score": 77
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 94.46,
+            "pnl_pct": 0.11,
+            "ai_score": 77
           }
         ],
         "initial_thesis": "TransMedics rivoluziona i trapianti d'organo con la piattaforma proprietaria OCS, registrando una crescita esponenziale dei ricavi (+41,1% YoY a $727,6M). Generazione di cassa pienamente positiva con $112,4M di OCF, FCF a $21,9M e $493M di liquidità che azzerano il burn rate e garantiscono autonomia a lungo termine.",
@@ -25250,7 +25298,7 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 236.11,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
@@ -25351,6 +25399,12 @@
             "price_usd": 236.11,
             "pnl_pct": 0.28,
             "ai_score": 75
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 236.11,
+            "pnl_pct": 0.28,
+            "ai_score": 75
           }
         ],
         "initial_thesis": "1. Tesi Core: Dave Inc. (DAVE) tratta a -52.05% dal picco post-IPO; driver principale: Crescita Ricavi YoY +31.2% vs Prezzo Scontato (-52.0% dal picco). 2. Sopravvivenza: Ricavi YoY a +31.2% con cassa di $334.1M e Cash Flow Positivo (Net Cash $65.3M).",
@@ -25382,18 +25436,12 @@
         "take_profit_pct": 80.0,
         "stop_loss_pct": -30.0,
         "last_live_price_usd": 54.49,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
         "last_alert_at": null,
         "price_history": [
-          {
-            "ts": "2026-11-19T10:17:46.768771+00:00",
-            "price_usd": 53.07,
-            "pnl_pct": 0.0,
-            "ai_score": 76
-          },
           {
             "ts": "2026-11-19T10:22:35.926693+00:00",
             "price_usd": 53.07,
@@ -25567,6 +25615,12 @@
             "price_usd": 54.49,
             "pnl_pct": 2.68,
             "ai_score": 76
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 54.49,
+            "pnl_pct": 2.68,
+            "ai_score": 76
           }
         ],
         "initial_thesis": "1. Tesi Core: Rocket Lab Corporation (RKLB) tratta a -64.85% dal picco post-IPO; driver principale: Crescita Ricavi YoY +72.7% vs Prezzo Scontato (-64.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +72.7% con cassa di $4.61B e runway di 99.0 mesi (Net Cash $4.49B).",
@@ -25603,14 +25657,8 @@
         "status": "APERTO",
         "created_at": "2026-11-19T08:01:44.148135+00:00",
         "last_live_price_usd": 6.63,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "price_history": [
-          {
-            "ts": "2026-11-19T10:17:46.768771+00:00",
-            "price_usd": 6.82,
-            "pnl_pct": 6.56,
-            "ai_score": 73
-          },
           {
             "ts": "2026-11-19T10:22:35.926693+00:00",
             "price_usd": 6.82,
@@ -25784,6 +25832,12 @@
             "price_usd": 6.63,
             "pnl_pct": 3.59,
             "ai_score": 73
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 6.63,
+            "pnl_pct": 3.59,
+            "ai_score": 73
           }
         ],
         "take_profit_pct": 80.0,
@@ -25819,14 +25873,8 @@
         "status": "APERTO",
         "created_at": "2026-11-19T08:01:44.133741+00:00",
         "last_live_price_usd": 26.89,
-        "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+        "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
         "price_history": [
-          {
-            "ts": "2026-11-19T10:17:46.768771+00:00",
-            "price_usd": 25.49,
-            "pnl_pct": 4.04,
-            "ai_score": 77
-          },
           {
             "ts": "2026-11-19T10:22:35.926693+00:00",
             "price_usd": 25.49,
@@ -26000,6 +26048,12 @@
             "price_usd": 26.89,
             "pnl_pct": 9.76,
             "ai_score": 77
+          },
+          {
+            "ts": "2026-12-08T03:42:04.975307+00:00",
+            "price_usd": 26.89,
+            "pnl_pct": 9.76,
+            "ai_score": 77
           }
         ],
         "take_profit_pct": 80.0,
@@ -26090,6 +26144,17 @@
       "time_stop_max_pnl_pct": 10.0
     },
     "logs": [
+      {
+        "id": "6a4b8354",
+        "ts": "2026-12-08T03:42:07.022954+00:00",
+        "action": "MONITOR_CHECK",
+        "ticker": "ASPI,HLIO,TMS,CLBT,NRIX,AUNA,EMBC,TMDX,DAVE,RKLB,RDW,ASTS",
+        "summary": "Monitorate 12 posizioni aperte (12 quote aggiornate, 0 TP1 parziali, 0 chiusure).",
+        "details": {
+          "checked_count": 12,
+          "rescan_ai": false
+        }
+      },
       {
         "id": "e73387b1",
         "ts": "2026-12-08T03:07:12.900294+00:00",
@@ -26569,26 +26634,9 @@
           "checked_count": 3,
           "rescan_ai": false
         }
-      },
-      {
-        "id": "9e39488a",
-        "ts": "2026-11-20T14:10:16.324181+00:00",
-        "action": "SKIPPED_GUARDRAIL",
-        "ticker": "ALL",
-        "summary": "Nessun nuovo ordine auto-registrato: 9 candidati filtrati dai guardrail.",
-        "details": {
-          "skipped_tickers": [
-            "ASTS",
-            "RKLB",
-            "RDW",
-            "ALAB",
-            "PL",
-            "OUST"
-          ]
-        }
       }
     ],
-    "last_monitor_at": "2026-12-08T03:07:12.757960+00:00",
+    "last_monitor_at": "2026-12-08T03:42:07.022954+00:00",
     "journal": {
       "orders": [
         {
@@ -26610,7 +26658,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 2.48,
-          "last_monitored_at": "2026-12-08T03:07:12.874602+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -26618,6 +26666,12 @@
           "price_history": [
             {
               "ts": "2026-12-08T03:07:12.874602+00:00",
+              "price_usd": 2.48,
+              "pnl_pct": 0.0,
+              "ai_score": 78
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
               "price_usd": 2.48,
               "pnl_pct": 0.0,
               "ai_score": 78
@@ -26657,7 +26711,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 46.13,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -26698,6 +26752,12 @@
               "price_usd": 46.13,
               "pnl_pct": -2.12,
               "ai_score": 75
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 46.13,
+              "pnl_pct": -2.12,
+              "ai_score": 75
             }
           ],
           "initial_thesis": "1. Tesi Core: Helios Technologies, Inc. (HLIO) tratta a -57.51% dal picco post-IPO; driver principale: Crescita Ricavi YoY +4.3% vs Prezzo Scontato (-57.5% dal picco). 2. Sopravvivenza: Ricavi YoY a +4.3% con cassa di $72.6M e Cash Flow Positivo (Net Cash -$272.4M).",
@@ -26734,7 +26794,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 3.96,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -26775,6 +26835,12 @@
               "price_usd": 3.96,
               "pnl_pct": 15.79,
               "ai_score": 86
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 3.96,
+              "pnl_pct": 15.79,
+              "ai_score": 86
             }
           ],
           "initial_thesis": "1. Tesi Core: Teamshares Inc. (TMS) tratta a -74.13% dal picco post-IPO; driver principale: Crescita Ricavi YoY +24.1% vs Prezzo Scontato (-74.1% dal picco). 2. Sopravvivenza: Ricavi YoY a +24.1% con cassa di $267.2M e runway di 71.4 mesi (Net Cash -$85.1M).",
@@ -26811,7 +26877,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 11.58,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -26858,6 +26924,12 @@
               "price_usd": 11.58,
               "pnl_pct": -4.85,
               "ai_score": 77
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 11.58,
+              "pnl_pct": -4.85,
+              "ai_score": 77
             }
           ],
           "initial_thesis": "Piattaforma leader in digital forensics con catalizzatore asimmetrico nel passaggio al modello SaaS e integrazione di suite investigative basate su AI (Inseyets). Fondamentali eccellenti con $460M di cassa netta, FCF positivo a $131,4M, margini lordi all'82% e ricavi in espansione del +18,2% YoY senza burn rate.",
@@ -26894,7 +26966,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 14.95,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -26941,6 +27013,12 @@
               "price_usd": 14.95,
               "pnl_pct": -2.29,
               "ai_score": 78
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 14.95,
+              "pnl_pct": -2.29,
+              "ai_score": 78
             }
           ],
           "initial_thesis": "1. Tesi Core: Nurix Therapeutics, Inc. (NRIX) tratta a -70.79% dal picco post-IPO; driver principale: Crescita Ricavi YoY +8426.3% vs Prezzo Scontato (-70.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +8426.3% con cassa di $1.05B e Cash Flow Positivo (Net Cash $982.9M).",
@@ -26977,7 +27055,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 3.94,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -27024,6 +27102,12 @@
               "price_usd": 3.94,
               "pnl_pct": 0.51,
               "ai_score": 81
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 3.94,
+              "pnl_pct": 0.51,
+              "ai_score": 81
             }
           ],
           "initial_thesis": "1. Tesi Core: Auna SA (AUNA) tratta a -63.87% dal picco post-IPO; driver principale: Crescita Ricavi YoY +18.6% vs Prezzo Scontato (-63.9% dal picco). 2. Sopravvivenza: Ricavi YoY a +18.6% con cassa di $616.6M e Cash Flow Positivo (Net Cash -$3.18B).",
@@ -27060,7 +27144,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 7.78,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -27131,6 +27215,12 @@
               "price_usd": 7.78,
               "pnl_pct": -2.14,
               "ai_score": 79
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 7.78,
+              "pnl_pct": -2.14,
+              "ai_score": 79
             }
           ],
           "initial_thesis": "1. Tesi Core: Embecta Corp. (EMBC) tratta a -81.25% dal picco post-IPO; driver principale: Crescita Ricavi YoY +13.1% vs Prezzo Scontato (-81.2% dal picco). 2. Sopravvivenza: Ricavi YoY a +13.1% con cassa di $184.0M e Cash Flow Positivo (Net Cash -$1.27B).",
@@ -27167,7 +27257,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 94.46,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -27256,6 +27346,12 @@
               "price_usd": 94.46,
               "pnl_pct": 0.11,
               "ai_score": 77
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 94.46,
+              "pnl_pct": 0.11,
+              "ai_score": 77
             }
           ],
           "initial_thesis": "TransMedics rivoluziona i trapianti d'organo con la piattaforma proprietaria OCS, registrando una crescita esponenziale dei ricavi (+41,1% YoY a $727,6M). Generazione di cassa pienamente positiva con $112,4M di OCF, FCF a $21,9M e $493M di liquidità che azzerano il burn rate e garantiscono autonomia a lungo termine.",
@@ -27292,7 +27388,7 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 236.11,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
@@ -27393,6 +27489,12 @@
               "price_usd": 236.11,
               "pnl_pct": 0.28,
               "ai_score": 75
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 236.11,
+              "pnl_pct": 0.28,
+              "ai_score": 75
             }
           ],
           "initial_thesis": "1. Tesi Core: Dave Inc. (DAVE) tratta a -52.05% dal picco post-IPO; driver principale: Crescita Ricavi YoY +31.2% vs Prezzo Scontato (-52.0% dal picco). 2. Sopravvivenza: Ricavi YoY a +31.2% con cassa di $334.1M e Cash Flow Positivo (Net Cash $65.3M).",
@@ -27424,18 +27526,12 @@
           "take_profit_pct": 80.0,
           "stop_loss_pct": -30.0,
           "last_live_price_usd": 54.49,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
           "last_alert_at": null,
           "price_history": [
-            {
-              "ts": "2026-11-19T10:17:46.768771+00:00",
-              "price_usd": 53.07,
-              "pnl_pct": 0.0,
-              "ai_score": 76
-            },
             {
               "ts": "2026-11-19T10:22:35.926693+00:00",
               "price_usd": 53.07,
@@ -27609,6 +27705,12 @@
               "price_usd": 54.49,
               "pnl_pct": 2.68,
               "ai_score": 76
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 54.49,
+              "pnl_pct": 2.68,
+              "ai_score": 76
             }
           ],
           "initial_thesis": "1. Tesi Core: Rocket Lab Corporation (RKLB) tratta a -64.85% dal picco post-IPO; driver principale: Crescita Ricavi YoY +72.7% vs Prezzo Scontato (-64.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +72.7% con cassa di $4.61B e runway di 99.0 mesi (Net Cash $4.49B).",
@@ -27645,14 +27747,8 @@
           "status": "APERTO",
           "created_at": "2026-11-19T08:01:44.148135+00:00",
           "last_live_price_usd": 6.63,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "price_history": [
-            {
-              "ts": "2026-11-19T10:17:46.768771+00:00",
-              "price_usd": 6.82,
-              "pnl_pct": 6.56,
-              "ai_score": 73
-            },
             {
               "ts": "2026-11-19T10:22:35.926693+00:00",
               "price_usd": 6.82,
@@ -27826,6 +27922,12 @@
               "price_usd": 6.63,
               "pnl_pct": 3.59,
               "ai_score": 73
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
+              "price_usd": 6.63,
+              "pnl_pct": 3.59,
+              "ai_score": 73
             }
           ],
           "take_profit_pct": 80.0,
@@ -27861,14 +27963,8 @@
           "status": "APERTO",
           "created_at": "2026-11-19T08:01:44.133741+00:00",
           "last_live_price_usd": 26.89,
-          "last_monitored_at": "2026-12-08T03:07:10.003051+00:00",
+          "last_monitored_at": "2026-12-08T03:42:04.975307+00:00",
           "price_history": [
-            {
-              "ts": "2026-11-19T10:17:46.768771+00:00",
-              "price_usd": 25.49,
-              "pnl_pct": 4.04,
-              "ai_score": 77
-            },
             {
               "ts": "2026-11-19T10:22:35.926693+00:00",
               "price_usd": 25.49,
@@ -28039,6 +28135,12 @@
             },
             {
               "ts": "2026-12-08T03:07:10.003051+00:00",
+              "price_usd": 26.89,
+              "pnl_pct": 9.76,
+              "ai_score": 77
+            },
+            {
+              "ts": "2026-12-08T03:42:04.975307+00:00",
               "price_usd": 26.89,
               "pnl_pct": 9.76,
               "ai_score": 77
