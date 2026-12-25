@@ -1290,22 +1290,22 @@
       "sector": "Industrials",
       "industry": "Specialty Business Services",
       "exchange": "NYQ",
-      "analyzed_at": "2026-12-18T18:36:34.501907+00:00",
-      "asymmetry_score": 61,
+      "analyzed_at": "2026-12-25T19:30:53.767410+00:00",
+      "asymmetry_score": 59,
       "verdict_label": "WATCHLIST_ACCUMULATE",
       "sub_scores": {
-        "catalyst_strength": 20,
+        "catalyst_strength": 18,
         "financial_survival_runway": 20,
         "insider_alignment": 5,
         "valuation_asymmetry": 5,
         "audit_confidence": 11
       },
       "thesis_5_lines": [
-        "1. Tesi Core: BlackSky Technology Inc. (BKSY) tratta a -87.45% dal picco post-IPO; driver principale: Forte disallineamento tra iper-crescita e valutazione compressa.",
+        "1. Tesi Core: BlackSky Technology Inc. (BKSY) tratta a -87.26% dal picco post-IPO; driver principale: Crescita Ricavi YoY +118.4% vs Prezzo Scontato (-87.3% dal picco).",
         "2. Sopravvivenza: Ricavi YoY a +118.4% con cassa di $212.8M e runway di 35.8 mesi (Net Cash -$17.4M).",
         "3. Segnali Lenti: SEC Form 4 mostra nessun acquisto open-market Codice P recente; segnale Careers 'HIRING_SPIKE' (R&D / Engineering).",
         "4. Contro-Verifica Bear/Auditor: Rischio diluizione ALTO; affidabilità dati verificata al 92%.",
-        "5. Piano Micro-Ordine: Ticket da €35 in frazionate a ~$17.54; invalidazione se runway < 9m o emissione S-3 diluitiva."
+        "5. Piano Micro-Ordine: Ticket da €35 in frazionate a ~$17.80; invalidazione se runway < 9m o emissione S-3 diluitiva."
       ],
       "signal_tags": [
         "Hiring Spike",
@@ -1315,7 +1315,7 @@
       ],
       "micro_strategy": {
         "recommended_bullet_eur": 25.0,
-        "entry_zone": "Accumulo frazionato area $16.49 - $18.07",
+        "entry_zone": "Accumulo frazionato area $16.73 - $18.33",
         "invalidation_trigger": "Runway < 9 mesi, annuncio offerta ATM/S-3 fortemente diluitiva o contrazione ricavi > -10%.",
         "time_horizon": "12-24 mesi (orizzonte lento post-IPO)"
       },
@@ -1328,21 +1328,21 @@
         "currency": "USD",
         "website": "https://blacksky.com",
         "business_summary": "BlackSky Technology Inc. operates as a space-based technology company in the United States and internationally. The company offers space-based intelligence and artificial intelligence (AI) services, mission solutions, and advanced technology programs consisting of cloud computing and hosting services, direct materials to build and test specific components, and internal labor for service solutions that enhance customer adoption and operational integration of the company's technology. It also provides BlackSky Spectra, an AI-enabled software platform that processes a range of observations by integrating data from the company's proprietary satellite constellation and from other third-party sens",
-        "current_price": 17.54,
+        "current_price": 17.8,
         "ipo_date": "2019-12-20",
-        "months_since_ipo": 83.9,
+        "months_since_ipo": 84.2,
         "post_ipo_high": 139.76,
-        "post_ipo_drawdown_pct": -87.45,
-        "post_ipo_change_pct": -77.63,
-        "market_cap": 720718464.0,
-        "enterprise_value": 682312256.0,
+        "post_ipo_drawdown_pct": -87.26,
+        "post_ipo_change_pct": -77.3,
+        "market_cap": 731610368.0,
+        "enterprise_value": 754345984.0,
         "cash_and_equivalents": 212788992.0,
         "total_debt": 230238000.0,
         "net_cash": -17449008.0,
         "revenue_ttm": 132148000.0,
         "revenue_growth_yoy_pct": 118.4,
         "gross_margin_pct": 73.44,
-        "ev_to_sales": 5.16,
+        "ev_to_sales": 5.71,
         "operating_cash_flow_ttm": -11644000.0,
         "free_cash_flow_ttm": -71380376.0,
         "monthly_burn_usd": 5948364.67,
@@ -1512,13 +1512,13 @@
             "form": "424B5",
             "filing_date": "2026-05-22",
             "description": "Shelf / ATM Takedown 424B5 (Rischio Diluizione)",
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000162828026037709/exfilingfees.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000162828026037709/a424b5prospectussupplement.htm"
           },
           {
             "form": "S-3ASR",
             "filing_date": "2026-05-22",
             "description": "Shelf / ATM Takedown S-3ASR (Rischio Diluizione)",
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000162828026037696/bksyfilingfees.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000162828026037696/s-3asrprojectuniversal.htm"
           },
           {
             "form": "424B5",
@@ -1530,7 +1530,7 @@
             "form": "S-3",
             "filing_date": "2025-11-26",
             "description": "Shelf / ATM Takedown S-3 (Rischio Diluizione)",
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353925000109/bksyfilingfees.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353925000109/blacksky-formsx3shelffiling.htm"
           },
           {
             "form": "424B5",
@@ -1541,6 +1541,78 @@
         ],
         "shelf_dilution_risk": true,
         "form4_transactions": [
+          {
+            "filing_date": "2026-12-22",
+            "transaction_date": "2026-12-21",
+            "insider_name": "Lin Christiana L",
+            "role": "General Counsel & CAO",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 5700.0,
+            "price_usd": 19.461,
+            "value_usd": 110927.7,
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000140095426000019/xslF345X06/wk-form4_1797977010.xml"
+          },
+          {
+            "filing_date": "2026-12-22",
+            "transaction_date": "2026-12-21",
+            "insider_name": "Lin Christiana L",
+            "role": "General Counsel & CAO",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 300.0,
+            "price_usd": 19.91,
+            "value_usd": 5973.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000140095426000019/xslF345X06/wk-form4_1797977010.xml"
+          },
+          {
+            "filing_date": "2026-12-22",
+            "transaction_date": "2026-12-21",
+            "insider_name": "O'Toole Brian E",
+            "role": "CEO and President",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 17435.0,
+            "price_usd": 19.3338,
+            "value_usd": 337084.8,
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000181/xslF345X06/wk-form4_1797976943.xml"
+          },
+          {
+            "filing_date": "2026-12-22",
+            "transaction_date": "2026-12-21",
+            "insider_name": "O'Toole Brian E",
+            "role": "CEO and President",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 2565.0,
+            "price_usd": 19.8645,
+            "value_usd": 50952.44,
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000181/xslF345X06/wk-form4_1797976943.xml"
+          },
+          {
+            "filing_date": "2026-12-22",
+            "transaction_date": "2026-12-21",
+            "insider_name": "Dubois Henry Edward",
+            "role": "Chief Financial Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 3242.0,
+            "price_usd": 19.3423,
+            "value_usd": 62707.74,
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000134998326000021/xslF345X06/wk-form4_1797976875.xml"
+          },
+          {
+            "filing_date": "2026-12-22",
+            "transaction_date": "2026-12-21",
+            "insider_name": "Dubois Henry Edward",
+            "role": "Chief Financial Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 758.0,
+            "price_usd": 19.8241,
+            "value_usd": 15026.67,
+            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000134998326000021/xslF345X06/wk-form4_1797976875.xml"
+          },
           {
             "filing_date": "2026-12-11",
             "transaction_date": "2026-12-10",
@@ -1648,84 +1720,12 @@
             "price_usd": 18.29,
             "value_usd": 35628.92,
             "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000167/xslF345X06/wk-form4_1795477158.xml"
-          },
-          {
-            "filing_date": "2026-11-23",
-            "transaction_date": "2026-11-20",
-            "insider_name": "Dubois Henry Edward",
-            "role": "Chief Financial Officer",
-            "code": "S",
-            "acquired_or_disposed": "D",
-            "shares": 2193.0,
-            "price_usd": 16.61,
-            "value_usd": 36425.73,
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000166/xslF345X06/wk-form4_1795477120.xml"
-          },
-          {
-            "filing_date": "2026-11-23",
-            "transaction_date": "2026-11-20",
-            "insider_name": "Dubois Henry Edward",
-            "role": "Chief Financial Officer",
-            "code": "S",
-            "acquired_or_disposed": "D",
-            "shares": 1129.0,
-            "price_usd": 17.49,
-            "value_usd": 19746.21,
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000166/xslF345X06/wk-form4_1795477120.xml"
-          },
-          {
-            "filing_date": "2026-11-23",
-            "transaction_date": "2026-11-20",
-            "insider_name": "Dubois Henry Edward",
-            "role": "Chief Financial Officer",
-            "code": "S",
-            "acquired_or_disposed": "D",
-            "shares": 678.0,
-            "price_usd": 18.26,
-            "value_usd": 12380.28,
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000166/xslF345X06/wk-form4_1795477120.xml"
-          },
-          {
-            "filing_date": "2026-10-22",
-            "transaction_date": "2026-10-20",
-            "insider_name": "Dubois Henry Edward",
-            "role": "Chief Financial Officer",
-            "code": "S",
-            "acquired_or_disposed": "D",
-            "shares": 4000.0,
-            "price_usd": 16.85,
-            "value_usd": 67400.0,
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000134998326000013/xslF345X06/wk-form4_1792706213.xml"
-          },
-          {
-            "filing_date": "2026-10-22",
-            "transaction_date": "2026-10-20",
-            "insider_name": "O'Toole Brian E",
-            "role": "CEO and President",
-            "code": "S",
-            "acquired_or_disposed": "D",
-            "shares": 20000.0,
-            "price_usd": 16.86,
-            "value_usd": 337200.0,
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000149/xslF345X06/wk-form4_1792706148.xml"
-          },
-          {
-            "filing_date": "2026-10-22",
-            "transaction_date": "2026-10-20",
-            "insider_name": "Lin Christiana L",
-            "role": "General Counsel & CAO",
-            "code": "S",
-            "acquired_or_disposed": "D",
-            "shares": 6000.0,
-            "price_usd": 16.86,
-            "value_usd": 101160.0,
-            "url": "https://www.sec.gov/Archives/edgar/data/1753539/000140095426000013/xslF345X06/wk-form4_1792706045.xml"
           }
         ],
         "open_market_buys_count": 0,
         "open_market_buys_usd": 0,
-        "open_market_sales_count": 15,
-        "open_market_sales_usd": 1825087.72,
+        "open_market_sales_count": 19,
+        "open_market_sales_usd": 1969400.07,
         "cluster_insider_buying": false,
         "sec_tags": [
           "8-K Contratto / Catalyst",
@@ -1737,53 +1737,53 @@
       "news": {
         "articles": [
           {
-            "title": "Planet Labs Just Won a New U.S. Navy Contract but Is Down 40% This Year. Can PL Stock Hit $15 by the End of 2027?",
-            "url": "https://247wallst.com/investing/2026/12/17/planet-labs-just-won-a-new-u-s-navy-contract-but-is-down-40-this-year-can-pl-stock-hit-15-by-the-end-of-2027/",
-            "published": "2026-12-17T16:55:10Z",
-            "source": "24/7 Wall St.",
-            "sentiment_hint": "CATALYST"
-          },
-          {
-            "title": "Google Quietly Owns 8.7% of This Beaten-Down Space Stock—Why I Can’t Stop Buying Planet Labs",
-            "url": "https://247wallst.com/investing/2026/12/17/google-quietly-owns-8-7-of-this-beaten-down-space-stock-why-i-cant-stop-buying-planet-labs/",
-            "published": "2026-12-17T15:37:01Z",
-            "source": "24/7 Wall St.",
+            "title": "BlackSky Technology Inc. (BKSY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xUVFyZXJqZDN4a0hRRWRhZDlONF9wOUhHUVJFcHNNNWhJeS1iczFjSTBGSjUwTl9NLVVFZnYyUDJHR1hlR1lqdWdMQkxraWkxcUE?oc=5",
+            "published": "Wed, 23 Dec 2026 04:59:21 GMT",
+            "source": "Yahoo! Finance Canada",
             "sentiment_hint": "NEUTRAL"
           },
           {
-            "title": "PL's Latest Defense Deal Brings Cash Flow and Backlog Into Focus",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/pls-latest-defense-deal-brings-151100842.html",
-            "published": "2026-12-17T15:11:00Z",
-            "source": "Zacks",
-            "sentiment_hint": "CATALYST"
+            "title": "BlackSky Technology Inc - Ordinary Shares - Class A (BKSY) News, Articles, Events & Latest Updates - Stocktwits",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0UU5iNnBxaTg0b1loNHJ4TzkwMGx2OWRBTkd2YXRnSWx2dS13N1hHUFRuT2pHa3d3UEVORTNlZFp1dDF6a1dLOUpoanF6Qm5r?oc=5",
+            "published": "Wed, 23 Dec 2026 11:09:10 GMT",
+            "source": "Stocktwits",
+            "sentiment_hint": "NEUTRAL"
           },
           {
-            "title": "Is PL Worth Buying as Defense Growth Meets a Steep Sales Premium?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/pl-worth-buying-defense-growth-150800790.html",
-            "published": "2026-12-17T15:08:00Z",
-            "source": "Zacks",
-            "sentiment_hint": "CATALYST"
+            "title": "BlackSky Technology Inc. (BKSY) stock price, news, quote and history - Yahoo Finance Singapore",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tZWZrRmhSeVdqbEJyWkhfZTFyNmdCbTdXck94VTdXNURvd0xOVFJKSXdiZDV1SkZGdlFSV2ppQWZfZWFyZGxkemRYVU0tMmItNEE?oc=5",
+            "published": "Wed, 23 Dec 2026 00:23:47 GMT",
+            "source": "Yahoo Finance Singapore",
+            "sentiment_hint": "NEUTRAL"
           },
           {
-            "title": "PL Falls 28% in 3 Months as Contracts Grow. Is a Recovery in Sight?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/pl-falls-28-3-months-145600802.html",
-            "published": "2026-12-17T14:56:00Z",
-            "source": "Zacks",
-            "sentiment_hint": "CATALYST"
+            "title": "Wall Street Analysts See a 102.41% Upside in BlackSky Technology (BKSY): Can the Stock Really Move This High? - Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTnk0UXNGWi11SFNya2FFdG54VV9uYW5HM3hoWkxOQVhPWnRnSVFJM0VKY1NvMzdJci1nRExmVm5UOTFtMDJ5Z0pRZ3MwUTVxejVOeFowajJVazN2d2ozaVB4OXJuM1NPc2JIeDk0OGdENlU5c1U3ZlNyQVRUaHIyRHcyb2JJQ091QUVsRFYtTjRwQzNwbmx5Tjc0aXdRWkdRVm5Fc0NnZmFsWFFaTEZGS3RkdGRRZm91Zk05cFBB?oc=5",
+            "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+            "source": "Nasdaq",
+            "sentiment_hint": "NEUTRAL"
           },
           {
-            "title": "BlackSky CEO Brian O’Toole on Space Capabilities ‘We’ve Reached a Milestone’",
-            "url": "https://finance.yahoo.com/video/blacksky-ceo-brian-o-toole-161638834.html",
-            "published": "2026-12-15T16:16:38Z",
-            "source": "NYSE",
-            "sentiment_hint": "CATALYST"
+            "title": "BlackSky Stock Surges After Surprising Q3 Results - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEFuVmNiRHV4Q0tBR2tUVjczU2xVWDRBV1VaWWJybXVzeExGMklNQV9RTHhpV1loSGJnUVZDdDV2SVFsdE8wc0QteTg0Q1pDUm52NklOaFhUNmlvM0duNDNYbWwyMGF1X0RIT0pvOGxiSDBxMHhHUmRTSmhpVHdINk9ubGJScnN0LVl5NDVPbDFid1pkWGNhV243S3JsdXA2RUQ3d3VWNkNWaUpwcWpR?oc=5",
+            "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+            "source": "Benzinga",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "BlackSky Delivers A Much Better Q3 Earnings Report (Rating Upgrade) (NYSE:BKSY) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbTJpZTZzY1NFMVZLbDZGNkEta0hTaUNDTkVZSGhQZG1Rb3ViRW5DY043REhvZURhaDJFLW1vM0lXQUowS2o4RmxBTWc1N0FWVG4tZ3JlOTZpTWNvelZvNlNEOHVWZjdzS1dkOVJwX2g1RXZzRVc3ZFlGbTVobU9PdTZiSzZfSnU4SV9uQVpmeXpJR1BpeGNnbmV5cy1HRlVH?oc=5",
+            "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+            "source": "Seeking Alpha",
+            "sentiment_hint": "NEUTRAL"
           }
         ],
-        "catalyst_headlines_count": 5,
+        "catalyst_headlines_count": 0,
         "risk_headlines_count": 0
       },
       "hiring_signals": {
-        "open_roles_count": 33,
+        "open_roles_count": 32,
         "hiring_trend": "HIRING_SPIKE",
         "department_focus": "R&D / Engineering",
         "ats_source": "Greenhouse",
@@ -1795,7 +1795,7 @@
           "Assembly, Integration & Test (AI&T) Technician",
           "Associate Buyer"
         ],
-        "evidence_note": "Rilevate 33 posizioni aperte via Greenhouse (focus R&D / Engineering)."
+        "evidence_note": "Rilevate 32 posizioni aperte via Greenhouse (focus R&D / Engineering)."
       },
       "broker_availability": [
         {
@@ -1857,97 +1857,86 @@
           "broker": "Directa SIM",
           "fractional_supported": false,
           "zero_commission": false,
-          "min_order_amount": 17.54,
+          "min_order_amount": 17.8,
           "min_order_currency": "USD",
           "fx_fee": "Inclusa",
           "italian_tax_regime": "Regime Amministrato IT",
           "status": "SOLO_AZIONI_INTERE",
-          "notes": "Niente frazionate. Prezzo $17.54 (~€16.14) compatibile con micro-ordine intero, ma commissione $9 US incide su ticket piccoli."
+          "notes": "Niente frazionate. Prezzo $17.80 (~€16.38) compatibile con micro-ordine intero, ma commissione $9 US incide su ticket piccoli."
         }
       ],
       "debate": {
         "ai_engine": "hybrid (2/4 Gemini + Fallback)",
         "bull": {
-          "headline": "Crescita ricavi YoY a tre cifre (+118%) e spike R&D a fronte di un crollo dell'87% dai massimi",
+          "headline": "Asimmetria su BKSY: fondamentali in crescita nonostante calo post-IPO",
           "core_catalysts": [
             {
-              "title": "Forte disallineamento tra iper-crescita e valutazione compressa",
-              "detail": "I ricavi TTM toccano 132,15M$ con una crescita YoY del 118,4% e margini lordi elevati al 73,44%, a fronte di un drawdown post-IPO dell'87,45% (prezzo a 17,54$ vs massimo di 139,76$).",
+              "title": "Crescita Ricavi YoY +118.4% vs Prezzo Scontato (-87.3% dal picco)",
+              "detail": "Il titolo quota con un drawdown del 87.3% dal massimo post-IPO nonostante ricavi TTM pari a $132.1M in crescita del +118.4% YoY.",
               "source_tag": "[FIN-DATA]",
               "impact": "ALTO"
             },
             {
-              "title": "Accelerazione produttiva e ingegneristica (Hiring Spike)",
-              "detail": "Rilevate 33 posizioni aperte concentrate su R&D / Engineering, con ruoli mirati all'espansione della flotta satellitare come Assembly, Integration & Test (AI&T) Engineer e Technician.",
+              "title": "Espansione Organico: 32 posizioni aperte",
+              "detail": "Rilevate 32 posizioni aperte via Greenhouse (focus R&D / Engineering). Focus prevalente su R&D / Engineering.",
               "source_tag": "[CAREERS]",
-              "impact": "ALTO"
-            },
-            {
-              "title": "Cuscino di liquidità e pista di decollo operativa",
-              "detail": "La società detiene 212,79M$ in cassa ed equivalenti con un current ratio di 5,27, garantendo una runway stimata di 35,8 mesi a supporto dei piani di investimento.",
-              "source_tag": "[FIN-DATA]",
-              "impact": "MEDIO"
-            },
-            {
-              "title": "Raggiungimento di milestone sulle capacità spaziali",
-              "detail": "Il CEO Brian O'Toole ha ufficialmente annunciato il superamento di una pietra miliare operativa/tecnologica nelle capacità spaziali e di intelligence della società.",
-              "source_tag": "[NEWS]",
               "impact": "MEDIO"
             }
           ],
-          "insider_conviction_read": "Nessuna convinzione rilevabile: assenza totale di acquisti a mercato aperto (0 transazioni Codice P). Al contrario, emergono vendite recenti (Codice S) da parte del CEO O'Toole, del CFO Dubois e del General Counsel Lin per un totale cumulato di oltre 1,82M$.",
-          "expansion_signal": "Segnale fortemente espansivo sul fronte operativo: trend 'HIRING_SPIKE' attivo con 33 posizioni aperte, orientate alla produzione, assemblaggio e collaudo (AI&T) di hardware satellitare proprietario.",
-          "bull_conviction": 62
+          "insider_conviction_read": "Nessun acquisto Codice P recente nei Form 4 ispezionati; allineamento affidato alle partecipazioni esistenti.",
+          "expansion_signal": "Rilevate 32 posizioni aperte via Greenhouse (focus R&D / Engineering).",
+          "bull_conviction": 71
         },
         "bear": {
-          "headline": "Struttura debitoria pesante ($230M), diluizione ricorrente tramite ATM e vendite insider ai vertici",
+          "headline": "Avviso Delisting 8-K, debito superiore alla cassa e vendite sincronizzate dei vertici aziendali",
           "red_flags": [
             {
-              "title": "Molteplici registrazioni Shelf e takedown ATM",
-              "detail": "La società ha depositato ripetuti supplementi 424B5 e registrazioni S-3/S-3ASR (maggio 2026, dicembre 2025, settembre 2024), mantenendo aperta la porta a continue emissioni azionarie sul mercato retail per finanziare il capex.",
+              "title": "Avviso formale di delisting / non conformità",
+              "detail": "In data 13 agosto 2026 la società ha depositato un 8-K con Item 3.01 (Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard), segnalando violazioni dei requisiti di quotazione dell'exchange.",
+              "source_tag": "[SEC-8K]",
+              "severity": "CRITICO"
+            },
+            {
+              "title": "Diluizione ricorrente tramite Shelf e ATM Takedowns",
+              "detail": "Presenza di reiterati supplementi prospettici 424B5 e registrazioni S-3/S-3ASR (maggio 2026, dicembre 2025, settembre 2024), indicando un meccanismo costante di finanziamento sul mercato a spese degli azionisti retail.",
               "source_tag": "[SEC-S3]",
               "severity": "ALTO"
             },
             {
-              "title": "Avviso di delisting / non conformità depositato su 8-K",
-              "detail": "In data 13 agosto 2026 BlackSky ha depositato un Form 8-K con Item 3.01, a indicare la ricezione di una notifica di non conformità con i requisiti di quotazione dell'exchange.",
-              "source_tag": "[SEC-8K]",
-              "severity": "ALTO"
-            },
-            {
-              "title": "Vendite sincronizzate da parte del top management (C-Suite)",
-              "detail": "Nel periodo recente sono state registrate 15 vendite insider per oltre 1,82 milioni di dollari e zero acquisti. Tra i venditori figurano contestualmente il CEO (Brian O'Toole), il CFO (Henry Dubois) e il General Counsel (Christiana Lin).",
+              "title": "Scarichi sistematici di azioni da parte della C-Suite",
+              "detail": "Rilevate 19 vendite a mercato aperto per circa 1,97M$ e zero acquisti. Nel dicembre 2026 CEO (O'Toole), CFO (Dubois) e General Counsel (Lin) hanno liquidato quote in modo coordinato tramite transazioni Codice S.",
               "source_tag": "[FORM-4]",
               "severity": "ALTO"
             },
             {
-              "title": "Free Cash Flow pesantemente negativo e posizione netta a debito",
-              "detail": "Nonostante $212,8M di cassa, il debito totale ammonta a $230,2M portando la posizione finanziaria netta a -$17,4M. Il Free Cash Flow TTM brucia -$71,4M a causa dell'intensa intensità di capitale legata alla costellazione satellitare.",
-              "source_tag": "[FIN-DATA]",
-              "severity": "MEDIO"
-            },
-            {
-              "title": "Forte distruzione di valore dal picco post-IPO",
-              "detail": "Il titolo registra un drawdown dell'87,45% dal massimo storico post-IPO ($139,76 vs $17,54), evidenziando un trend storico di svalutazione continuativa per gli azionisti di lungo periodo.",
+              "title": "Posizione di cassa netta negativa e Capex burn aggressivo",
+              "detail": "Il debito totale di 230,2M$ supera la liquidità disponibile (212,8M$), determinando cassa netta negativa (-17,4M$). Il Free Cash Flow TTM brucia 71,38M$ (burn mensile di circa 5,95M$).",
               "source_tag": "[FIN-DATA]",
               "severity": "MEDIO"
             }
           ],
           "dilution_risk_level": "ALTO",
-          "burn_and_balance_sheet_audit": "La società dispone di una cassa nominale rilevante ($212,8M) che garantisce una pista teorica di circa 35,8 mesi a fronte di un burn rate operativo/capex di circa $5,95M al mese. Tuttavia, tale liquidità è interamente controbilanciata da $230,2M di debito lordo. La presenza di shelf registration S-3 attive e continui supplementi 424B5 conferma che il modello ad alto assorbimento di capitale spaziale fa costante affidamento sulla diluizione azionaria.",
-          "bear_severity": 72
+          "burn_and_balance_sheet_audit": "Sebbene la liquidità attuale offra una pista teorica di circa 35 mesi, la struttura patrimoniale è zavorrata da oltre 230M$ di debito e da un Free Cash Flow fortemente negativo (-71,4M$ TTM). L'intensa spesa per la costellazione satellitare e la recente espansione dell'organico tecnico (32 posizioni aperte) rendono inevitabile il ricorso sistematico ai filing S-3/ATM attivi per sostenere le uscite di cassa.",
+          "bear_severity": 74
         },
         "auditor": {
           "verification_score": 92,
           "overall_reliability": "ALTA",
-          "accounting_sanity_check": "Coerenza verificata: Net Cash -$17.4M, Runway 35.8 mesi, Form 4 Codice P separato correttamente da grant (Codice A/M).",
+          "accounting_sanity_check": "I calcoli contabili sono coerenti al 100%: Liquidità a $212,79M a fronte di un debito di $230,24M produce una cassa netta negativa di -$17,45M. Con un Free Cash Flow TTM negativo di -$71,38M, il burn mensile si attesta a circa $5,95M, garantendo una runway teorica di 35,8 mesi. Le transazioni insider confermano 0 acquisti Codice P e 19 vendite Codice S da parte di CEO, CFO e General Counsel.",
           "verified_facts": [
-            "Bilancio: Cassa $212.8M vs Debito Totale $230.2M (Net Cash: -$17.4M).",
-            "Runway calcolata: $212.8M / $5.9M al mese = 35.8 mesi.",
-            "Form 4 SEC: verificati 0 acquisti reali Codice P vs 15 vendite Codice S (esclusi grant/opzioni).",
-            "Drawdown post-IPO confermato a -87.45% rispetto al picco di $140."
+            "Crescita del fatturato YoY pari a +118,4% con ricavi TTM di 132,15M$ e margine lordo del 73,44%.",
+            "Liquidità disponibile di 212,79M$ inferiore al debito complessivo di 230,24M$, determinando cassa netta negativa (-17,45M$).",
+            "Presenza di 19 vendite a mercato aperto (Codice S) per un controvalore di 1,97M$ da parte del top management (CEO O'Toole, CFO Dubois, GC Lin) e zero acquisti Codice P.",
+            "Deposito 8-K con Item 3.01 (Avviso di non conformità / delisting) in data 13/08/2026 e reiterati filing di diluizione S-3/424B5."
           ],
-          "challenged_claims": []
+          "challenged_claims": [
+            {
+              "agent": "BULL",
+              "claim": "Allineamento affidato alle partecipazioni esistenti in assenza di acquisti Codice P",
+              "audit_verdict": "ESAGERAZIONE",
+              "correction": "La formulazione minimizza la dinamica insider: i vertici aziendali non sono semplicemente rimasti inattivi, ma hanno liquidato quote in modo sincronizzato tramite 19 vendite a mercato (Codice S) per quasi 2M$, segnalando presa di profitto o scarico piuttosto che allineamento strategico."
+            }
+          ]
         }
       }
     },
@@ -43298,6 +43287,1145 @@
           ]
         }
       }
+    },
+    "LGCY": {
+      "ticker": "LGCY",
+      "company_name": "Legacy Education Inc.",
+      "sector": "Consumer Defensive",
+      "industry": "Education & Training Services",
+      "exchange": "ASE",
+      "analyzed_at": "2026-12-25T19:40:20.694036+00:00",
+      "asymmetry_score": 70,
+      "verdict_label": "WATCHLIST_ACCUMULATE",
+      "sub_scores": {
+        "catalyst_strength": 16,
+        "financial_survival_runway": 23,
+        "insider_alignment": 5,
+        "valuation_asymmetry": 12,
+        "audit_confidence": 14
+      },
+      "thesis_5_lines": [
+        "1. Tesi Core: Legacy Education Inc. (LGCY) tratta a -36.33% dal picco post-IPO; driver principale: Espansione offerta formativa approvata.",
+        "2. Sopravvivenza: Ricavi YoY a +3.1% con cassa di $21.7M e Cash Flow Positivo (Net Cash -$246K).",
+        "3. Segnali Lenti: SEC Form 4 mostra nessun acquisto open-market Codice P recente; segnale Careers 'UNKNOWN' (Bilanciato).",
+        "4. Contro-Verifica Bear/Auditor: Rischio diluizione MODERATO; affidabilità dati verificata al 96%.",
+        "5. Piano Micro-Ordine: Ticket da €35 in frazionate a ~$9.36; invalidazione se runway < 9m o emissione S-3 diluitiva."
+      ],
+      "signal_tags": [
+        "8-K Contratto/Brevetto",
+        "Cash Flow Positivo",
+        "Post-IPO -36%"
+      ],
+      "micro_strategy": {
+        "recommended_bullet_eur": 35.0,
+        "entry_zone": "Accumulo frazionato area $8.80 - $9.64",
+        "invalidation_trigger": "Runway < 9 mesi, annuncio offerta ATM/S-3 fortemente diluitiva o contrazione ricavi > -10%.",
+        "time_horizon": "12-24 mesi (orizzonte lento post-IPO)"
+      },
+      "quant_metrics": {
+        "ticker": "LGCY",
+        "company_name": "Legacy Education Inc.",
+        "sector": "Consumer Defensive",
+        "industry": "Education & Training Services",
+        "exchange": "ASE",
+        "currency": "USD",
+        "website": "https://www.legacyed.com",
+        "business_summary": "Legacy Education Inc. provides education services to students, high school graduates, and working parents in the United States. The company offers degree programs, including Ultrasound Technician, Cardiac Sonography, and Vocational Nursing Associate of Applied Science degree, Associate Degree of Nursing; and diploma, avocational, and certificate programs, such as Clinical Medical Assisting, Dental Assisting, Medical Administrative Assisting, Medical Billing and Coding, Pharmacy Technician, Veterinary Assistant, Vocational Nursing, Phlebotomy Technician, Magnetic Resonance Imaging, Nursing Assistant, Pit and Fissure Sealant, California Dental Practice Act, Infection Control, Radiation Safety,",
+        "current_price": 9.36,
+        "ipo_date": "2024-09-26",
+        "months_since_ipo": 26.9,
+        "post_ipo_high": 14.7,
+        "post_ipo_drawdown_pct": -36.33,
+        "post_ipo_change_pct": 132.84,
+        "market_cap": 120243440.0,
+        "enterprise_value": 120489296.0,
+        "cash_and_equivalents": 21650076.0,
+        "total_debt": 21895928.0,
+        "net_cash": -245852.0,
+        "revenue_ttm": 80658088.0,
+        "revenue_growth_yoy_pct": 3.1,
+        "gross_margin_pct": 45.11,
+        "ev_to_sales": 1.49,
+        "operating_cash_flow_ttm": 2093301.0,
+        "free_cash_flow_ttm": 32263.0,
+        "monthly_burn_usd": 0.0,
+        "is_cash_flow_positive": true,
+        "runway_months": 99.0,
+        "current_ratio": 3.47,
+        "debt_to_equity": 40.52,
+        "toxic_debt_flag": false,
+        "toxic_debt_reasons": [],
+        "full_time_employees": 305,
+        "is_micro_or_small_cap": true,
+        "data_available": true
+      },
+      "screening": {
+        "passed": true,
+        "strict_ipo_window": false,
+        "filter_breakdown": {
+          "drawdown_ok": true,
+          "revenue_growth_ok": true,
+          "runway_ok": true,
+          "liquidity_no_toxic_debt": true,
+          "small_or_micro_cap": true,
+          "strict_ipo_6_24m": false
+        },
+        "quant_tags": [
+          "Post-IPO -36%",
+          "Ricavi YoY Positivi",
+          "Cash Flow Positivo",
+          "Pure Micro-Cap"
+        ]
+      },
+      "sec_filings": {
+        "ticker": "LGCY",
+        "cik": "0001836754",
+        "entity_name": "Legacy Education Inc.",
+        "sic_description": "Services-Educational Services",
+        "edgar_company_url": "https://www.sec.gov/edgar/browse/?CIK=0001836754",
+        "filings_8k": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-12-23",
+            "items": [
+              "8.01",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 8.01: Altri Eventi / Brevetti / Milestone",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 8.01: Altri Eventi / Brevetti / Milestone, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226058236/form8-k.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-12-18",
+            "items": [
+              "3.01",
+              "7.01",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 3.01: Avviso Delisting / Non Conformità",
+              "Item 7.01: Regulation FD Disclosure",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 3.01: Avviso Delisting / Non Conformità, Item 7.01: Regulation FD Disclosure, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226057455/form8-k.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-12-15",
+            "items": [
+              "5.07"
+            ],
+            "item_descriptions": [
+              "Item 5.07: Voto Azionisti"
+            ],
+            "description": "Item 5.07: Voto Azionisti",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226056859/form8-k.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-12",
+            "items": [
+              "2.02",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 2.02: Risultati Finanziari",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 2.02: Risultati Finanziari, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226051430/form8-k.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-09-29",
+            "items": [
+              "2.02",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 2.02: Risultati Finanziari",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 2.02: Risultati Finanziari, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226044865/form8-k.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-08-05",
+            "items": [
+              "8.01",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 8.01: Altri Eventi / Brevetti / Milestone",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 8.01: Altri Eventi / Brevetti / Milestone, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226036214/form8-k.htm"
+          }
+        ],
+        "filings_periodic": [
+          {
+            "form": "10-Q",
+            "filing_date": "2026-11-12",
+            "description": "10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226051374/form10-q.htm"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-09-24",
+            "description": "10-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226044147/form10-k.htm"
+          },
+          {
+            "form": "10-Q",
+            "filing_date": "2026-05-14",
+            "description": "10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226023050/form10-q.htm"
+          },
+          {
+            "form": "10-Q",
+            "filing_date": "2026-02-12",
+            "description": "10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226006392/form10-q.htm"
+          }
+        ],
+        "filings_s1_ipo": [
+          {
+            "form": "424B4",
+            "filing_date": "2024-09-27",
+            "description": "IPO Registration 424B4",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315224038419/form424b4.htm"
+          },
+          {
+            "form": "S-1/A",
+            "filing_date": "2024-09-20",
+            "description": "IPO Registration S-1/A",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315224037633/forms-1a.htm"
+          },
+          {
+            "form": "S-1/A",
+            "filing_date": "2024-09-16",
+            "description": "IPO Registration S-1/A",
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315224036270/forms-1a.htm"
+          }
+        ],
+        "filings_s3_shelf": [],
+        "shelf_dilution_risk": false,
+        "form4_transactions": [
+          {
+            "filing_date": "2026-12-09",
+            "transaction_date": "2026-12-08",
+            "insider_name": "Rohmann LeeAnn",
+            "role": "Chief Executive Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 5000.0,
+            "price_usd": 8.6731,
+            "value_usd": 43365.5,
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226056060/xslF345X06/ownership.xml"
+          },
+          {
+            "filing_date": "2026-11-10",
+            "transaction_date": "2026-11-09",
+            "insider_name": "Rohmann LeeAnn",
+            "role": "Chief Executive Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 5000.0,
+            "price_usd": 8.6539,
+            "value_usd": 43269.5,
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226050972/xslF345X06/ownership.xml"
+          },
+          {
+            "filing_date": "2026-10-13",
+            "transaction_date": "2026-10-08",
+            "insider_name": "Rohmann LeeAnn",
+            "role": "Chief Executive Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 5000.0,
+            "price_usd": 9.7693,
+            "value_usd": 48846.5,
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226046719/xslF345X06/ownership.xml"
+          },
+          {
+            "filing_date": "2026-09-09",
+            "transaction_date": "2026-08-10",
+            "insider_name": "Rohmann LeeAnn",
+            "role": "Chief Executive Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 5000.0,
+            "price_usd": 10.5559,
+            "value_usd": 52779.5,
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226041962/xslF345X06/ownership.xml"
+          },
+          {
+            "filing_date": "2026-08-11",
+            "transaction_date": "2026-08-10",
+            "insider_name": "Rohmann LeeAnn",
+            "role": "Chief Executive Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 5000.0,
+            "price_usd": 11.2999,
+            "value_usd": 56499.5,
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226037134/xslF345X06/ownership.xml"
+          },
+          {
+            "filing_date": "2026-07-09",
+            "transaction_date": "2026-07-08",
+            "insider_name": "Rohmann LeeAnn",
+            "role": "Chief Executive Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 5000.0,
+            "price_usd": 11.5005,
+            "value_usd": 57502.5,
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226032685/xslF345X06/ownership.xml"
+          },
+          {
+            "filing_date": "2026-06-09",
+            "transaction_date": "2026-06-05",
+            "insider_name": "Rohmann LeeAnn",
+            "role": "Chief Executive Officer",
+            "code": "S",
+            "acquired_or_disposed": "D",
+            "shares": 5000.0,
+            "price_usd": 10.973,
+            "value_usd": 54865.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226027934/xslF345X06/ownership.xml"
+          }
+        ],
+        "open_market_buys_count": 0,
+        "open_market_buys_usd": 0,
+        "open_market_sales_count": 7,
+        "open_market_sales_usd": 357128.0,
+        "cluster_insider_buying": false,
+        "sec_tags": [
+          "8-K Contratto / Catalyst",
+          "8-K Red Flag (Delisting/Restatement)"
+        ],
+        "status": "ok"
+      },
+      "news": {
+        "articles": [
+          {
+            "title": "Legacy Education Inc. (LGCY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FYXJySk5WZTNsQXBnV1FsTEs1Y2s1X0cwMlNLS0wxNlN3NVdZTWFxWUpBWWdhZDczUW0zQWt5R1VqY3EtazV6TVpaYkpjcXdnNWc?oc=5",
+            "published": "Sat, 19 Dec 2026 18:29:01 GMT",
+            "source": "Yahoo! Finance Canada",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "Legacy Education’s Contra Costa College Gets 3 Programs OK’d - StockTitan",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmhHNk1nN0JXa2I0YTFzZDlJLXJva2tXM0pjUkRoalZMWWR2Z1RfNE1DTXk2NGdpcTl4NzJIZlpRUnA5Rko3SUtIS2dFSE9Tb1JOTC05bmZDVEIzTHJhc0lVOUEydjNyeUdqeDI1djJZendKeUpvY21CWkxFbjlyX2RqeTRaQ05yVmo3RWRvcUdfMk5aTVNGdEI3QXFQM1JBZXk0YXBmQWRiNFEtb0ZaYkNaNng3Wmh1ak1TcHh3?oc=5",
+            "published": "Tue, 22 Dec 2026 14:00:00 GMT",
+            "source": "StockTitan",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "Legacy Education: The Next Growth Phase Is Already Underway (Rating Upgrade) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2N5dWJwMFZBdTRLUUVoMnF6aXN0c2F6X19oMkJhajI0S2FCQjI2d3dSYkZmN0ZBX2xNdzhlTkFJNFJmTVhuS1hSMXB2M0VycUk0d0JoNFZJS3hvZkFHSzNna0llQUsyZDduOUZseXE1RDNNZkpuQW9aY1ZjNDRhSDVjbGkyVEhnX1BfTXZlMHZIdE50VXZWWVEyclI4SllSQmR5OXNhQWtMaEJtNFY4Q3dldw?oc=5",
+            "published": "Sun, 27 Sep 2026 07:00:00 GMT",
+            "source": "Seeking Alpha",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "Legacy Education (LGCY) Stock Price Sinks As Enrollment Friction Clouds Growth - Simply Wall St",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc1JLVVNsQVpBN0Q5RFRsUFROVl92OGFpcjBQVDdQX19ZaTBrcTJfQ0c0Q0s0WTc2anFVYjhOZFdzdzlKY1d0UWVXUEtfVURrSDU2N3NDMzQwVmFEZGJNeURzNEtBcDJMLU1vS05DcmVwX2Y1UU9vUnRMdnFmTlJyTlNFR1VWOUpoYUE1bEJvVTkxZ3J4Z2huRjBMV2lDRkxrNDcwYl9taWpUdllmUUNva3dlSEVZWU9DdXhEOFprRGlFU1JscjNmSk9TZFdQblVIVU1DbWxGSXJtUktGUlHSAeMBQVVfeXFMUFpMOHNtY3J6b1B1NEx4dDd1M0NYQkpMbGxsMUE2Sm05bksybFM2ek1Id24xR0NtNmtPaDRJeFR6dEE3TE9xYkwzaGkxTFk1dUJvMnF4RmJfc1o0SV9rb012S2RUR0RSLWZOdVJQd0xabmVadjJGNjA0cG9jbG13SWJaSGR2WWhHTFQtUkJidmFuVm9UcGZxXzhuanE1Z092YWJmRDhab1dOb3lZWlZaVWRzZEtUUUZ1LW5iRkdnMkdDLUU2Y1NYa2piekEwZVg3SVRkOE1hQWkyRVhxUy0tdmZCQkE?oc=5",
+            "published": "Fri, 25 Sep 2026 07:00:00 GMT",
+            "source": "Simply Wall St",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "Legacy Education (LGCY) Q4 2026 Earnings Call Transcript - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEF6bnBfTC1xM2poZEczVEFDSkdxeEl3aW1RTmowY203cnpWS0xaQ0NPek5tSnAyc01ESjJkZC1mbVU5R0VjNVhRaHB4UExINmx1NnRyMnFJRk5DTXYyVHhDNlhuTll1YkJTcTRFUU8zT3U3WTJxWW5MMTFKb2pJMUVZeW1EaDJnd3loYUYwaXRCeUl1RWlla1kyOFpiNE9xSlRyVHZIbUYzVDExNTY4SkMzcw?oc=5",
+            "published": "Tue, 29 Sep 2026 07:00:00 GMT",
+            "source": "The Motley Fool",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "Legacy Education Prepares Investor Presentation Materials - StockTitan",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcFN3QUVFenp4Z3poZEFtNXBacEZlbVA0Qzkwdlc3bWpuY3RmbGpmd011LUF5QW9TbDA2V2hmX3ctVkFLZVlxQkxTQks3SE1ucjVrTk9XOGtiYThwT3Z6bS1HZzNEeEFia1BqUk5icXhjMlBsLURRN1BjOWFtVlJLcXhfbC1pSHFSVmNzMS1qQ1NkcERETktYdnl6OC03bjhWZXMyTGdWVnY4MHFSbVE?oc=5",
+            "published": "Wed, 23 Dec 2026 22:26:16 GMT",
+            "source": "StockTitan",
+            "sentiment_hint": "NEUTRAL"
+          }
+        ],
+        "catalyst_headlines_count": 0,
+        "risk_headlines_count": 0
+      },
+      "hiring_signals": {
+        "open_roles_count": null,
+        "hiring_trend": "UNKNOWN",
+        "department_focus": "Bilanciato",
+        "ats_source": "N/D",
+        "careers_url": "https://www.legacyed.com/careers",
+        "sample_roles": [],
+        "evidence_note": "Board careers proprietario o dietro JS; verifica manuale consigliata."
+      },
+      "broker_availability": [
+        {
+          "broker": "Trading 212",
+          "fractional_supported": true,
+          "zero_commission": true,
+          "min_order_amount": 1.0,
+          "min_order_currency": "EUR",
+          "fx_fee": "0.15%",
+          "italian_tax_regime": "Dichiarativo",
+          "status": "VERIFICA_MICRO_CAP",
+          "notes": "Micro-cap/listino ASE: verifica disponibilità frazionata in-app su Trading 212."
+        },
+        {
+          "broker": "Interactive Brokers (IBKR)",
+          "fractional_supported": true,
+          "zero_commission": false,
+          "min_order_amount": 1.0,
+          "min_order_currency": "USD",
+          "fx_fee": "~0.002% (min $2) o auto-FX",
+          "italian_tax_regime": "Dichiarativo",
+          "status": "DISPONIBILE_FRAZIONATO",
+          "notes": "Copertura migliore sulle small/micro-cap US; frazionate da $1, commissioni ~$0.35 (Tiered)."
+        },
+        {
+          "broker": "Trade Republic",
+          "fractional_supported": true,
+          "zero_commission": false,
+          "min_order_amount": 1.0,
+          "min_order_currency": "EUR",
+          "fx_fee": "Spread L&S Exchange",
+          "italian_tax_regime": "Amministrato / Dichiarativo (verifica IBAN IT)",
+          "status": "VERIFICA_MICRO_CAP",
+          "notes": "€1 fisso per ordine singolo (€0 in Piano Accumulo). Diverse micro-cap <$400M mancano su L&S."
+        },
+        {
+          "broker": "Scalable Capital",
+          "fractional_supported": true,
+          "zero_commission": false,
+          "min_order_amount": 1.0,
+          "min_order_currency": "EUR",
+          "fx_fee": "Spread Gettex/Xetra",
+          "italian_tax_regime": "Dichiarativo",
+          "status": "VERIFICA_MICRO_CAP",
+          "notes": "€0.99 per ordine (€0 con Prime+ sopra €250); verificare presenza su Gettex per micro-cap US."
+        },
+        {
+          "broker": "Revolut",
+          "fractional_supported": true,
+          "zero_commission": true,
+          "min_order_amount": 1.0,
+          "min_order_currency": "USD",
+          "fx_fee": "0% entro soglia piano (poi 1%)",
+          "italian_tax_regime": "Dichiarativo",
+          "status": "VERIFICA_MICRO_CAP",
+          "notes": "Ordini gratis mensili in base al piano; selezione micro-cap più ristretta."
+        },
+        {
+          "broker": "Directa SIM",
+          "fractional_supported": false,
+          "zero_commission": false,
+          "min_order_amount": 9.36,
+          "min_order_currency": "USD",
+          "fx_fee": "Inclusa",
+          "italian_tax_regime": "Regime Amministrato IT",
+          "status": "SOLO_AZIONI_INTERE",
+          "notes": "Niente frazionate. Prezzo $9.36 (~€8.61) compatibile con micro-ordine intero, ma commissione $9 US incide su ticket piccoli."
+        }
+      ],
+      "debate": {
+        "ai_engine": "hybrid (3/4 Gemini + Fallback)",
+        "bull": {
+          "headline": "Generazione di cassa positiva e nuovi corsi approvati a sconto del 36% dai massimi",
+          "core_catalysts": [
+            {
+              "title": "Espansione offerta formativa approvata",
+              "detail": "Contra Costa College ha ottenuto l'autorizzazione per 3 nuovi programmi accademici, ampliando il potenziale bacino di iscrizioni e ricavi futuri.",
+              "source_tag": "[NEWS]",
+              "impact": "MEDIO"
+            },
+            {
+              "title": "Deposito 8-K su milestone ed eventi rilevanti",
+              "detail": "Presentazione di un Form 8-K sotto Item 8.01 in data 23/12/2026 coincidente con la diffusione di nuovi materiali per presentazioni agli investitori.",
+              "source_tag": "[SEC-8K]",
+              "impact": "MEDIO"
+            },
+            {
+              "title": "Solidità patrimoniale e cash flow operativo positivo",
+              "detail": "La società vanta OCF positivo di 2,09M USD, cassa di 21,65M USD e Current Ratio di 3,47x, scambiando a un EV/Sales compresso di 1,49x dopo un drawdown del -36,33%.",
+              "source_tag": "[FIN-DATA]",
+              "impact": "ALTO"
+            }
+          ],
+          "insider_conviction_read": "Assenza totale di acquisti open market (Codice P). Il CEO LeeAnn Rohmann ha invece eseguito 7 vendite pianificate (Codice S) per 357.128 USD complessivi tra luglio e dicembre 2026.",
+          "expansion_signal": "Trend assunzioni non quantificabile dai dati pubblici [CAREERS], ma espansione confermata dall'approvazione di 3 nuovi corsi formativi presso Contra Costa College [NEWS].",
+          "bull_conviction": 42
+        },
+        "bear": {
+          "headline": "Avviso di delisting SEC Item 3.01, vendite continue del CEO e Free Cash Flow compresso a zero",
+          "red_flags": [
+            {
+              "title": "Avviso di Delisting / Non Conformità Exchange (Item 3.01)",
+              "detail": "Nel form 8-K depositato il 18/12/2026, la società ha riportato l'Item 3.01 (Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard), segnalando problemi formali di conformità ai requisiti di mantenimento della quotazione.",
+              "source_tag": "[SEC-8K]",
+              "severity": "CRITICO"
+            },
+            {
+              "title": "Scarico sistematico di azioni da parte del CEO",
+              "detail": "Il CEO LeeAnn Rohmann effettua vendite sistematiche sul mercato aperto a cadenza mensile (5.000 azioni ogni mese da luglio a dicembre 2026), per un totale di $357.128 monetizzati e zero acquisti a supporto.",
+              "source_tag": "[FORM-4]",
+              "severity": "ALTO"
+            },
+            {
+              "title": "Free Cash Flow marginale e cassa netta negativa",
+              "detail": "A fronte di $80,66M di fatturato TTM, la società ha generato un FCF anemico di soli $32.263. Il debito totale di $21,90M supera la cassa ($21,65M), azzerando la flessibilità finanziaria in assenza di reale autofinanziamento.",
+              "source_tag": "[FIN-DATA]",
+              "severity": "MEDIO"
+            },
+            {
+              "title": "Frizioni nelle iscrizioni e crescita ricavi al palo",
+              "detail": "La crescita TTM dei ricavi è scesa a un debole +3,1% YoY, mentre la stampa finanziaria segnala attriti nelle immatricolazioni ('enrollment friction') che mettono a rischio la pipeline studenti dei corsi sanitari.",
+              "source_tag": "[NEWS]",
+              "severity": "MEDIO"
+            }
+          ],
+          "dilution_risk_level": "MODERATO",
+          "burn_and_balance_sheet_audit": "La società non brucia cassa nell'immediato e vanta un current ratio di 3,47, ma il Free Cash Flow TTM di appena $32k su oltre $80M di vendite evidenzia una conversione di cassa pressoché inesistente. Con un debito di $21,9M a fronte di $21,65M di liquidità (net cash negativo), qualsiasi shock operativo o contenzioso regolatorio costringerebbe il management a ricorrere al mercato azionario per rifinanziarsi.",
+          "bear_severity": 72
+        },
+        "auditor": {
+          "verification_score": 96,
+          "overall_reliability": "ALTA",
+          "accounting_sanity_check": "Matematica contabile verificata: Net Cash pari a -245.852 USD (Cassa 21,65M USD - Debito 21,90M USD). Runway a 99 mesi coerente con flusso di cassa positivo (OCF 2,09M USD, FCF 32.263 USD, burn rate mensile 0). Post-IPO drawdown di -36,33% esatto rispetto al picco di 14,70 USD. Form 4 verificate: 0 acquisti (Codice P) e 7 vendite sistematiche del CEO LeeAnn Rohmann (Codice S) per 357.128 USD.",
+          "verified_facts": [
+            "Filing Form 8-K del 18/12/2026 recante Item 3.01 (Notice of Delisting or Failure to Satisfy Continued Listing Rule).",
+            "Liquidità totale di 21,65M USD a fronte di un debito totale di 21,90M USD (Net Cash negativo per -245.852 USD).",
+            "Free Cash Flow TTM compresso a soli 32.263 USD su un fatturato di 80,66M USD (+3,1% YoY).",
+            "Totale assenza di acquisti insider open market e confermate 7 vendite programmate del CEO per 357.128 USD.",
+            "Nessun filing S-3 shelf attivo registrato nei dati SEC al momento dell'analisi."
+          ],
+          "challenged_claims": [
+            {
+              "agent": "BULL",
+              "claim": "Solidità patrimoniale complessiva basata su cassa di 21,65M USD e current ratio di 3,47x",
+              "audit_verdict": "ESAGERAZIONE",
+              "correction": "Sebbene la liquidità a breve termine sia adeguata (Current Ratio 3,47x), il debito totale (21,90M USD) supera la cassa, determinando una cassa netta negativa (-245k USD) e un FCF TTM pressoché nullo (32k USD), oltre alla presenza di un avviso di non conformità di borsa (Item 3.01)."
+            },
+            {
+              "agent": "BEAR",
+              "claim": "Rischio diluizione classificato come MODERATO con potenziale ricorso forzato all'equity market",
+              "audit_verdict": "NON_VERIFICATO",
+              "correction": "I dati SEC mostrano l'assenza di filing S-3 shelf attivi e 'shelf_dilution_risk: false'. L'eventualità di emissioni azionarie rimane ipotetica e non supportata da strumenti di offerta già depositati."
+            }
+          ]
+        }
+      }
+    },
+    "MP": {
+      "ticker": "MP",
+      "company_name": "MP Materials Corp.",
+      "sector": "Basic Materials",
+      "industry": "Other Industrial Metals & Mining",
+      "exchange": "NYQ",
+      "analyzed_at": "2026-12-25T19:45:49.273138+00:00",
+      "asymmetry_score": 86,
+      "verdict_label": "STRONG_ASYMMETRIC_BUY",
+      "sub_scores": {
+        "catalyst_strength": 22,
+        "financial_survival_runway": 21,
+        "insider_alignment": 19,
+        "valuation_asymmetry": 10,
+        "audit_confidence": 14
+      },
+      "thesis_5_lines": [
+        "MP è l'unico polo integrato di terre rare e magneti permanenti NdFeB in Occidente, potenziato dall'imminente bando della difesa USA sulle forniture cinesi.",
+        "Fondamentali solidi con 1,34 miliardi di dollari in cassa, runway di 39,1 mesi e ricavi TTM in crescita eccezionale del +190,9% YoY.",
+        "Forte segnale di allineamento insider tramite cluster buying sul mercato aperto per oltre 3,57M$ (CFO, COO, Director) a prezzi compresi tra 35$ e 37$.",
+        "L'elevato burn rate da Capex espansivo e il programma shelf S-3 sono ampiamente tamponati da una cassa netta positiva di 354M$ verificata dall'Auditor.",
+        "Micro-allocazione frazionata da 40 EUR su eventuali ritracciamenti verso l'area acquisti insider ($35-$38), invalidazione sotto 28$ e orizzonte a 18-24 mesi."
+      ],
+      "signal_tags": [
+        "INSIDER_CLUSTER_BUY",
+        "DEFENSE_TAILWIND",
+        "RARE_EARTHS_MONOPOLY",
+        "HYPER_GROWTH_REVENUE",
+        "EXTENDED_RUNWAY",
+        "DRAWDOWN_RECOVERY"
+      ],
+      "micro_strategy": {
+        "recommended_bullet_eur": 40,
+        "entry_zone": "Accumulo frazionato tra $36.00 e $39.50",
+        "invalidation_trigger": "Rottura decisa del supporto strutturale a $28.00 o annuncio di offerta secondaria S-3 fortemente diluitiva a forte sconto",
+        "time_horizon": "18-24 mesi"
+      },
+      "quant_metrics": {
+        "ticker": "MP",
+        "company_name": "MP Materials Corp.",
+        "sector": "Basic Materials",
+        "industry": "Other Industrial Metals & Mining",
+        "exchange": "NYQ",
+        "currency": "USD",
+        "website": "https://mpmaterials.com",
+        "business_summary": "MP Materials Corp., together with its subsidiaries, produces rare earth materials in the Western Hemisphere. It operates in two segments, Materials and Magnetics. The Materials segment owns and operates the Mountain Pass Rare Earth Mine and Processing facility located near Mountain Pass, San Bernardino County, California. The Magnetics segment produces magnetic precursor products, including NdPr metal; and manufactures NdFeB permanent magnets. MP Materials Corp. was founded in 2017 and is headquartered in Las Vegas, Nevada.",
+        "current_price": 41.56,
+        "ipo_date": "2020-06-22",
+        "months_since_ipo": 78.1,
+        "post_ipo_high": 100.25,
+        "post_ipo_drawdown_pct": -58.54,
+        "post_ipo_change_pct": 315.6,
+        "market_cap": 7408817152.0,
+        "enterprise_value": 7468133888.0,
+        "cash_and_equivalents": 1337911040.0,
+        "total_debt": 983617024.0,
+        "net_cash": 354294016.0,
+        "revenue_ttm": 518456992.0,
+        "revenue_growth_yoy_pct": 190.9,
+        "gross_margin_pct": 46.53,
+        "ev_to_sales": 14.4,
+        "operating_cash_flow_ttm": -54611000.0,
+        "free_cash_flow_ttm": -410353376.0,
+        "monthly_burn_usd": 34196114.67,
+        "is_cash_flow_positive": false,
+        "runway_months": 39.1,
+        "current_ratio": 6.75,
+        "debt_to_equity": 41.61,
+        "toxic_debt_flag": false,
+        "toxic_debt_reasons": [],
+        "full_time_employees": 998,
+        "is_micro_or_small_cap": false,
+        "data_available": true
+      },
+      "screening": {
+        "passed": false,
+        "strict_ipo_window": false,
+        "filter_breakdown": {
+          "drawdown_ok": true,
+          "revenue_growth_ok": true,
+          "runway_ok": true,
+          "liquidity_no_toxic_debt": true,
+          "small_or_micro_cap": false,
+          "strict_ipo_6_24m": false
+        },
+        "quant_tags": [
+          "Post-IPO -59%",
+          "Ricavi +191% YoY",
+          "Runway 39m",
+          "Net Cash Positiva"
+        ]
+      },
+      "sec_filings": {
+        "ticker": "MP",
+        "cik": "0001801368",
+        "entity_name": "MP Materials Corp. / DE",
+        "sic_description": "Metal Mining",
+        "edgar_company_url": "https://www.sec.gov/edgar/browse/?CIK=0001801368",
+        "filings_8k": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-12-17",
+            "items": [
+              "5.02",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 5.02: Cambio Dirigenti / CdA",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 5.02: Cambio Dirigenti / CdA, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000059/mp-20261217.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-05",
+            "items": [
+              "2.02",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 2.02: Risultati Finanziari",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 2.02: Risultati Finanziari, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000056/mp-20261105.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-08-06",
+            "items": [
+              "2.02",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 2.02: Risultati Finanziari",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 2.02: Risultati Finanziari, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000047/mp-20260806.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-06-10",
+            "items": [
+              "5.07"
+            ],
+            "item_descriptions": [
+              "Item 5.07: Voto Azionisti"
+            ],
+            "description": "Item 5.07: Voto Azionisti",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000035/mp-20260609.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-05-07",
+            "items": [
+              "2.02",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 2.02: Risultati Finanziari",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 2.02: Risultati Finanziari, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000027/mp-20260507.htm"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-02-26",
+            "items": [
+              "2.02",
+              "9.01"
+            ],
+            "item_descriptions": [
+              "Item 2.02: Risultati Finanziari",
+              "Item 9.01: Bilanci ed Exhibit"
+            ],
+            "description": "Item 2.02: Risultati Finanziari, Item 9.01: Bilanci ed Exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000007/mp-20260226.htm"
+          }
+        ],
+        "filings_periodic": [
+          {
+            "form": "10-Q",
+            "filing_date": "2026-11-06",
+            "description": "10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+          },
+          {
+            "form": "10-Q",
+            "filing_date": "2026-08-07",
+            "description": "10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000048/mp-20260630.htm"
+          },
+          {
+            "form": "10-Q",
+            "filing_date": "2026-05-08",
+            "description": "10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000029/mp-20260331.htm"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-02-26",
+            "description": "10-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm"
+          }
+        ],
+        "filings_s1_ipo": [
+          {
+            "form": "S-1/A",
+            "filing_date": "2020-12-22",
+            "description": "S-1/A",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000119312520324531/d48477ds1a.htm"
+          },
+          {
+            "form": "S-1",
+            "filing_date": "2020-12-09",
+            "description": "S-1",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000119312520313937/d48477ds1.htm"
+          },
+          {
+            "form": "424B4",
+            "filing_date": "2020-05-01",
+            "description": "FINAL PROSPECTUS",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000119312520129430/d869083d424b4.htm"
+          }
+        ],
+        "filings_s3_shelf": [
+          {
+            "form": "424B5",
+            "filing_date": "2025-07-18",
+            "description": "Shelf / ATM Takedown 424B5 (Rischio Diluizione)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000119312525160635/d923027d424b5.htm"
+          },
+          {
+            "form": "424B5",
+            "filing_date": "2025-07-16",
+            "description": "Shelf / ATM Takedown 424B5 (Rischio Diluizione)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000119312525159973/d923027d424b5.htm"
+          },
+          {
+            "form": "S-3ASR",
+            "filing_date": "2025-02-28",
+            "description": "Shelf / ATM Takedown S-3ASR (Rischio Diluizione)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000119312525042483/d854854ds3asr.htm"
+          }
+        ],
+        "shelf_dilution_risk": true,
+        "form4_transactions": [
+          {
+            "filing_date": "2026-11-17",
+            "transaction_date": "2026-11-17",
+            "insider_name": "Corbett Ryan",
+            "role": "Chief Financial Officer",
+            "code": "P",
+            "acquired_or_disposed": "A",
+            "shares": 2627.0,
+            "price_usd": 34.86,
+            "value_usd": 91577.22,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000183168626000014/xslF345X06/wk-form4_1794964129.xml"
+          },
+          {
+            "filing_date": "2026-11-16",
+            "transaction_date": "2026-11-16",
+            "insider_name": "Corbett Ryan",
+            "role": "Chief Financial Officer",
+            "code": "P",
+            "acquired_or_disposed": "A",
+            "shares": 3500.0,
+            "price_usd": 36.75,
+            "value_usd": 128625.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000183168626000012/xslF345X06/wk-form4_1794877813.xml"
+          },
+          {
+            "filing_date": "2026-11-12",
+            "transaction_date": "2026-11-10",
+            "insider_name": "Rosenthal Michael Stuart",
+            "role": "Chief Operating Officer",
+            "code": "P",
+            "acquired_or_disposed": "A",
+            "shares": 17000.0,
+            "price_usd": 36.27,
+            "value_usd": 616590.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000183205026000010/xslF345X06/wk-form4_1794484251.xml"
+          },
+          {
+            "filing_date": "2026-11-12",
+            "transaction_date": "2026-11-10",
+            "insider_name": "Rosenthal Michael Stuart",
+            "role": "Chief Operating Officer",
+            "code": "P",
+            "acquired_or_disposed": "A",
+            "shares": 10000.0,
+            "price_usd": 37.2,
+            "value_usd": 372000.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000183205026000010/xslF345X06/wk-form4_1794484251.xml"
+          },
+          {
+            "filing_date": "2026-11-12",
+            "transaction_date": "2026-11-11",
+            "insider_name": "Rosenthal Michael Stuart",
+            "role": "Chief Operating Officer",
+            "code": "P",
+            "acquired_or_disposed": "A",
+            "shares": 5000.0,
+            "price_usd": 37.3,
+            "value_usd": 186500.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000183205026000010/xslF345X06/wk-form4_1794484251.xml"
+          },
+          {
+            "filing_date": "2026-11-12",
+            "transaction_date": "2026-11-10",
+            "insider_name": "WEISENBURGER RANDALL J",
+            "role": "Director",
+            "code": "P",
+            "acquired_or_disposed": "A",
+            "shares": 55000.0,
+            "price_usd": 36.0,
+            "value_usd": 1980000.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000103160926000009/xslF345X06/wk-form4_1794483689.xml"
+          },
+          {
+            "filing_date": "2026-11-12",
+            "transaction_date": "2026-11-10",
+            "insider_name": "Corbett Ryan",
+            "role": "Chief Financial Officer",
+            "code": "P",
+            "acquired_or_disposed": "A",
+            "shares": 2700.0,
+            "price_usd": 36.84,
+            "value_usd": 99468.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000183168626000010/xslF345X06/wk-form4_1794483446.xml"
+          },
+          {
+            "filing_date": "2026-11-12",
+            "transaction_date": "2026-11-10",
+            "insider_name": "Corbett Ryan",
+            "role": "Chief Financial Officer",
+            "code": "P",
+            "acquired_or_disposed": "A",
+            "shares": 2776.0,
+            "price_usd": 35.68,
+            "value_usd": 99047.68,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000183168626000010/xslF345X06/wk-form4_1794483446.xml"
+          },
+          {
+            "filing_date": "2026-10-13",
+            "transaction_date": "2026-10-13",
+            "insider_name": "Infuso David Gregory",
+            "role": "Chief Accounting Officer",
+            "code": "F",
+            "acquired_or_disposed": "D",
+            "shares": 338.0,
+            "price_usd": 42.43,
+            "value_usd": 14341.34,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000205914026000010/xslF345X06/wk-form4_1791937737.xml"
+          },
+          {
+            "filing_date": "2026-09-30",
+            "transaction_date": "2026-09-30",
+            "insider_name": "DUCKWORTH CONNIE K",
+            "role": "Director",
+            "code": "A",
+            "acquired_or_disposed": "A",
+            "shares": 740.0,
+            "price_usd": 0.0,
+            "value_usd": 0.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000052/xslF345X06/wk-form4_1790814277.xml"
+          },
+          {
+            "filing_date": "2026-06-30",
+            "transaction_date": "2026-06-30",
+            "insider_name": "DUCKWORTH CONNIE K",
+            "role": "Director",
+            "code": "A",
+            "acquired_or_disposed": "A",
+            "shares": 624.0,
+            "price_usd": 0.0,
+            "value_usd": 0.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000043/xslF345X06/wk-form4_1782865877.xml"
+          },
+          {
+            "filing_date": "2026-06-15",
+            "transaction_date": "2026-06-15",
+            "insider_name": "DUCKWORTH CONNIE K",
+            "role": "Director",
+            "code": "M",
+            "acquired_or_disposed": "A",
+            "shares": 3998.0,
+            "price_usd": 0.0,
+            "value_usd": 0.0,
+            "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000041/xslF345X06/wk-form4_1781568190.xml"
+          }
+        ],
+        "open_market_buys_count": 8,
+        "open_market_buys_usd": 3573807.9,
+        "open_market_sales_count": 0,
+        "open_market_sales_usd": 0,
+        "cluster_insider_buying": true,
+        "sec_tags": [
+          "Insider Buying (Form 4)",
+          "Cluster Insider Buying",
+          "Rischio Diluizione (S-3/424B5)"
+        ],
+        "status": "ok"
+      },
+      "news": {
+        "articles": [
+          {
+            "title": "China Could Ban Rare-Earth Exports. These 3 U.S.-backed Mining Stocks Are Surging. - Barron's",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5",
+            "published": "Wed, 23 Dec 2026 14:29:29 GMT",
+            "source": "Barron's",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "Why MP Materials Stock Popped on Wednesday - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWFYX1BBSVhoV1pvLTFuZmJnVW5BblkxS1dWYnNSTE9rYTU1VThOU2ZOOFJKSkxFMjBuMjlYaHJaeC1ZcWg3LVpPeXpjWjZraFg2eHZTSkpPOTcwdjhNV0FyTGJ6LWR6OFhwXzI5Q2NmWkNLeVo3bWUwQ0pmTDlMY1k4V24zRExrUDgzUnpn?oc=5",
+            "published": "Wed, 23 Dec 2026 20:17:44 GMT",
+            "source": "The Motley Fool",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "US Premarket Movers for December 24, 2026 - Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHd6bm1BUjNHY0FWU2RVal9qUFRhZlNya3JWRHA5YXNHMXFISS1TZTdXd1pGUXQwVVJiQ1N0LVhCbkFiQ01GckN1aDVQS05DaU41WWZSNk5pVXNfLW5jY0pqRWJRR3NuckhvaVZBLXRkbHRXd3IwTFNhUkZzNVE4dkhwazk3ZkJiLTVOR055MUc2dmVoTTg1UzhYZXVjcWxEV2RSdzdSNzBNT3J1T2Jj?oc=5",
+            "published": "Thu, 24 Dec 2026 12:44:06 GMT",
+            "source": "Bloomberg.com",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "Why Did MP Materials Stock Gain 14% on Tuesday? - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORlBQVURYU1ozQXpTMTJDV1JKMUpaNlpBMmZ3NXdEWHotZVBYcWpscF9jN0NCeVE1VFBqRlBoOFNhMmpLWjRTNkxwYmNwczdsR1p3ajhtcXhOWXYxLVRnM1F6ajdPQW1vYk1QSWZzSlVXUkZnSlZDU3Y5RmVrbUttdw?oc=5",
+            "published": "Wed, 23 Dec 2026 06:19:32 GMT",
+            "source": "TipRanks",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "MP Materials rises 13% as recent gains extend (MP) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdk9GdEdVTFFmTGhVcUFSdmFZX05XanUxXzl2c0xsLWhaMjJzYWRmWmctY2pwNGlxdGpWbTlWem1zRFZmb1BhekN6WFFOYnpGNFgwcFZJVU9aZXF3cVBzUHBpMk9hakoydkZod0hhTXQxbzMtTmhSdkZ4S1hadlMzSWRVeHkwOHNXMkE?oc=5",
+            "published": "Tue, 22 Dec 2026 15:37:50 GMT",
+            "source": "Seeking Alpha",
+            "sentiment_hint": "NEUTRAL"
+          },
+          {
+            "title": "MP Materials, USA Rare Earth Stocks Rise With Pentagon's China Magnet Ban 10 Days Away - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSU5ZTnVPQ2JyQUc3Z0RwNWdiTXl0QTZqdWRDbzJUeWN3Q3A4cWdrVnNNUU5VX1RmYnJIdTR3bGhVNndBNE9PS1JkaE93b0F2dmNIUWEyaWhkY211cmo3VWxRMzdlMVp0Tm5sdlZPS3FhYUZONlpHQnlZNEtNcGdpRWxIYXA4TS1jeDdUM3N4RzBOYjJfcFFVcWl2NXM3Z3pPR1dybVRQZmw1cUx5aVVLSWJ5ZDNWYU54aGtoSy01TDFkRi0yMVFLcUNmYzFVQmpHelp4QVlsQ1N1WHJsUmc?oc=5",
+            "published": "Tue, 22 Dec 2026 14:05:57 GMT",
+            "source": "Benzinga",
+            "sentiment_hint": "NEUTRAL"
+          }
+        ],
+        "catalyst_headlines_count": 0,
+        "risk_headlines_count": 0
+      },
+      "hiring_signals": {
+        "open_roles_count": null,
+        "hiring_trend": "UNKNOWN",
+        "department_focus": "Bilanciato",
+        "ats_source": "N/D",
+        "careers_url": "https://mpmaterials.com/careers",
+        "sample_roles": [],
+        "evidence_note": "Board careers proprietario o dietro JS; verifica manuale consigliata."
+      },
+      "broker_availability": [
+        {
+          "broker": "Trading 212",
+          "fractional_supported": true,
+          "zero_commission": true,
+          "min_order_amount": 1.0,
+          "min_order_currency": "EUR",
+          "fx_fee": "0.15%",
+          "italian_tax_regime": "Dichiarativo",
+          "status": "DISPONIBILE_0_COMM",
+          "notes": "MP negoziabile frazionato da €1 su NYQ; commissione 0% (solo 0.15% FX)."
+        },
+        {
+          "broker": "Interactive Brokers (IBKR)",
+          "fractional_supported": true,
+          "zero_commission": false,
+          "min_order_amount": 1.0,
+          "min_order_currency": "USD",
+          "fx_fee": "~0.002% (min $2) o auto-FX",
+          "italian_tax_regime": "Dichiarativo",
+          "status": "DISPONIBILE_FRAZIONATO",
+          "notes": "Copertura migliore sulle small/micro-cap US; frazionate da $1, commissioni ~$0.35 (Tiered)."
+        },
+        {
+          "broker": "Trade Republic",
+          "fractional_supported": true,
+          "zero_commission": false,
+          "min_order_amount": 1.0,
+          "min_order_currency": "EUR",
+          "fx_fee": "Spread L&S Exchange",
+          "italian_tax_regime": "Amministrato / Dichiarativo (verifica IBAN IT)",
+          "status": "DISPONIBILE_FRAZIONATO",
+          "notes": "€1 fisso per ordine singolo (€0 in Piano Accumulo). Diverse micro-cap <$400M mancano su L&S."
+        },
+        {
+          "broker": "Scalable Capital",
+          "fractional_supported": true,
+          "zero_commission": false,
+          "min_order_amount": 1.0,
+          "min_order_currency": "EUR",
+          "fx_fee": "Spread Gettex/Xetra",
+          "italian_tax_regime": "Dichiarativo",
+          "status": "DISPONIBILE_FRAZIONATO",
+          "notes": "€0.99 per ordine (€0 con Prime+ sopra €250); verificare presenza su Gettex per micro-cap US."
+        },
+        {
+          "broker": "Revolut",
+          "fractional_supported": true,
+          "zero_commission": true,
+          "min_order_amount": 1.0,
+          "min_order_currency": "USD",
+          "fx_fee": "0% entro soglia piano (poi 1%)",
+          "italian_tax_regime": "Dichiarativo",
+          "status": "DISPONIBILE_0_COMM",
+          "notes": "Ordini gratis mensili in base al piano; selezione micro-cap più ristretta."
+        },
+        {
+          "broker": "Directa SIM",
+          "fractional_supported": false,
+          "zero_commission": false,
+          "min_order_amount": 41.56,
+          "min_order_currency": "USD",
+          "fx_fee": "Inclusa",
+          "italian_tax_regime": "Regime Amministrato IT",
+          "status": "SOLO_AZIONI_INTERE",
+          "notes": "Niente frazionate e 1 azione ($41.56, ~€38.24) supera il micro-ticket da €35."
+        }
+      ],
+      "debate": {
+        "ai_engine": "hybrid (2/4 Gemini + Fallback)",
+        "bull": {
+          "headline": "MP Materials: massiccio cluster buying insider ($3,57M) e crescita ricavi +191% su spinta geopolitica",
+          "core_catalysts": [
+            {
+              "title": "Cluster Buying Insider sul Mercato Aperto",
+              "detail": "Nel mese di novembre 2026 sono stati registrati 8 acquisti con Codice P per un controvalore totale di oltre 3,57 milioni di dollari da parte di C-level e Board (CFO Corbett Ryan, COO Rosenthal Michael e Director Weisenburger Randall per 1,98M$), senza alcuna vendita registrata.",
+              "source_tag": "[FORM-4]",
+              "impact": "ALTO"
+            },
+            {
+              "title": "Iper-crescita dei Ricavi e Ampia Runway di Cassa",
+              "detail": "I ricavi TTM hanno raggiunto 518,46M$ con una crescita YoY del 190,9% e un margine lordo del 46,53%. La società dispone di 1,34 miliardi di dollari in cassa (354M$ di cassa netta), garantendo una runway stimata di 39,1 mesi a fronte del capex espansivo.",
+              "source_tag": "[FIN-DATA]",
+              "impact": "ALTO"
+            },
+            {
+              "title": "Catalizzatori Geopolitici e Normativi Favorevoli",
+              "detail": "Articoli e report recenti evidenziano un forte vento a favore per l'offerta interna di terre rare, alimentato dall'imminente divieto del Pentagono sui magneti cinesi e dalle potenziali restrizioni all'export da parte di Pechino.",
+              "source_tag": "[NEWS]",
+              "impact": "ALTO"
+            },
+            {
+              "title": "Asimmetria Valutativa post-Drawdown",
+              "detail": "Il titolo scambia a 41,56$, segnando un drawdown del -58,54% rispetto al massimo post-IPO di 100,25$, offrendo un profilo asimmetrico a fronte di fondamentali in forte espansione top-line.",
+              "source_tag": "[FIN-DATA]",
+              "impact": "MEDIO"
+            }
+          ],
+          "insider_conviction_read": "Convinzione estremamente solida: il Director Weisenburger ha investito 1,98M$ a 36,00$, affiancato da acquisti multipli del COO Rosenthal (~1,17M$) e del CFO Corbett (~220k$), tutti eseguiti a mercato (Codice P) a metà novembre 2026 senza alcuna transazione di vendita.",
+          "expansion_signal": "Dati careers proprietari non direttamente tracciabili dal feed ATS, ma la pipeline commerciale e l'espansione industriale nei segmenti Materials e Magnetics sono confermate dalla crescita a tripla cifra del fatturato (+190,9%).",
+          "bull_conviction": 85
+        },
+        "bear": {
+          "headline": "Allerta diluizione e burn rate su MP",
+          "red_flags": [
+            {
+              "title": "Cash Burn Attivo ($34.2M/mese)",
+              "detail": "Cash flow effettivo negativo (OCF -$54.6M, FCF -$410.4M). Autonomia di cassa stimata in 39.1 mesi.",
+              "source_tag": "[FIN-DATA]",
+              "severity": "MEDIO"
+            },
+            {
+              "title": "Rischio Diluizione Attivo (Depositi S-3/424B5 o 8-K Item 3.02)",
+              "detail": "Rilevati 3 moduli S-3/424B5 recenti o emissioni non registrate: la società può emettere nuove azioni diluendo i micro-azionisti.",
+              "source_tag": "[SEC-S3]",
+              "severity": "ALTO"
+            }
+          ],
+          "dilution_risk_level": "ALTO",
+          "burn_and_balance_sheet_audit": "Cassa $1.34B, Debito $983.6M, Current Ratio 6.75x. Burn mensile $34.2M.",
+          "bear_severity": 48
+        },
+        "auditor": {
+          "verification_score": 92,
+          "overall_reliability": "ALTA",
+          "accounting_sanity_check": "Coerenza verificata: Net Cash $354.3M, Runway 39.1 mesi, Form 4 Codice P separato correttamente da grant (Codice A/M).",
+          "verified_facts": [
+            "Bilancio: Cassa $1.34B vs Debito Totale $983.6M (Net Cash: $354.3M).",
+            "Runway calcolata: $1.34B / $34.2M al mese = 39.1 mesi.",
+            "Form 4 SEC: verificati 8 acquisti reali Codice P vs 0 vendite Codice S (esclusi grant/opzioni).",
+            "Drawdown post-IPO confermato a -58.54% rispetto al picco di $100."
+          ],
+          "challenged_claims": []
+        }
+      }
     }
   },
   "micro_orders": [
@@ -43520,14 +44648,8 @@
       "status": "APERTO",
       "created_at": "2026-11-19T08:01:44.148135+00:00",
       "last_live_price_usd": 6.32,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 6.69,
-          "pnl_pct": 4.53,
-          "ai_score": 73
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 6.89,
@@ -43701,6 +44823,12 @@
           "price_usd": 6.32,
           "pnl_pct": -1.25,
           "ai_score": 73
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 6.32,
+          "pnl_pct": -1.25,
+          "ai_score": 73
         }
       ],
       "take_profit_pct": 80.0,
@@ -43721,18 +44849,12 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 56.44,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 57.14,
-          "pnl_pct": 7.67,
-          "ai_score": 76
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 58.06,
@@ -43906,6 +45028,12 @@
           "price_usd": 56.44,
           "pnl_pct": 6.35,
           "ai_score": 76
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 56.44,
+          "pnl_pct": 6.35,
+          "ai_score": 76
         }
       ],
       "initial_thesis": "1. Tesi Core: Rocket Lab Corporation (RKLB) tratta a -64.85% dal picco post-IPO; driver principale: Crescita Ricavi YoY +72.7% vs Prezzo Scontato (-64.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +72.7% con cassa di $4.61B e runway di 99.0 mesi (Net Cash $4.49B).",
@@ -43934,18 +45062,12 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 237.96,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 241.25,
-          "pnl_pct": 2.46,
-          "ai_score": 75
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 241.11,
@@ -44119,6 +45241,12 @@
           "price_usd": 237.96,
           "pnl_pct": 1.06,
           "ai_score": 75
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 237.96,
+          "pnl_pct": 1.06,
+          "ai_score": 75
         }
       ],
       "initial_thesis": "1. Tesi Core: Dave Inc. (DAVE) tratta a -52.05% dal picco post-IPO; driver principale: Crescita Ricavi YoY +31.2% vs Prezzo Scontato (-52.0% dal picco). 2. Sopravvivenza: Ricavi YoY a +31.2% con cassa di $334.1M e Cash Flow Positivo (Net Cash $65.3M).",
@@ -44146,18 +45274,12 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 98.8,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 93.78,
-          "pnl_pct": -0.61,
-          "ai_score": 77
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 92.02,
@@ -44331,6 +45453,12 @@
           "price_usd": 98.8,
           "pnl_pct": 4.71,
           "ai_score": 77
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 98.8,
+          "pnl_pct": 4.71,
+          "ai_score": 77
         }
       ],
       "initial_thesis": "TransMedics rivoluziona i trapianti d'organo con la piattaforma proprietaria OCS, registrando una crescita esponenziale dei ricavi (+41,1% YoY a $727,6M). Generazione di cassa pienamente positiva con $112,4M di OCF, FCF a $21,9M e $493M di liquidità che azzerano il burn rate e garantiscono autonomia a lungo termine.",
@@ -44358,18 +45486,12 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 7.57,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 7.9,
-          "pnl_pct": -0.63,
-          "ai_score": 79
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 7.97,
@@ -44543,6 +45665,12 @@
           "price_usd": 7.57,
           "pnl_pct": -4.78,
           "ai_score": 79
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 7.57,
+          "pnl_pct": -4.78,
+          "ai_score": 79
         }
       ],
       "initial_thesis": "1. Tesi Core: Embecta Corp. (EMBC) tratta a -81.25% dal picco post-IPO; driver principale: Crescita Ricavi YoY +13.1% vs Prezzo Scontato (-81.2% dal picco). 2. Sopravvivenza: Ricavi YoY a +13.1% con cassa di $184.0M e Cash Flow Positivo (Net Cash -$1.27B).",
@@ -44570,18 +45698,12 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 3.61,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 3.72,
-          "pnl_pct": -5.1,
-          "ai_score": 81
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 3.7,
@@ -44755,6 +45877,12 @@
           "price_usd": 3.61,
           "pnl_pct": -7.91,
           "ai_score": 81
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 3.61,
+          "pnl_pct": -7.91,
+          "ai_score": 81
         }
       ],
       "initial_thesis": "1. Tesi Core: Auna SA (AUNA) tratta a -63.87% dal picco post-IPO; driver principale: Crescita Ricavi YoY +18.6% vs Prezzo Scontato (-63.9% dal picco). 2. Sopravvivenza: Ricavi YoY a +18.6% con cassa di $616.6M e Cash Flow Positivo (Net Cash -$3.18B).",
@@ -44782,18 +45910,12 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 16.0,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 14.26,
-          "pnl_pct": -6.8,
-          "ai_score": 78
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 16.26,
@@ -44967,6 +46089,12 @@
           "price_usd": 16.0,
           "pnl_pct": 4.58,
           "ai_score": 78
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 16.0,
+          "pnl_pct": 4.58,
+          "ai_score": 78
         }
       ],
       "initial_thesis": "1. Tesi Core: Nurix Therapeutics, Inc. (NRIX) tratta a -70.79% dal picco post-IPO; driver principale: Crescita Ricavi YoY +8426.3% vs Prezzo Scontato (-70.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +8426.3% con cassa di $1.05B e Cash Flow Positivo (Net Cash $982.9M).",
@@ -44994,18 +46122,12 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 11.845,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 12.01,
-          "pnl_pct": -1.31,
-          "ai_score": 77
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 11.82,
@@ -45179,6 +46301,12 @@
           "price_usd": 11.845,
           "pnl_pct": -2.67,
           "ai_score": 77
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 11.845,
+          "pnl_pct": -2.67,
+          "ai_score": 77
         }
       ],
       "initial_thesis": "Piattaforma leader in digital forensics con catalizzatore asimmetrico nel passaggio al modello SaaS e integrazione di suite investigative basate su AI (Inseyets). Fondamentali eccellenti con $460M di cassa netta, FCF positivo a $131,4M, margini lordi all'82% e ricavi in espansione del +18,2% YoY senza burn rate.",
@@ -45310,18 +46438,12 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 46.22,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-09T00:53:12.709082+00:00",
-          "price_usd": 46.6,
-          "pnl_pct": -1.12,
-          "ai_score": 75
-        },
         {
           "ts": "2026-12-10T04:29:35.913334+00:00",
           "price_usd": 47.51,
@@ -45492,6 +46614,12 @@
         },
         {
           "ts": "2026-12-25T00:28:17.623092+00:00",
+          "price_usd": 46.22,
+          "pnl_pct": -1.93,
+          "ai_score": 75
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
           "price_usd": 46.22,
           "pnl_pct": -1.93,
           "ai_score": 75
@@ -45734,7 +46862,7 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 46.43,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
@@ -45913,6 +47041,12 @@
           "price_usd": 46.43,
           "pnl_pct": 28.12,
           "ai_score": 80
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 46.43,
+          "pnl_pct": 28.12,
+          "ai_score": 80
         }
       ],
       "initial_thesis": "Piattaforma tecnologica assicurativa a tre lati in iper-crescita, supportata dall'imminente inclusione catalizzatrice nel Russell 3000 Index. Fondamentali d'eccellenza con ricavi a +150,8% YoY ($728M TTM), FCF positivo di $249M e $220M di cassa netta priva di debito tossico.",
@@ -45940,7 +47074,7 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 146.73,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
@@ -46119,6 +47253,12 @@
           "price_usd": 146.73,
           "pnl_pct": 0.38,
           "ai_score": 77
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 146.73,
+          "pnl_pct": 0.38,
+          "ai_score": 77
         }
       ],
       "initial_thesis": "Piattaforma BNPL ad alta trazione con espansione commerciale convalidata da accordi 8-K e forte leva operativa sui pagamenti rateali. Solidità finanziaria provata da 91,9M$ di Free Cash Flow TTM, ricavi in crescita del +42,6% YoY e piena autosufficienza di cassa.",
@@ -46146,7 +47286,7 @@
       "take_profit_pct": 80.0,
       "stop_loss_pct": -30.0,
       "last_live_price_usd": 2.93,
-      "last_monitored_at": "2026-12-25T00:28:17.623092+00:00",
+      "last_monitored_at": "2026-12-25T19:45:49.788750+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
@@ -46313,6 +47453,12 @@
           "price_usd": 2.93,
           "pnl_pct": -14.33,
           "ai_score": 86
+        },
+        {
+          "ts": "2026-12-25T19:45:49.788750+00:00",
+          "price_usd": 2.93,
+          "pnl_pct": -14.33,
+          "ai_score": 86
         }
       ],
       "initial_thesis": "1. Tesi Core: Teamshares Inc. (TMS) tratta a -74.13% dal picco post-IPO; driver principale: Crescita Ricavi YoY +24.1% vs Prezzo Scontato (-74.1% dal picco). 2. Sopravvivenza: Ricavi YoY a +24.1% con cassa di $267.2M e runway di 71.4 mesi (Net Cash -$85.1M).",
@@ -46323,6 +47469,277 @@
     }
   ],
   "pipeline_runs": [
+    {
+      "run_at": "2026-12-25T19:45:49.770627+00:00",
+      "candidates_scanned": 36,
+      "stage1_passed_count": 2,
+      "stage2_deep_analyzed_count": 3,
+      "analyzed_count": 3,
+      "skipped_count": 19,
+      "error_count": 0,
+      "discovery_sources": {
+        "sec_live_form_4": 15,
+        "curated_post_ipo_microcap": 18,
+        "sec_live_form_8k": 3
+      },
+      "top_tickers": [
+        {
+          "ticker": "MP",
+          "score": 86,
+          "verdict": "STRONG_ASYMMETRIC_BUY"
+        },
+        {
+          "ticker": "LGCY",
+          "score": 70,
+          "verdict": "WATCHLIST_ACCUMULATE"
+        },
+        {
+          "ticker": "BKSY",
+          "score": 59,
+          "verdict": "WATCHLIST_ACCUMULATE"
+        }
+      ],
+      "skipped": [
+        {
+          "ticker": "JEF",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": true,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": false,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "XFLT",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": true,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "ENVX",
+          "source": "curated_post_ipo_microcap",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": true,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "AGLT",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": false,
+            "runway_ok": false,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": true
+          }
+        },
+        {
+          "ticker": "COOK",
+          "source": "curated_post_ipo_microcap",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": true,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "ALMS",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": true,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "TEM",
+          "source": "curated_post_ipo_microcap",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": true,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": false,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "NGTF",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": true,
+            "runway_ok": false,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "HNST",
+          "source": "curated_post_ipo_microcap",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": true,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "EBAY",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": true,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": false,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "RMNI",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": true,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "STEM",
+          "source": "curated_post_ipo_microcap",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "MOBX",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": false,
+            "runway_ok": false,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "ADPT",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": true,
+            "small_or_micro_cap": false,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "AEHR",
+          "source": "curated_post_ipo_microcap",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": true,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "OPRX",
+          "source": "sec_live_form_4",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": true,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "EOSE",
+          "source": "curated_post_ipo_microcap",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": true,
+            "runway_ok": false,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "IONS",
+          "source": "sec_live_form_8k",
+          "reasons": {
+            "drawdown_ok": true,
+            "revenue_growth_ok": true,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": false,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        },
+        {
+          "ticker": "KAPA",
+          "source": "sec_live_form_8k",
+          "reasons": {
+            "drawdown_ok": false,
+            "revenue_growth_ok": false,
+            "runway_ok": true,
+            "liquidity_no_toxic_debt": true,
+            "small_or_micro_cap": true,
+            "strict_ipo_6_24m": false
+          }
+        }
+      ],
+      "errors": [],
+      "auto_monitor": {
+        "checked_count": 12,
+        "auto_closed": [],
+        "alerts": []
+      },
+      "auto_register": {
+        "registered_tickers": [],
+        "skipped_count": 50
+      }
+    },
     {
       "run_at": "2026-12-24T19:50:09.397537+00:00",
       "candidates_scanned": 36,
@@ -51369,292 +52786,9 @@
         ],
         "skipped_count": 22
       }
-    },
-    {
-      "run_at": "2026-11-27T22:36:27.907258+00:00",
-      "candidates_scanned": 36,
-      "stage1_passed_count": 3,
-      "stage2_deep_analyzed_count": 3,
-      "analyzed_count": 3,
-      "skipped_count": 20,
-      "error_count": 0,
-      "discovery_sources": {
-        "sec_live_form_4": 13,
-        "curated_post_ipo_microcap": 18,
-        "sec_live_form_8k": 5
-      },
-      "top_tickers": [
-        {
-          "ticker": "CLBT",
-          "score": 77,
-          "verdict": "STRONG_ASYMMETRIC_BUY"
-        },
-        {
-          "ticker": "LMND",
-          "score": 70,
-          "verdict": "WATCHLIST_ACCUMULATE"
-        },
-        {
-          "ticker": "PL",
-          "score": 64,
-          "verdict": "WATCHLIST_ACCUMULATE"
-        }
-      ],
-      "skipped": [
-        {
-          "ticker": "FLNC",
-          "source": "curated_post_ipo_microcap",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": false,
-            "runway_ok": false,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "WM",
-          "source": "sec_live_form_4",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": true,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": false,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "ETD",
-          "source": "sec_live_form_4",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": false,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "SWMR",
-          "source": "sec_live_form_4",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": false,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": true
-          }
-        },
-        {
-          "ticker": "TEM",
-          "source": "curated_post_ipo_microcap",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": true,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": false,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "AEHR",
-          "source": "curated_post_ipo_microcap",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": false,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "IRS",
-          "source": "sec_live_form_4",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": true,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "STUB",
-          "source": "sec_live_form_4",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": true,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": true
-          }
-        },
-        {
-          "ticker": "ES",
-          "source": "sec_live_form_4",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": false,
-            "runway_ok": false,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": false,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "CRESY",
-          "source": "sec_live_form_4",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": false,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "WAT",
-          "source": "sec_live_form_4",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": true,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": false,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "SNTL",
-          "source": "sec_live_form_8k",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": true,
-            "runway_ok": false,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "EOSE",
-          "source": "curated_post_ipo_microcap",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": true,
-            "runway_ok": false,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "QCLS",
-          "source": "sec_live_form_8k",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": false,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "HNST",
-          "source": "curated_post_ipo_microcap",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": false,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "MBRX",
-          "source": "sec_live_form_8k",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": false,
-            "runway_ok": false,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "ENVX",
-          "source": "curated_post_ipo_microcap",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": true,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "MACI",
-          "source": "sec_live_form_8k",
-          "reasons": {
-            "drawdown_ok": true,
-            "revenue_growth_ok": false,
-            "runway_ok": false,
-            "liquidity_no_toxic_debt": false,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "GURE",
-          "source": "sec_live_form_8k",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": true,
-            "runway_ok": false,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        },
-        {
-          "ticker": "NRDY",
-          "source": "curated_post_ipo_microcap",
-          "reasons": {
-            "drawdown_ok": false,
-            "revenue_growth_ok": false,
-            "runway_ok": true,
-            "liquidity_no_toxic_debt": true,
-            "small_or_micro_cap": true,
-            "strict_ipo_6_24m": false
-          }
-        }
-      ],
-      "errors": [],
-      "auto_monitor": {
-        "checked_count": 5,
-        "auto_closed": [],
-        "alerts": []
-      },
-      "auto_register": {
-        "registered_tickers": [],
-        "skipped_count": 21
-      }
     }
   ],
-  "updated_at": "2026-12-25T00:28:20.208226+00:00",
+  "updated_at": "2026-12-25T19:45:52.877944+00:00",
   "autopilot_config": {
     "enabled": true,
     "background_monitor_enabled": false,
@@ -51692,6 +52826,34 @@
     "time_stop_max_pnl_pct": 10.0
   },
   "autopilot_logs": [
+    {
+      "id": "dfc559cc",
+      "ts": "2026-12-25T19:45:52.782677+00:00",
+      "action": "SKIPPED_GUARDRAIL",
+      "ticker": "ALL",
+      "summary": "Nessun nuovo ordine auto-registrato: 50 candidati filtrati dai guardrail.",
+      "details": {
+        "skipped_tickers": [
+          "MP",
+          "TMS",
+          "ITIC",
+          "LMND",
+          "GABC",
+          "XRN"
+        ]
+      }
+    },
+    {
+      "id": "13e2a887",
+      "ts": "2026-12-25T19:45:52.414592+00:00",
+      "action": "MONITOR_CHECK",
+      "ticker": "TMS,SEZL,LIFE,HLIO,CLBT,NRIX,AUNA,EMBC,TMDX,DAVE,RKLB,RDW",
+      "summary": "Monitorate 12 posizioni aperte (12 quote aggiornate, 0 TP1 parziali, 0 chiusure).",
+      "details": {
+        "checked_count": 12,
+        "rescan_ai": false
+      }
+    },
     {
       "id": "d65b1639",
       "ts": "2026-12-25T00:28:20.194985+00:00",
@@ -52409,29 +53571,6 @@
         "order_id": "f2709c39",
         "score": 86,
         "price_usd": 3.42
-      }
-    },
-    {
-      "id": "acc8c2c5",
-      "ts": "2026-12-03T15:59:58.504369+00:00",
-      "action": "MONITOR_CHECK",
-      "ticker": "CLBT,NRIX,AUNA,EMBC,TMDX,DAVE,RKLB,RDW,ASTS",
-      "summary": "Monitorate 9 posizioni aperte (9 quote aggiornate, 0 TP1 parziali, 0 chiusure).",
-      "details": {
-        "checked_count": 9,
-        "rescan_ai": false
-      }
-    },
-    {
-      "id": "c8de3bff",
-      "ts": "2026-12-03T15:16:23.364035+00:00",
-      "action": "AUTO_REGISTER",
-      "ticker": "CLBT",
-      "summary": "Auto-registrato micro-ordine PAPER_AUTO €80.00 su CLBT @ $12.17 (Score 77/100, TP1 +35.0%, TP2 +80.0%).",
-      "details": {
-        "order_id": "370b63ec",
-        "score": 77,
-        "price_usd": 12.17
       }
     }
   ]
