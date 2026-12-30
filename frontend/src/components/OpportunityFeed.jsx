@@ -270,8 +270,8 @@ export default function OpportunityFeed({
                 const isProfit = pnl >= 0;
                 const entry = ord.entry_price_usd ? `$${ord.entry_price_usd.toFixed(2)}` : "N/D";
                 const current = ord.latest_price_usd ? `$${ord.latest_price_usd.toFixed(2)}` : entry;
-                const tp1Pct = Number(autopilotConfig?.tp1_pct || 35);
-                const tp2Pct = Number(ord.take_profit_pct || autopilotConfig?.take_profit_pct || 80);
+                const tp1Pct = Number(autopilotConfig?.tp1_pct || 20);
+                const tp2Pct = Number(ord.take_profit_pct || autopilotConfig?.take_profit_pct || 45);
                 const activeTarget = ord.tp1_executed ? tp2Pct : tp1Pct;
                 const progressTarget = Math.max(0, Math.min(100, Math.round((pnl / activeTarget) * 100)));
                 const matchingOpp = oppByTicker[(ord.ticker || "").toUpperCase()];
@@ -336,7 +336,7 @@ export default function OpportunityFeed({
                     </div>
 
                     <div className="mt-2.5 flex items-center justify-between text-[10px] text-slate-500 border-t border-slate-800/60 pt-2">
-                      <span>SL: {ord.stop_loss_pct !== undefined && ord.stop_loss_pct !== null ? `${ord.stop_loss_pct}%` : "-30%"}</span>
+                      <span>SL: {ord.stop_loss_pct !== undefined && ord.stop_loss_pct !== null ? `${ord.stop_loss_pct}%` : "-18%"}</span>
                       <span className="text-slate-400">{matchingOpp ? "Apri scheda AI →" : (ord.broker || "Trading 212 (Paper)")}</span>
                     </div>
                   </div>

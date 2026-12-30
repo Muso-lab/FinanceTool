@@ -1095,7 +1095,7 @@ def run_daily_pipeline(
                 "alerts": mon_res["alerts"],
             }
         if auto_register:
-            reg_res = evaluate_and_auto_register(dry_run=False)
+            reg_res = evaluate_and_auto_register(dry_run=False, refresh_live_prices=True)
             summary["auto_register"] = {
                 "registered_tickers": [r["ticker"] for r in reg_res["registered"]],
                 "skipped_count": len(reg_res["skipped"]),

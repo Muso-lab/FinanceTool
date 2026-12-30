@@ -145,6 +145,11 @@ class AutopilotConfigUpdate(BaseModel):
     enable_time_stop: bool | None = None
     time_stop_days: int | None = Field(default=None, ge=15, le=365)
     time_stop_max_pnl_pct: float | None = Field(default=None, ge=1.0, le=50.0)
+    enable_profit_stall_exit: bool | None = None
+    profit_stall_days: int | None = Field(default=None, ge=7, le=180)
+    profit_stall_min_pnl_pct: float | None = Field(default=None, ge=2.0, le=50.0)
+    profit_stall_flat_days: int | None = Field(default=None, ge=3, le=60)
+    reentry_cooldown_days: int | None = Field(default=None, ge=0, le=90)
 
 
 class MonitorRunRequest(BaseModel):

@@ -229,7 +229,10 @@ export default function AutoPilotPanel({
       enable_dynamic_sizing: Boolean(formCfg.enable_dynamic_sizing),
       max_positions_per_sector: Number(formCfg.max_positions_per_sector || 4),
       enable_time_stop: Boolean(formCfg.enable_time_stop),
-      time_stop_days: Number(formCfg.time_stop_days || 60),
+      time_stop_days: Number(formCfg.time_stop_days || 30),
+      enable_profit_stall_exit: Boolean(formCfg.enable_profit_stall_exit),
+      profit_stall_days: Number(formCfg.profit_stall_days || 21),
+      reentry_cooldown_days: Number(formCfg.reentry_cooldown_days ?? 14),
     });
   };
 
@@ -508,7 +511,7 @@ export default function AutoPilotPanel({
                   min={1}
                   max={500}
                   step="any"
-                  value={formCfg.tp1_pct ?? 35}
+                  value={formCfg.tp1_pct ?? 20}
                   onChange={(e) => handleField("tp1_pct", e.target.value)}
                   className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 font-mono-num text-cyan-300 focus:border-emerald-500 focus:outline-none"
                 />
@@ -520,7 +523,7 @@ export default function AutoPilotPanel({
                   min={1}
                   max={1000}
                   step="any"
-                  value={formCfg.take_profit_pct ?? 80}
+                  value={formCfg.take_profit_pct ?? 45}
                   onChange={(e) => handleField("take_profit_pct", e.target.value)}
                   className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 font-mono-num text-emerald-300 focus:border-emerald-500 focus:outline-none"
                 />
@@ -535,7 +538,7 @@ export default function AutoPilotPanel({
                   min={3}
                   max={80}
                   step="any"
-                  value={formCfg.trailing_stop_pct ?? 15}
+                  value={formCfg.trailing_stop_pct ?? 8}
                   onChange={(e) => handleField("trailing_stop_pct", e.target.value)}
                   className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 font-mono-num text-amber-300 focus:border-emerald-500 focus:outline-none"
                 />
@@ -547,7 +550,7 @@ export default function AutoPilotPanel({
                   max={-0.1}
                   min={-99}
                   step="any"
-                  value={formCfg.stop_loss_pct ?? -30}
+                  value={formCfg.stop_loss_pct ?? -18}
                   onChange={(e) => handleField("stop_loss_pct", e.target.value)}
                   className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 font-mono-num text-rose-300 focus:border-emerald-500 focus:outline-none"
                 />
@@ -597,7 +600,7 @@ export default function AutoPilotPanel({
                 />
               </label>
               <label className="flex items-center justify-between gap-2 text-slate-300">
-                <span>Trailing Stop Protettivo (da +{formCfg.trailing_activation_pct ?? 25}%)</span>
+                <span>Trailing Stop Protettivo (da +{formCfg.trailing_activation_pct ?? 15}%)</span>
                 <input
                   type="checkbox"
                   checked={Boolean(formCfg.enable_trailing_stop)}
@@ -649,21 +652,32 @@ export default function AutoPilotPanel({
                 />
               </label>
               <label className="flex items-center justify-between gap-2 text-slate-300">
-                <span>Time-Stop Automatico ({formCfg.time_stop_days ?? 60}gg piatto)</span>
+                <span>Time-Stop Automatico ({formCfg.time_stop_days ?? 30}gg piatto)</span>
                 <input
                   type="checkbox"
                   checked={Boolean(formCfg.enable_time_stop)}
                   onChange={(e) => handleField("enable_time_stop", e.target.checked)}
                 />
               </label>
-              <div className="grid grid-cols-2 gap-2 pt-1">
+              <label className="flex items-center justify-between gap-2 text-slate-300">
+                <span>
+                  Profit-Stall Exit (incassa se +{formCfg.profit_stall_min_pnl_pct ?? 8}% fermo per{" "}
+                  {formCfg.profit_stall_flat_days ?? 7}gg dopo {formCfg.profit_stall_days ?? 21}gg)
+                </span>
+                <input
+                  type="checkbox"
+                  checked={Boolean(formCfg.enable_profit_stall_exit ?? true)}
+                  onChange={(e) => handleField("enable_profit_stall_exit", e.target.checked)}
+                />
+              </label>
+              <div className="grid grid-cols-3 gap-2 pt-1">
                 <div>
-                  <label className="block text-[10px] text-slate-400">Max Posizioni/Settore</label>
+                  <label className="block text-[10px] text-slate-400">Max Pos./Settore</label>
                   <input
                     type="number"
                     min={1}
                     max={10}
-                    value={formCfg.max_positions_per_sector ?? 2}
+                    value={formCfg.max_positions_per_sector ?? 4}
                     onChange={(e) => handleField("max_positions_per_sector", Number(e.target.value))}
                     className="mt-0.5 w-full rounded border border-slate-700 bg-slate-900 px-2 py-1 font-mono-num text-xs text-slate-100"
                   />
@@ -674,8 +688,19 @@ export default function AutoPilotPanel({
                     type="number"
                     min={15}
                     max={365}
-                    value={formCfg.time_stop_days ?? 60}
+                    value={formCfg.time_stop_days ?? 30}
                     onChange={(e) => handleField("time_stop_days", Number(e.target.value))}
+                    className="mt-0.5 w-full rounded border border-slate-700 bg-slate-900 px-2 py-1 font-mono-num text-xs text-slate-100"
+                  />
+                </div>
+                <div>
+                  <label className="block text-[10px] text-slate-400">Cooldown Re-Entry (gg)</label>
+                  <input
+                    type="number"
+                    min={0}
+                    max={90}
+                    value={formCfg.reentry_cooldown_days ?? 14}
+                    onChange={(e) => handleField("reentry_cooldown_days", Number(e.target.value))}
                     className="mt-0.5 w-full rounded border border-slate-700 bg-slate-900 px-2 py-1 font-mono-num text-xs text-slate-100"
                   />
                 </div>

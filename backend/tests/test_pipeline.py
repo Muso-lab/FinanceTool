@@ -1004,6 +1004,155 @@ def test_api_autopilot_config_persists_advanced_balanced_fields(monkeypatch, tmp
     assert cfg["time_stop_days"] == 60
 
 
+def test_profit_stall_exit_locks_stable_gain_and_liberates_cash(tmp_path: Path) -> None:
+    """Verify Profit-Stall Exit locks gains after holding >= 21d with no new peak for >= 7d, while keeping fresh breakouts open."""
+    store = ScouterStorage(store_path=tmp_path / "stall_store.json")
+    store.update_autopilot_config(
+        {
+            "virtual_budget_eur": 500.0,
+            "default_ticket_eur": 80.0,
+            "enable_partial_tp1": True,
+            "tp1_pct": 20.0,
+            "enable_trailing_stop": True,
+            "trailing_activation_pct": 15.0,
+            "trailing_stop_pct": 8.0,
+            "enable_profit_stall_exit": True,
+            "profit_stall_days": 21,
+            "profit_stall_min_pnl_pct": 8.0,
+            "profit_stall_flat_days": 7,
+        }
+    )
+
+    old_created = (datetime.now(timezone.utc) - timedelta(days=25)).isoformat()
+    peak_9d_ago = (datetime.now(timezone.utc) - timedelta(days=9)).isoformat()
+    peak_1d_ago = (datetime.now(timezone.utc) - timedelta(days=1)).isoformat()
+
+    # STALL: 25d old, +12% gain, peak $11.50 reached 9 days ago -> should close via PROFIT_STALL_EXIT
+    stall_ord = store.add_micro_order(
+        {
+            "ticker": "STALL",
+            "amount_eur": 80.0,
+            "entry_price_usd": 10.0,
+            "mode": "PAPER_AUTO",
+            "created_at": old_created,
+            "order_date": old_created[:10],
+            "initial_thesis": "Stable gain stall test",
+        }
+    )
+    # FRESH: 25d old, +12% gain, peak $11.50 reached 1 day ago -> MUST stay open
+    fresh_ord = store.add_micro_order(
+        {
+            "ticker": "FRESH",
+            "amount_eur": 80.0,
+            "entry_price_usd": 10.0,
+            "mode": "PAPER_AUTO",
+            "created_at": old_created,
+            "order_date": old_created[:10],
+            "initial_thesis": "Fresh peak momentum test",
+        }
+    )
+    # Seed historical checkpoints directly in test store (update_micro_order whitelists user-editable fields)
+    raw = store._read_local()
+    for o in raw["micro_orders"]:
+        if o["id"] == stall_ord["id"]:
+            o["peak_price_usd"] = 11.50
+            o["price_history"] = [
+                {"ts": old_created, "price_usd": 10.0, "pnl_pct": 0.0},
+                {"ts": peak_9d_ago, "price_usd": 11.50, "pnl_pct": 15.0},
+            ]
+        elif o["id"] == fresh_ord["id"]:
+            o["peak_price_usd"] = 11.50
+            o["price_history"] = [
+                {"ts": old_created, "price_usd": 10.0, "pnl_pct": 0.0},
+                {"ts": peak_1d_ago, "price_usd": 11.50, "pnl_pct": 15.0},
+            ]
+    store._write_local(raw)
+
+    mon = autopilot.run_portfolio_monitor(
+        refresh_live_prices=True,
+        rescan_ai=False,
+        store=store,
+        price_fetcher=lambda _s: 11.20,  # +12.0%, -2.6% from peak (below 8% trailing)
+    )
+    closed_tickers = [c["ticker"] for c in mon["auto_closed"]]
+    assert "STALL" in closed_tickers
+    assert "FRESH" not in closed_tickers
+    assert any("PROFIT_STALL_EXIT" in c["reason"] for c in mon["auto_closed"] if c["ticker"] == "STALL")
+
+    orders_by_id = {o["id"]: o for o in mon["journal"]["orders"]}
+    assert orders_by_id[stall_ord["id"]]["status"] == "CHIUSO"
+    assert orders_by_id[fresh_ord["id"]]["status"] == "APERTO"
+    # Cash = 500 - 80 (FRESH still open) + 9.60 (STALL realized profit: 80 * 12%) = 429.60
+    assert mon["journal"]["summary"]["paper_cash_available_eur"] == 429.60
+
+
+def test_reentry_cooldown_blocks_whipsaw_and_live_entry_price_refresh(tmp_path: Path) -> None:
+    """Verify closed tickers are blocked during reentry_cooldown_days and live entry price overrides stale quote."""
+    store = ScouterStorage(store_path=tmp_path / "cooldown_store.json")
+    store.update_autopilot_config(
+        {
+            "virtual_budget_eur": 1000.0,
+            "default_ticket_eur": 80.0,
+            "reentry_cooldown_days": 14,
+        }
+    )
+    store.upsert_opportunity(
+        {
+            "ticker": "TMSX",
+            "sector": "Industrials",
+            "asymmetry_score": 85,
+            "quant_metrics": {"current_price": 3.42, "runway_months": 24.0, "sector": "Industrials"},
+            "debate": {"auditor": {"verification_score": 90}, "bear": {"dilution_risk_level": "BASSO"}},
+        }
+    )
+    store.upsert_opportunity(
+        {
+            "ticker": "NEWX",
+            "sector": "Technology",
+            "asymmetry_score": 78,
+            "quant_metrics": {"current_price": 10.00, "runway_months": 24.0, "sector": "Technology"},
+            "debate": {"auditor": {"verification_score": 90}, "bear": {"dilution_risk_level": "BASSO"}},
+        }
+    )
+
+    closed_recently = (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
+    o = store.add_micro_order(
+        {
+            "ticker": "TMSX",
+            "amount_eur": 80.0,
+            "entry_price_usd": 3.42,
+            "mode": "PAPER_AUTO",
+            "initial_thesis": "Previously closed ticker",
+        }
+    )
+    store.update_micro_order(
+        o["id"],
+        {
+            "status": "CHIUSO",
+            "exit_price_usd": 3.48,
+            "closed_at": closed_recently,
+            "close_reason": "TRAILING_STOP",
+        },
+    )
+
+    reg = autopilot.evaluate_and_auto_register(
+        dry_run=False,
+        store=store,
+        refresh_live_prices=True,
+        price_fetcher=lambda sym: 10.55 if sym == "NEWX" else 3.10,
+    )
+    reg_tickers = [r["ticker"] for r in reg["registered"]]
+    assert "TMSX" not in reg_tickers
+    assert "NEWX" in reg_tickers
+
+    tmsx_skip = next(s for s in reg["skipped"] if s["ticker"] == "TMSX")
+    assert any("Cooldown post-chiusura" in r for r in tmsx_skip["reasons"])
+
+    newx_ord = next(ord_i for ord_i in reg["journal"]["orders"] if ord_i["ticker"] == "NEWX")
+    assert newx_ord["entry_price_usd"] == 10.55
+
+
+
 
 
 

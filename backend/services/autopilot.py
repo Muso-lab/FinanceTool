@@ -67,6 +67,35 @@ def _calculate_dynamic_ticket(
     return round(target, 2)
 
 
+def _days_since_peak(
+    price_history: list[dict[str, Any]],
+    peak_price: float,
+    now_dt: datetime,
+) -> int | None:
+    """Return days elapsed since the latest price checkpoint within 0.5% of peak_price."""
+    if not price_history or peak_price <= 0:
+        return None
+    threshold = peak_price * 0.995
+    latest_peak_dt: datetime | None = None
+    for pt in price_history:
+        p = pt.get("price_usd")
+        ts_str = pt.get("ts") or pt.get("timestamp")
+        if p is None or not ts_str:
+            continue
+        try:
+            if float(p) >= threshold:
+                dt = datetime.fromisoformat(str(ts_str).replace("Z", "+00:00"))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                if latest_peak_dt is None or dt > latest_peak_dt:
+                    latest_peak_dt = dt
+        except Exception:
+            continue
+    if latest_peak_dt is None:
+        return None
+    return max(0, (now_dt - latest_peak_dt).days)
+
+
 def _evaluate_candidate_guardrails(
     opp: dict[str, Any],
     cfg: dict[str, Any],
@@ -75,6 +104,8 @@ def _evaluate_candidate_guardrails(
     virtual_cash_available: float,
     ticket_eur: float,
     open_counts_by_sector: dict[str, int] | None = None,
+    recently_closed_by_ticker: dict[str, datetime] | None = None,
+    now_dt: datetime | None = None,
 ) -> tuple[bool, list[str]]:
     """Verify whether an analyzed opportunity satisfies every Auto-Pilot & virtual-budget guardrail."""
     reasons: list[str] = []
@@ -113,6 +144,15 @@ def _evaluate_candidate_guardrails(
     if open_counts_by_ticker.get(sym, 0) >= max_pos:
         reasons.append("Posizione già aperta su questo ticker")
 
+    # Anti-whipsaw cooldown post-chiusura: evita di ricomprare subito un titolo appena venduto
+    cooldown_days = int(cfg.get("reentry_cooldown_days") if cfg.get("reentry_cooldown_days") is not None else 14)
+    if cooldown_days > 0 and recently_closed_by_ticker and sym in recently_closed_by_ticker:
+        ref_now = now_dt or datetime.now(timezone.utc)
+        closed_dt = recently_closed_by_ticker[sym]
+        days_since = (ref_now - closed_dt).days
+        if days_since < cooldown_days:
+            reasons.append(f"Cooldown post-chiusura: {sym} chiuso {max(0, days_since)}gg fa (attendi {cooldown_days}gg)")
+
     # Guardrail di concentrazione settoriale (Sector Concentration Cap)
     max_sec = int(cfg.get("max_positions_per_sector") or 2)
     if open_counts_by_sector and sector and sector.lower() not in ("", "unknown", "n/d"):
@@ -132,10 +172,14 @@ def evaluate_and_auto_register(
     dry_run: bool = False,
     force: bool = False,
     store: ScouterStorage | None = None,
+    refresh_live_prices: bool = False,
+    price_fetcher: Callable[[str], float | None] | None = None,
 ) -> dict[str, Any]:
     """Screen opportunities against guardrails & virtual budget, opening qualifying PAPER_AUTO micro-orders."""
     st = store or default_storage
+    fetcher = price_fetcher or fetch_fast_live_price
     cfg = st.get_autopilot_config()
+    now_dt = datetime.now(timezone.utc)
     journal = st.list_micro_orders()
     summary = journal["summary"]
     remaining_slots = int(summary["monthly_slots_remaining"])
@@ -160,14 +204,27 @@ def evaluate_and_auto_register(
 
     open_counts_by_ticker: dict[str, int] = {}
     open_counts_by_sector: dict[str, int] = {}
+    recently_closed_by_ticker: dict[str, datetime] = {}
     for ord_item in journal["orders"]:
+        t = (ord_item.get("ticker") or "").upper()
         if ord_item.get("status", "APERTO") == "APERTO":
-            t = (ord_item.get("ticker") or "").upper()
             open_counts_by_ticker[t] = open_counts_by_ticker.get(t, 0) + 1
             t_opp = st.get_opportunity(t)
             sec = ((t_opp.get("sector") if t_opp else None) or "").strip()
             if sec:
                 open_counts_by_sector[sec] = open_counts_by_sector.get(sec, 0) + 1
+        elif ord_item.get("status") == "CHIUSO" and t:
+            c_str = ord_item.get("closed_at") or ord_item.get("order_date")
+            if c_str:
+                try:
+                    c_dt = datetime.fromisoformat(str(c_str).replace("Z", "+00:00"))
+                    if c_dt.tzinfo is None:
+                        c_dt = c_dt.replace(tzinfo=timezone.utc)
+                    prev = recently_closed_by_ticker.get(t)
+                    if prev is None or c_dt > prev:
+                        recently_closed_by_ticker[t] = c_dt
+                except Exception:
+                    pass
 
     registered: list[dict[str, Any]] = []
     skipped: list[dict[str, Any]] = []
@@ -184,6 +241,8 @@ def evaluate_and_auto_register(
             virtual_cash,
             dynamic_ticket,
             open_counts_by_sector=open_counts_by_sector,
+            recently_closed_by_ticker=recently_closed_by_ticker,
+            now_dt=now_dt,
         )
         if not passed:
             skipped.append(
@@ -198,6 +257,10 @@ def evaluate_and_auto_register(
 
         quant = opp.get("quant_metrics") or {}
         price = float(quant["current_price"])
+        if refresh_live_prices and (not dry_run or price_fetcher is not None):
+            live_p = fetcher(sym)
+            if live_p is not None and live_p > 0:
+                price = float(live_p)
         thesis_lines = opp.get("thesis_5_lines") or []
         initial_thesis = (
             " ".join(thesis_lines[:2])
@@ -494,8 +557,8 @@ def run_portfolio_monitor(
         if (
             close_reason is None
             and cfg.get("enable_trailing_stop", True)
-            and peak_gain_pct >= float(cfg.get("trailing_activation_pct") or 25.0)
-            and pullback_from_peak_pct >= float(cfg.get("trailing_stop_pct") or 15.0)
+            and peak_gain_pct >= float(cfg.get("trailing_activation_pct") or 15.0)
+            and pullback_from_peak_pct >= float(cfg.get("trailing_stop_pct") or 8.0)
         ):
             close_key = "TRAILING_STOP"
             close_reason = (
@@ -521,12 +584,37 @@ def run_portfolio_monitor(
             if created_str:
                 try:
                     c_dt = datetime.fromisoformat(str(created_str).replace("Z", "+00:00"))
+                    if c_dt.tzinfo is None:
+                        c_dt = c_dt.replace(tzinfo=timezone.utc)
                     age_days = (now_dt - c_dt).days
-                    max_days = int(cfg.get("time_stop_days") or 60)
-                    max_band = float(cfg.get("time_stop_max_pnl_pct") or 10.0)
+                    max_days = int(cfg.get("time_stop_days") or 30)
+                    max_band = float(cfg.get("time_stop_max_pnl_pct") or 12.0)
                     if age_days >= max_days and abs(pnl_pct) <= max_band:
                         close_key = "TIME_STOP_EXPIRED"
                         close_reason = f"TIME_STOP ({age_days}gg >= {max_days}gg piatto, capitale riallocato)"
+                except Exception:
+                    pass
+
+        # Profit-Stall Exit (incassa l'utile se il titolo è in gain ma stabile/senza nuovi massimi)
+        if close_reason is None and cfg.get("enable_profit_stall_exit", True) and is_paper:
+            created_str = ord_item.get("created_at") or ord_item.get("order_date")
+            if created_str:
+                try:
+                    c_dt = datetime.fromisoformat(str(created_str).replace("Z", "+00:00"))
+                    if c_dt.tzinfo is None:
+                        c_dt = c_dt.replace(tzinfo=timezone.utc)
+                    age_days = (now_dt - c_dt).days
+                    stall_days = int(cfg.get("profit_stall_days") or 21)
+                    stall_min_pnl = float(cfg.get("profit_stall_min_pnl_pct") or 8.0)
+                    stall_flat_days = int(cfg.get("profit_stall_flat_days") or 7)
+                    if age_days >= stall_days and pnl_pct >= stall_min_pnl:
+                        flat_days = _days_since_peak(ord_item.get("price_history") or [], peak_price, now_dt)
+                        if flat_days is not None and flat_days >= stall_flat_days:
+                            close_key = "PROFIT_STALL_EXIT"
+                            close_reason = (
+                                f"PROFIT_STALL_EXIT (+{pnl_pct:.1f}% stabile da {flat_days}gg "
+                                f"senza nuovi massimi dopo {age_days}gg — utile incassato)"
+                            )
                 except Exception:
                     pass
 

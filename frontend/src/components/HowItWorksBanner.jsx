@@ -97,7 +97,7 @@ export default function HowItWorksBanner() {
                 <span>Paper Auto-Pilot</span>
               </div>
               <p className="mt-2 text-[11px] leading-relaxed text-slate-400">
-                Con score <strong className="text-emerald-400">&ge; 75</strong> alloca ticket dinamici (<strong className="text-slate-200">€80 / €115 / €150</strong>, max 4/settore) dal budget €1.000: <strong className="text-emerald-300">TP1 +35%</strong> Free-Ride (50% + SL 0%), <strong className="text-cyan-300">TP2 +80%</strong>, <strong className="text-amber-300">Trailing -15%</strong>, <strong className="text-rose-400">SL -30%</strong> &amp; Time-Stop 60gg.
+                Con score <strong className="text-emerald-400">&ge; 75</strong> alloca ticket dinamici (<strong className="text-slate-200">€80 / €115 / €150</strong>, max 4/settore) dal budget €1.000: <strong className="text-emerald-300">TP1 +20%</strong> Free-Ride (50% + SL 0%), <strong className="text-cyan-300">TP2 +45%</strong>, <strong className="text-amber-300">Trailing -8% (da +15%)</strong>, <strong className="text-rose-400">SL -18%</strong>, Time-Stop 30gg &amp; Profit-Stall Exit 21gg.
               </p>
             </div>
 
@@ -124,7 +124,7 @@ export default function HowItWorksBanner() {
             </div>
             <div className="flex items-center gap-2 text-slate-400">
               <TrendingUp className="h-4 w-4 text-emerald-400 shrink-0" />
-              <span><strong>TP1 "Free Ride":</strong> a +35% si vende metà quota e si sposta lo SL a 0%; il resto corre a rischio zero.</span>
+              <span><strong>TP1 "Free Ride" &amp; Stall Exit:</strong> a +20% incassa metà quota e sposta SL a 0%; dopo 21gg in utile stabile (7gg senza nuovi massimi) ruota il capitale.</span>
             </div>
           </div>
         </div>
