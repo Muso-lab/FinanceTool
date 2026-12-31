@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T20:46:23.379041+00:00",
+  "generated_at": "2026-12-31T20:59:05.858063+00:00",
   "health": {
     "status": "ok",
     "storage_mode": "local_json",
-    "gemini_configured": true,
+    "gemini_configured": false,
     "alert_threshold": 75,
     "monthly_micro_order_limit": 10,
     "static_readonly": true
@@ -31884,19 +31884,13 @@
         "auto_registered": true,
         "take_profit_pct": 45.0,
         "stop_loss_pct": -18.0,
-        "last_live_price_usd": 2.84,
-        "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+        "last_live_price_usd": 2.8452,
+        "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
         "last_alert_at": null,
         "price_history": [
-          {
-            "ts": "2026-12-16T07:05:11.102675+00:00",
-            "price_usd": 3.05,
-            "pnl_pct": -10.82,
-            "ai_score": 86
-          },
           {
             "ts": "2026-12-16T22:13:37.595458+00:00",
             "price_usd": 3.33,
@@ -32070,6 +32064,12 @@
             "price_usd": 2.84,
             "pnl_pct": -16.96,
             "ai_score": 86
+          },
+          {
+            "ts": "2026-12-31T20:59:03.116001+00:00",
+            "price_usd": 2.8452,
+            "pnl_pct": -16.81,
+            "ai_score": 86
           }
         ],
         "initial_thesis": "1. Tesi Core: Teamshares Inc. (TMS) tratta a -74.13% dal picco post-IPO; driver principale: Crescita Ricavi YoY +24.1% vs Prezzo Scontato (-74.1% dal picco). 2. Sopravvivenza: Ricavi YoY a +24.1% con cassa di $267.2M e runway di 71.4 mesi (Net Cash -$85.1M).",
@@ -32078,12 +32078,12 @@
         "status": "APERTO",
         "created_at": "2026-12-11T06:46:28.345499+00:00",
         "peak_gain_pct": 5.56,
-        "raw_latest_price_usd": 2.84,
-        "latest_price_usd": 2.84,
-        "pnl_pct": -16.96,
-        "pnl_eur": -19.5,
-        "total_order_pnl_eur": -19.5,
-        "current_value_eur": 95.5,
+        "raw_latest_price_usd": 2.8452,
+        "latest_price_usd": 2.85,
+        "pnl_pct": -16.81,
+        "pnl_eur": -19.33,
+        "total_order_pnl_eur": -19.33,
+        "current_value_eur": 95.67,
         "latest_ai_score": 86,
         "thesis_drift_status": "ATTENZIONE_DILUIZIONE"
       },
@@ -32105,19 +32105,13 @@
         "auto_registered": true,
         "take_profit_pct": 45.0,
         "stop_loss_pct": -18.0,
-        "last_live_price_usd": 137.8,
-        "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+        "last_live_price_usd": 137.445,
+        "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
         "last_alert_at": null,
         "price_history": [
-          {
-            "ts": "2026-12-16T07:05:11.102675+00:00",
-            "price_usd": 141.85,
-            "pnl_pct": -2.96,
-            "ai_score": 77
-          },
           {
             "ts": "2026-12-16T22:13:37.595458+00:00",
             "price_usd": 146.98,
@@ -32291,6 +32285,12 @@
             "price_usd": 137.8,
             "pnl_pct": -5.73,
             "ai_score": 77
+          },
+          {
+            "ts": "2026-12-31T20:59:03.116001+00:00",
+            "price_usd": 137.445,
+            "pnl_pct": -5.98,
+            "ai_score": 77
           }
         ],
         "initial_thesis": "Piattaforma BNPL ad alta trazione con espansione commerciale convalidata da accordi 8-K e forte leva operativa sui pagamenti rateali. Solidità finanziaria provata da 91,9M$ di Free Cash Flow TTM, ricavi in crescita del +42,6% YoY e piena autosufficienza di cassa.",
@@ -32299,12 +32299,12 @@
         "status": "APERTO",
         "created_at": "2026-12-10T04:29:39.036930+00:00",
         "peak_gain_pct": 9.76,
-        "raw_latest_price_usd": 137.8,
-        "latest_price_usd": 137.8,
-        "pnl_pct": -5.73,
-        "pnl_eur": -4.59,
-        "total_order_pnl_eur": -4.59,
-        "current_value_eur": 75.41,
+        "raw_latest_price_usd": 137.445,
+        "latest_price_usd": 137.44,
+        "pnl_pct": -5.98,
+        "pnl_eur": -4.78,
+        "total_order_pnl_eur": -4.78,
+        "current_value_eur": 75.22,
         "latest_ai_score": 77,
         "thesis_drift_status": "ATTENZIONE_DILUIZIONE"
       },
@@ -32326,19 +32326,13 @@
         "auto_registered": true,
         "take_profit_pct": 45.0,
         "stop_loss_pct": 0.0,
-        "last_live_price_usd": 45.17,
-        "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+        "last_live_price_usd": 45.32,
+        "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
         "last_alert_at": null,
         "price_history": [
-          {
-            "ts": "2026-12-16T07:05:11.102675+00:00",
-            "price_usd": 41.35,
-            "pnl_pct": 14.1,
-            "ai_score": 80
-          },
           {
             "ts": "2026-12-16T22:13:37.595458+00:00",
             "price_usd": 40.91,
@@ -32512,6 +32506,12 @@
             "price_usd": 45.17,
             "pnl_pct": 24.64,
             "ai_score": 80
+          },
+          {
+            "ts": "2026-12-31T20:59:03.116001+00:00",
+            "price_usd": 45.32,
+            "pnl_pct": 25.06,
+            "ai_score": 80
           }
         ],
         "initial_thesis": "Piattaforma tecnologica assicurativa a tre lati in iper-crescita, supportata dall'imminente inclusione catalizzatrice nel Russell 3000 Index. Fondamentali d'eccellenza con ricavi a +150,8% YoY ($728M TTM), FCF positivo di $249M e $220M di cassa netta priva di debito tossico.",
@@ -32520,12 +32520,12 @@
         "status": "APERTO",
         "created_at": "2026-12-10T04:29:38.448994+00:00",
         "peak_gain_pct": 28.95,
-        "raw_latest_price_usd": 45.17,
-        "latest_price_usd": 45.17,
-        "pnl_pct": 24.64,
-        "pnl_eur": 14.17,
-        "total_order_pnl_eur": 30.81,
-        "current_value_eur": 71.67,
+        "raw_latest_price_usd": 45.32,
+        "latest_price_usd": 45.32,
+        "pnl_pct": 25.06,
+        "pnl_eur": 14.41,
+        "total_order_pnl_eur": 31.05,
+        "current_value_eur": 71.91,
         "latest_ai_score": 80,
         "thesis_drift_status": "TESI_CONFERMATA"
       },
@@ -32768,19 +32768,13 @@
         "auto_registered": true,
         "take_profit_pct": 45.0,
         "stop_loss_pct": -18.0,
-        "last_live_price_usd": 43.61,
-        "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+        "last_live_price_usd": 43.62,
+        "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
         "last_alert_at": null,
         "price_history": [
-          {
-            "ts": "2026-12-16T07:05:11.102675+00:00",
-            "price_usd": 44.72,
-            "pnl_pct": -5.11,
-            "ai_score": 75
-          },
           {
             "ts": "2026-12-16T22:13:37.595458+00:00",
             "price_usd": 44.46,
@@ -32954,6 +32948,12 @@
             "price_usd": 43.61,
             "pnl_pct": -7.47,
             "ai_score": 75
+          },
+          {
+            "ts": "2026-12-31T20:59:03.116001+00:00",
+            "price_usd": 43.62,
+            "pnl_pct": -7.45,
+            "ai_score": 75
           }
         ],
         "initial_thesis": "1. Tesi Core: Helios Technologies, Inc. (HLIO) tratta a -57.51% dal picco post-IPO; driver principale: Crescita Ricavi YoY +4.3% vs Prezzo Scontato (-57.5% dal picco). 2. Sopravvivenza: Ricavi YoY a +4.3% con cassa di $72.6M e Cash Flow Positivo (Net Cash -$272.4M).",
@@ -32962,12 +32962,12 @@
         "status": "APERTO",
         "created_at": "2026-12-03T15:59:59.127934+00:00",
         "peak_gain_pct": 1.63,
-        "raw_latest_price_usd": 43.61,
-        "latest_price_usd": 43.61,
-        "pnl_pct": -7.47,
-        "pnl_eur": -5.97,
-        "total_order_pnl_eur": -5.97,
-        "current_value_eur": 74.03,
+        "raw_latest_price_usd": 43.62,
+        "latest_price_usd": 43.62,
+        "pnl_pct": -7.45,
+        "pnl_eur": -5.96,
+        "total_order_pnl_eur": -5.96,
+        "current_value_eur": 74.04,
         "latest_ai_score": 75,
         "thesis_drift_status": "TESI_CONFERMATA"
       },
@@ -33102,19 +33102,13 @@
         "auto_registered": true,
         "take_profit_pct": 45.0,
         "stop_loss_pct": -18.0,
-        "last_live_price_usd": 11.675,
-        "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+        "last_live_price_usd": 11.77,
+        "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
         "last_alert_at": null,
         "price_history": [
-          {
-            "ts": "2026-12-16T07:05:11.102675+00:00",
-            "price_usd": 11.21,
-            "pnl_pct": -7.89,
-            "ai_score": 77
-          },
           {
             "ts": "2026-12-16T22:13:37.595458+00:00",
             "price_usd": 11.01,
@@ -33288,6 +33282,12 @@
             "price_usd": 11.675,
             "pnl_pct": -4.07,
             "ai_score": 77
+          },
+          {
+            "ts": "2026-12-31T20:59:03.116001+00:00",
+            "price_usd": 11.77,
+            "pnl_pct": -3.29,
+            "ai_score": 77
           }
         ],
         "initial_thesis": "Piattaforma leader in digital forensics con catalizzatore asimmetrico nel passaggio al modello SaaS e integrazione di suite investigative basate su AI (Inseyets). Fondamentali eccellenti con $460M di cassa netta, FCF positivo a $131,4M, margini lordi all'82% e ricavi in espansione del +18,2% YoY senza burn rate.",
@@ -33296,12 +33296,12 @@
         "status": "APERTO",
         "created_at": "2026-12-03T15:16:23.345524+00:00",
         "peak_gain_pct": 0.0,
-        "raw_latest_price_usd": 11.675,
-        "latest_price_usd": 11.68,
-        "pnl_pct": -4.07,
-        "pnl_eur": -3.25,
-        "total_order_pnl_eur": -3.25,
-        "current_value_eur": 76.75,
+        "raw_latest_price_usd": 11.77,
+        "latest_price_usd": 11.77,
+        "pnl_pct": -3.29,
+        "pnl_eur": -2.63,
+        "total_order_pnl_eur": -2.63,
+        "current_value_eur": 77.37,
         "latest_ai_score": 77,
         "thesis_drift_status": "TESI_CONFERMATA"
       },
@@ -33323,19 +33323,13 @@
         "auto_registered": true,
         "take_profit_pct": 45.0,
         "stop_loss_pct": -18.0,
-        "last_live_price_usd": 15.225,
-        "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+        "last_live_price_usd": 15.255,
+        "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
         "last_alert_at": null,
         "price_history": [
-          {
-            "ts": "2026-12-16T07:05:11.102675+00:00",
-            "price_usd": 15.425,
-            "pnl_pct": 0.82,
-            "ai_score": 78
-          },
           {
             "ts": "2026-12-16T22:13:37.595458+00:00",
             "price_usd": 15.86,
@@ -33509,6 +33503,12 @@
             "price_usd": 15.225,
             "pnl_pct": -0.49,
             "ai_score": 78
+          },
+          {
+            "ts": "2026-12-31T20:59:03.116001+00:00",
+            "price_usd": 15.255,
+            "pnl_pct": -0.29,
+            "ai_score": 78
           }
         ],
         "initial_thesis": "1. Tesi Core: Nurix Therapeutics, Inc. (NRIX) tratta a -70.79% dal picco post-IPO; driver principale: Crescita Ricavi YoY +8426.3% vs Prezzo Scontato (-70.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +8426.3% con cassa di $1.05B e Cash Flow Positivo (Net Cash $982.9M).",
@@ -33517,12 +33517,12 @@
         "status": "APERTO",
         "created_at": "2026-12-03T15:16:22.908783+00:00",
         "peak_gain_pct": 7.25,
-        "raw_latest_price_usd": 15.225,
-        "latest_price_usd": 15.22,
-        "pnl_pct": -0.49,
-        "pnl_eur": -0.39,
-        "total_order_pnl_eur": -0.39,
-        "current_value_eur": 79.61,
+        "raw_latest_price_usd": 15.255,
+        "latest_price_usd": 15.26,
+        "pnl_pct": -0.29,
+        "pnl_eur": -0.24,
+        "total_order_pnl_eur": -0.24,
+        "current_value_eur": 79.76,
         "latest_ai_score": 78,
         "thesis_drift_status": "ATTENZIONE_DILUIZIONE"
       },
@@ -33545,18 +33545,12 @@
         "take_profit_pct": 45.0,
         "stop_loss_pct": -18.0,
         "last_live_price_usd": 3.46,
-        "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+        "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
         "closed_at": null,
         "close_reason": null,
         "last_alert_reason": null,
         "last_alert_at": null,
         "price_history": [
-          {
-            "ts": "2026-12-16T07:05:11.102675+00:00",
-            "price_usd": 3.42,
-            "pnl_pct": -12.76,
-            "ai_score": 81
-          },
           {
             "ts": "2026-12-16T22:13:37.595458+00:00",
             "price_usd": 3.47,
@@ -33727,6 +33721,12 @@
           },
           {
             "ts": "2026-12-31T20:46:20.258407+00:00",
+            "price_usd": 3.46,
+            "pnl_pct": -11.73,
+            "ai_score": 81
+          },
+          {
+            "ts": "2026-12-31T20:59:03.116001+00:00",
             "price_usd": 3.46,
             "pnl_pct": -11.73,
             "ai_score": 81
@@ -35074,10 +35074,10 @@
       "monthly_slots_remaining": 0,
       "monthly_allocated_eur": 895.0,
       "total_invested_eur": 607.5,
-      "total_current_value_eur": 574.48,
-      "total_pnl_eur": -33.02,
-      "total_pnl_pct": -5.44,
-      "unrealized_pnl_eur": -33.02,
+      "total_current_value_eur": 575.48,
+      "total_pnl_eur": -32.02,
+      "total_pnl_pct": -5.27,
+      "unrealized_pnl_eur": -32.02,
       "realized_pnl_eur": 18.37,
       "open_count": 7,
       "closed_count": 8,
@@ -35087,13 +35087,13 @@
       "portfolio_roi_target_pct": 20.0,
       "portfolio_target_eur": 1200.0,
       "paper_cash_available_eur": 410.87,
-      "paper_total_equity_eur": 985.35,
-      "paper_total_roi_pct": -1.46,
+      "paper_total_equity_eur": 986.35,
+      "paper_total_roi_pct": -1.36,
       "paper_open_count": 7,
       "paper_closed_count": 8,
       "paper_invested_eur": 607.5,
-      "paper_current_value_eur": 574.48,
-      "paper_unrealized_pnl_eur": -33.02,
+      "paper_current_value_eur": 575.48,
+      "paper_unrealized_pnl_eur": -32.02,
       "paper_realized_pnl_eur": 18.37,
       "paper_win_rate_pct": 62.5
     }
@@ -35141,6 +35141,17 @@
       "reentry_cooldown_days": 14
     },
     "logs": [
+      {
+        "id": "a7ff12ac",
+        "ts": "2026-12-31T20:59:05.685378+00:00",
+        "action": "MONITOR_CHECK",
+        "ticker": "TMS,SEZL,LIFE,HLIO,CLBT,NRIX,AUNA",
+        "summary": "Monitorate 7 posizioni aperte (7 quote aggiornate, 0 TP1 parziali, 0 chiusure).",
+        "details": {
+          "checked_count": 7,
+          "rescan_ai": false
+        }
+      },
       {
         "id": "7b4b4a35",
         "ts": "2026-12-31T20:46:23.200746+00:00",
@@ -35630,26 +35641,9 @@
           "checked_count": 13,
           "rescan_ai": false
         }
-      },
-      {
-        "id": "ab48aa8b",
-        "ts": "2026-12-18T18:36:37.310795+00:00",
-        "action": "SKIPPED_GUARDRAIL",
-        "ticker": "ALL",
-        "summary": "Nessun nuovo ordine auto-registrato: 50 candidati filtrati dai guardrail.",
-        "details": {
-          "skipped_tickers": [
-            "TMS",
-            "ITIC",
-            "XRN",
-            "AUNA",
-            "SSRM",
-            "BLLN"
-          ]
-        }
       }
     ],
-    "last_monitor_at": "2026-12-31T20:46:22.963691+00:00",
+    "last_monitor_at": "2026-12-31T20:59:05.685378+00:00",
     "journal": {
       "orders": [
         {
@@ -35670,19 +35664,13 @@
           "auto_registered": true,
           "take_profit_pct": 45.0,
           "stop_loss_pct": -18.0,
-          "last_live_price_usd": 2.84,
-          "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+          "last_live_price_usd": 2.8452,
+          "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
           "last_alert_at": null,
           "price_history": [
-            {
-              "ts": "2026-12-16T07:05:11.102675+00:00",
-              "price_usd": 3.05,
-              "pnl_pct": -10.82,
-              "ai_score": 86
-            },
             {
               "ts": "2026-12-16T22:13:37.595458+00:00",
               "price_usd": 3.33,
@@ -35856,6 +35844,12 @@
               "price_usd": 2.84,
               "pnl_pct": -16.96,
               "ai_score": 86
+            },
+            {
+              "ts": "2026-12-31T20:59:03.116001+00:00",
+              "price_usd": 2.8452,
+              "pnl_pct": -16.81,
+              "ai_score": 86
             }
           ],
           "initial_thesis": "1. Tesi Core: Teamshares Inc. (TMS) tratta a -74.13% dal picco post-IPO; driver principale: Crescita Ricavi YoY +24.1% vs Prezzo Scontato (-74.1% dal picco). 2. Sopravvivenza: Ricavi YoY a +24.1% con cassa di $267.2M e runway di 71.4 mesi (Net Cash -$85.1M).",
@@ -35864,12 +35858,12 @@
           "status": "APERTO",
           "created_at": "2026-12-11T06:46:28.345499+00:00",
           "peak_gain_pct": 5.56,
-          "raw_latest_price_usd": 2.84,
-          "latest_price_usd": 2.84,
-          "pnl_pct": -16.96,
-          "pnl_eur": -19.5,
-          "total_order_pnl_eur": -19.5,
-          "current_value_eur": 95.5,
+          "raw_latest_price_usd": 2.8452,
+          "latest_price_usd": 2.85,
+          "pnl_pct": -16.81,
+          "pnl_eur": -19.33,
+          "total_order_pnl_eur": -19.33,
+          "current_value_eur": 95.67,
           "latest_ai_score": 86,
           "thesis_drift_status": "ATTENZIONE_DILUIZIONE"
         },
@@ -35891,19 +35885,13 @@
           "auto_registered": true,
           "take_profit_pct": 45.0,
           "stop_loss_pct": -18.0,
-          "last_live_price_usd": 137.8,
-          "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+          "last_live_price_usd": 137.445,
+          "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
           "last_alert_at": null,
           "price_history": [
-            {
-              "ts": "2026-12-16T07:05:11.102675+00:00",
-              "price_usd": 141.85,
-              "pnl_pct": -2.96,
-              "ai_score": 77
-            },
             {
               "ts": "2026-12-16T22:13:37.595458+00:00",
               "price_usd": 146.98,
@@ -36077,6 +36065,12 @@
               "price_usd": 137.8,
               "pnl_pct": -5.73,
               "ai_score": 77
+            },
+            {
+              "ts": "2026-12-31T20:59:03.116001+00:00",
+              "price_usd": 137.445,
+              "pnl_pct": -5.98,
+              "ai_score": 77
             }
           ],
           "initial_thesis": "Piattaforma BNPL ad alta trazione con espansione commerciale convalidata da accordi 8-K e forte leva operativa sui pagamenti rateali. Solidità finanziaria provata da 91,9M$ di Free Cash Flow TTM, ricavi in crescita del +42,6% YoY e piena autosufficienza di cassa.",
@@ -36085,12 +36079,12 @@
           "status": "APERTO",
           "created_at": "2026-12-10T04:29:39.036930+00:00",
           "peak_gain_pct": 9.76,
-          "raw_latest_price_usd": 137.8,
-          "latest_price_usd": 137.8,
-          "pnl_pct": -5.73,
-          "pnl_eur": -4.59,
-          "total_order_pnl_eur": -4.59,
-          "current_value_eur": 75.41,
+          "raw_latest_price_usd": 137.445,
+          "latest_price_usd": 137.44,
+          "pnl_pct": -5.98,
+          "pnl_eur": -4.78,
+          "total_order_pnl_eur": -4.78,
+          "current_value_eur": 75.22,
           "latest_ai_score": 77,
           "thesis_drift_status": "ATTENZIONE_DILUIZIONE"
         },
@@ -36112,19 +36106,13 @@
           "auto_registered": true,
           "take_profit_pct": 45.0,
           "stop_loss_pct": 0.0,
-          "last_live_price_usd": 45.17,
-          "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+          "last_live_price_usd": 45.32,
+          "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
           "last_alert_at": null,
           "price_history": [
-            {
-              "ts": "2026-12-16T07:05:11.102675+00:00",
-              "price_usd": 41.35,
-              "pnl_pct": 14.1,
-              "ai_score": 80
-            },
             {
               "ts": "2026-12-16T22:13:37.595458+00:00",
               "price_usd": 40.91,
@@ -36298,6 +36286,12 @@
               "price_usd": 45.17,
               "pnl_pct": 24.64,
               "ai_score": 80
+            },
+            {
+              "ts": "2026-12-31T20:59:03.116001+00:00",
+              "price_usd": 45.32,
+              "pnl_pct": 25.06,
+              "ai_score": 80
             }
           ],
           "initial_thesis": "Piattaforma tecnologica assicurativa a tre lati in iper-crescita, supportata dall'imminente inclusione catalizzatrice nel Russell 3000 Index. Fondamentali d'eccellenza con ricavi a +150,8% YoY ($728M TTM), FCF positivo di $249M e $220M di cassa netta priva di debito tossico.",
@@ -36306,12 +36300,12 @@
           "status": "APERTO",
           "created_at": "2026-12-10T04:29:38.448994+00:00",
           "peak_gain_pct": 28.95,
-          "raw_latest_price_usd": 45.17,
-          "latest_price_usd": 45.17,
-          "pnl_pct": 24.64,
-          "pnl_eur": 14.17,
-          "total_order_pnl_eur": 30.81,
-          "current_value_eur": 71.67,
+          "raw_latest_price_usd": 45.32,
+          "latest_price_usd": 45.32,
+          "pnl_pct": 25.06,
+          "pnl_eur": 14.41,
+          "total_order_pnl_eur": 31.05,
+          "current_value_eur": 71.91,
           "latest_ai_score": 80,
           "thesis_drift_status": "TESI_CONFERMATA"
         },
@@ -36554,19 +36548,13 @@
           "auto_registered": true,
           "take_profit_pct": 45.0,
           "stop_loss_pct": -18.0,
-          "last_live_price_usd": 43.61,
-          "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+          "last_live_price_usd": 43.62,
+          "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
           "last_alert_at": null,
           "price_history": [
-            {
-              "ts": "2026-12-16T07:05:11.102675+00:00",
-              "price_usd": 44.72,
-              "pnl_pct": -5.11,
-              "ai_score": 75
-            },
             {
               "ts": "2026-12-16T22:13:37.595458+00:00",
               "price_usd": 44.46,
@@ -36740,6 +36728,12 @@
               "price_usd": 43.61,
               "pnl_pct": -7.47,
               "ai_score": 75
+            },
+            {
+              "ts": "2026-12-31T20:59:03.116001+00:00",
+              "price_usd": 43.62,
+              "pnl_pct": -7.45,
+              "ai_score": 75
             }
           ],
           "initial_thesis": "1. Tesi Core: Helios Technologies, Inc. (HLIO) tratta a -57.51% dal picco post-IPO; driver principale: Crescita Ricavi YoY +4.3% vs Prezzo Scontato (-57.5% dal picco). 2. Sopravvivenza: Ricavi YoY a +4.3% con cassa di $72.6M e Cash Flow Positivo (Net Cash -$272.4M).",
@@ -36748,12 +36742,12 @@
           "status": "APERTO",
           "created_at": "2026-12-03T15:59:59.127934+00:00",
           "peak_gain_pct": 1.63,
-          "raw_latest_price_usd": 43.61,
-          "latest_price_usd": 43.61,
-          "pnl_pct": -7.47,
-          "pnl_eur": -5.97,
-          "total_order_pnl_eur": -5.97,
-          "current_value_eur": 74.03,
+          "raw_latest_price_usd": 43.62,
+          "latest_price_usd": 43.62,
+          "pnl_pct": -7.45,
+          "pnl_eur": -5.96,
+          "total_order_pnl_eur": -5.96,
+          "current_value_eur": 74.04,
           "latest_ai_score": 75,
           "thesis_drift_status": "TESI_CONFERMATA"
         },
@@ -36888,19 +36882,13 @@
           "auto_registered": true,
           "take_profit_pct": 45.0,
           "stop_loss_pct": -18.0,
-          "last_live_price_usd": 11.675,
-          "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+          "last_live_price_usd": 11.77,
+          "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
           "last_alert_at": null,
           "price_history": [
-            {
-              "ts": "2026-12-16T07:05:11.102675+00:00",
-              "price_usd": 11.21,
-              "pnl_pct": -7.89,
-              "ai_score": 77
-            },
             {
               "ts": "2026-12-16T22:13:37.595458+00:00",
               "price_usd": 11.01,
@@ -37074,6 +37062,12 @@
               "price_usd": 11.675,
               "pnl_pct": -4.07,
               "ai_score": 77
+            },
+            {
+              "ts": "2026-12-31T20:59:03.116001+00:00",
+              "price_usd": 11.77,
+              "pnl_pct": -3.29,
+              "ai_score": 77
             }
           ],
           "initial_thesis": "Piattaforma leader in digital forensics con catalizzatore asimmetrico nel passaggio al modello SaaS e integrazione di suite investigative basate su AI (Inseyets). Fondamentali eccellenti con $460M di cassa netta, FCF positivo a $131,4M, margini lordi all'82% e ricavi in espansione del +18,2% YoY senza burn rate.",
@@ -37082,12 +37076,12 @@
           "status": "APERTO",
           "created_at": "2026-12-03T15:16:23.345524+00:00",
           "peak_gain_pct": 0.0,
-          "raw_latest_price_usd": 11.675,
-          "latest_price_usd": 11.68,
-          "pnl_pct": -4.07,
-          "pnl_eur": -3.25,
-          "total_order_pnl_eur": -3.25,
-          "current_value_eur": 76.75,
+          "raw_latest_price_usd": 11.77,
+          "latest_price_usd": 11.77,
+          "pnl_pct": -3.29,
+          "pnl_eur": -2.63,
+          "total_order_pnl_eur": -2.63,
+          "current_value_eur": 77.37,
           "latest_ai_score": 77,
           "thesis_drift_status": "TESI_CONFERMATA"
         },
@@ -37109,19 +37103,13 @@
           "auto_registered": true,
           "take_profit_pct": 45.0,
           "stop_loss_pct": -18.0,
-          "last_live_price_usd": 15.225,
-          "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+          "last_live_price_usd": 15.255,
+          "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
           "last_alert_at": null,
           "price_history": [
-            {
-              "ts": "2026-12-16T07:05:11.102675+00:00",
-              "price_usd": 15.425,
-              "pnl_pct": 0.82,
-              "ai_score": 78
-            },
             {
               "ts": "2026-12-16T22:13:37.595458+00:00",
               "price_usd": 15.86,
@@ -37295,6 +37283,12 @@
               "price_usd": 15.225,
               "pnl_pct": -0.49,
               "ai_score": 78
+            },
+            {
+              "ts": "2026-12-31T20:59:03.116001+00:00",
+              "price_usd": 15.255,
+              "pnl_pct": -0.29,
+              "ai_score": 78
             }
           ],
           "initial_thesis": "1. Tesi Core: Nurix Therapeutics, Inc. (NRIX) tratta a -70.79% dal picco post-IPO; driver principale: Crescita Ricavi YoY +8426.3% vs Prezzo Scontato (-70.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +8426.3% con cassa di $1.05B e Cash Flow Positivo (Net Cash $982.9M).",
@@ -37303,12 +37297,12 @@
           "status": "APERTO",
           "created_at": "2026-12-03T15:16:22.908783+00:00",
           "peak_gain_pct": 7.25,
-          "raw_latest_price_usd": 15.225,
-          "latest_price_usd": 15.22,
-          "pnl_pct": -0.49,
-          "pnl_eur": -0.39,
-          "total_order_pnl_eur": -0.39,
-          "current_value_eur": 79.61,
+          "raw_latest_price_usd": 15.255,
+          "latest_price_usd": 15.26,
+          "pnl_pct": -0.29,
+          "pnl_eur": -0.24,
+          "total_order_pnl_eur": -0.24,
+          "current_value_eur": 79.76,
           "latest_ai_score": 78,
           "thesis_drift_status": "ATTENZIONE_DILUIZIONE"
         },
@@ -37331,18 +37325,12 @@
           "take_profit_pct": 45.0,
           "stop_loss_pct": -18.0,
           "last_live_price_usd": 3.46,
-          "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+          "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
           "closed_at": null,
           "close_reason": null,
           "last_alert_reason": null,
           "last_alert_at": null,
           "price_history": [
-            {
-              "ts": "2026-12-16T07:05:11.102675+00:00",
-              "price_usd": 3.42,
-              "pnl_pct": -12.76,
-              "ai_score": 81
-            },
             {
               "ts": "2026-12-16T22:13:37.595458+00:00",
               "price_usd": 3.47,
@@ -37513,6 +37501,12 @@
             },
             {
               "ts": "2026-12-31T20:46:20.258407+00:00",
+              "price_usd": 3.46,
+              "pnl_pct": -11.73,
+              "ai_score": 81
+            },
+            {
+              "ts": "2026-12-31T20:59:03.116001+00:00",
               "price_usd": 3.46,
               "pnl_pct": -11.73,
               "ai_score": 81
@@ -38860,10 +38854,10 @@
         "monthly_slots_remaining": 0,
         "monthly_allocated_eur": 895.0,
         "total_invested_eur": 607.5,
-        "total_current_value_eur": 574.48,
-        "total_pnl_eur": -33.02,
-        "total_pnl_pct": -5.44,
-        "unrealized_pnl_eur": -33.02,
+        "total_current_value_eur": 575.48,
+        "total_pnl_eur": -32.02,
+        "total_pnl_pct": -5.27,
+        "unrealized_pnl_eur": -32.02,
         "realized_pnl_eur": 18.37,
         "open_count": 7,
         "closed_count": 8,
@@ -38873,13 +38867,13 @@
         "portfolio_roi_target_pct": 20.0,
         "portfolio_target_eur": 1200.0,
         "paper_cash_available_eur": 410.87,
-        "paper_total_equity_eur": 985.35,
-        "paper_total_roi_pct": -1.46,
+        "paper_total_equity_eur": 986.35,
+        "paper_total_roi_pct": -1.36,
         "paper_open_count": 7,
         "paper_closed_count": 8,
         "paper_invested_eur": 607.5,
-        "paper_current_value_eur": 574.48,
-        "paper_unrealized_pnl_eur": -33.02,
+        "paper_current_value_eur": 575.48,
+        "paper_unrealized_pnl_eur": -32.02,
         "paper_realized_pnl_eur": 18.37,
         "paper_win_rate_pct": 62.5
       }

@@ -53209,18 +53209,12 @@
       "take_profit_pct": 45.0,
       "stop_loss_pct": -18.0,
       "last_live_price_usd": 3.46,
-      "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+      "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-16T07:05:11.102675+00:00",
-          "price_usd": 3.42,
-          "pnl_pct": -12.76,
-          "ai_score": 81
-        },
         {
           "ts": "2026-12-16T22:13:37.595458+00:00",
           "price_usd": 3.47,
@@ -53394,6 +53388,12 @@
           "price_usd": 3.46,
           "pnl_pct": -11.73,
           "ai_score": 81
+        },
+        {
+          "ts": "2026-12-31T20:59:03.116001+00:00",
+          "price_usd": 3.46,
+          "pnl_pct": -11.73,
+          "ai_score": 81
         }
       ],
       "initial_thesis": "1. Tesi Core: Auna SA (AUNA) tratta a -63.87% dal picco post-IPO; driver principale: Crescita Ricavi YoY +18.6% vs Prezzo Scontato (-63.9% dal picco). 2. Sopravvivenza: Ricavi YoY a +18.6% con cassa di $616.6M e Cash Flow Positivo (Net Cash -$3.18B).",
@@ -53420,19 +53420,13 @@
       "auto_registered": true,
       "take_profit_pct": 45.0,
       "stop_loss_pct": -18.0,
-      "last_live_price_usd": 15.225,
-      "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+      "last_live_price_usd": 15.255,
+      "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-16T07:05:11.102675+00:00",
-          "price_usd": 15.425,
-          "pnl_pct": 0.82,
-          "ai_score": 78
-        },
         {
           "ts": "2026-12-16T22:13:37.595458+00:00",
           "price_usd": 15.86,
@@ -53606,6 +53600,12 @@
           "price_usd": 15.225,
           "pnl_pct": -0.49,
           "ai_score": 78
+        },
+        {
+          "ts": "2026-12-31T20:59:03.116001+00:00",
+          "price_usd": 15.255,
+          "pnl_pct": -0.29,
+          "ai_score": 78
         }
       ],
       "initial_thesis": "1. Tesi Core: Nurix Therapeutics, Inc. (NRIX) tratta a -70.79% dal picco post-IPO; driver principale: Crescita Ricavi YoY +8426.3% vs Prezzo Scontato (-70.8% dal picco). 2. Sopravvivenza: Ricavi YoY a +8426.3% con cassa di $1.05B e Cash Flow Positivo (Net Cash $982.9M).",
@@ -53632,19 +53632,13 @@
       "auto_registered": true,
       "take_profit_pct": 45.0,
       "stop_loss_pct": -18.0,
-      "last_live_price_usd": 11.675,
-      "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+      "last_live_price_usd": 11.77,
+      "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-16T07:05:11.102675+00:00",
-          "price_usd": 11.21,
-          "pnl_pct": -7.89,
-          "ai_score": 77
-        },
         {
           "ts": "2026-12-16T22:13:37.595458+00:00",
           "price_usd": 11.01,
@@ -53818,6 +53812,12 @@
           "price_usd": 11.675,
           "pnl_pct": -4.07,
           "ai_score": 77
+        },
+        {
+          "ts": "2026-12-31T20:59:03.116001+00:00",
+          "price_usd": 11.77,
+          "pnl_pct": -3.29,
+          "ai_score": 77
         }
       ],
       "initial_thesis": "Piattaforma leader in digital forensics con catalizzatore asimmetrico nel passaggio al modello SaaS e integrazione di suite investigative basate su AI (Inseyets). Fondamentali eccellenti con $460M di cassa netta, FCF positivo a $131,4M, margini lordi all'82% e ricavi in espansione del +18,2% YoY senza burn rate.",
@@ -53948,19 +53948,13 @@
       "auto_registered": true,
       "take_profit_pct": 45.0,
       "stop_loss_pct": -18.0,
-      "last_live_price_usd": 43.61,
-      "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+      "last_live_price_usd": 43.62,
+      "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-16T07:05:11.102675+00:00",
-          "price_usd": 44.72,
-          "pnl_pct": -5.11,
-          "ai_score": 75
-        },
         {
           "ts": "2026-12-16T22:13:37.595458+00:00",
           "price_usd": 44.46,
@@ -54133,6 +54127,12 @@
           "ts": "2026-12-31T20:46:20.258407+00:00",
           "price_usd": 43.61,
           "pnl_pct": -7.47,
+          "ai_score": 75
+        },
+        {
+          "ts": "2026-12-31T20:59:03.116001+00:00",
+          "price_usd": 43.62,
+          "pnl_pct": -7.45,
           "ai_score": 75
         }
       ],
@@ -54372,19 +54372,13 @@
       "auto_registered": true,
       "take_profit_pct": 45.0,
       "stop_loss_pct": 0.0,
-      "last_live_price_usd": 45.17,
-      "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+      "last_live_price_usd": 45.32,
+      "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-16T07:05:11.102675+00:00",
-          "price_usd": 41.35,
-          "pnl_pct": 14.1,
-          "ai_score": 80
-        },
         {
           "ts": "2026-12-16T22:13:37.595458+00:00",
           "price_usd": 40.91,
@@ -54558,6 +54552,12 @@
           "price_usd": 45.17,
           "pnl_pct": 24.64,
           "ai_score": 80
+        },
+        {
+          "ts": "2026-12-31T20:59:03.116001+00:00",
+          "price_usd": 45.32,
+          "pnl_pct": 25.06,
+          "ai_score": 80
         }
       ],
       "initial_thesis": "Piattaforma tecnologica assicurativa a tre lati in iper-crescita, supportata dall'imminente inclusione catalizzatrice nel Russell 3000 Index. Fondamentali d'eccellenza con ricavi a +150,8% YoY ($728M TTM), FCF positivo di $249M e $220M di cassa netta priva di debito tossico.",
@@ -54584,19 +54584,13 @@
       "auto_registered": true,
       "take_profit_pct": 45.0,
       "stop_loss_pct": -18.0,
-      "last_live_price_usd": 137.8,
-      "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+      "last_live_price_usd": 137.445,
+      "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-16T07:05:11.102675+00:00",
-          "price_usd": 141.85,
-          "pnl_pct": -2.96,
-          "ai_score": 77
-        },
         {
           "ts": "2026-12-16T22:13:37.595458+00:00",
           "price_usd": 146.98,
@@ -54770,6 +54764,12 @@
           "price_usd": 137.8,
           "pnl_pct": -5.73,
           "ai_score": 77
+        },
+        {
+          "ts": "2026-12-31T20:59:03.116001+00:00",
+          "price_usd": 137.445,
+          "pnl_pct": -5.98,
+          "ai_score": 77
         }
       ],
       "initial_thesis": "Piattaforma BNPL ad alta trazione con espansione commerciale convalidata da accordi 8-K e forte leva operativa sui pagamenti rateali. Solidità finanziaria provata da 91,9M$ di Free Cash Flow TTM, ricavi in crescita del +42,6% YoY e piena autosufficienza di cassa.",
@@ -54796,19 +54796,13 @@
       "auto_registered": true,
       "take_profit_pct": 45.0,
       "stop_loss_pct": -18.0,
-      "last_live_price_usd": 2.84,
-      "last_monitored_at": "2026-12-31T20:46:20.258407+00:00",
+      "last_live_price_usd": 2.8452,
+      "last_monitored_at": "2026-12-31T20:59:03.116001+00:00",
       "closed_at": null,
       "close_reason": null,
       "last_alert_reason": null,
       "last_alert_at": null,
       "price_history": [
-        {
-          "ts": "2026-12-16T07:05:11.102675+00:00",
-          "price_usd": 3.05,
-          "pnl_pct": -10.82,
-          "ai_score": 86
-        },
         {
           "ts": "2026-12-16T22:13:37.595458+00:00",
           "price_usd": 3.33,
@@ -54981,6 +54975,12 @@
           "ts": "2026-12-31T20:46:20.258407+00:00",
           "price_usd": 2.84,
           "pnl_pct": -16.96,
+          "ai_score": 86
+        },
+        {
+          "ts": "2026-12-31T20:59:03.116001+00:00",
+          "price_usd": 2.8452,
+          "pnl_pct": -16.81,
           "ai_score": 86
         }
       ],
@@ -60225,7 +60225,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-31T20:46:23.290722+00:00",
+  "updated_at": "2026-12-31T20:59:05.701233+00:00",
   "autopilot_config": {
     "enabled": true,
     "background_monitor_enabled": false,
@@ -60268,6 +60268,17 @@
     "reentry_cooldown_days": 14
   },
   "autopilot_logs": [
+    {
+      "id": "a7ff12ac",
+      "ts": "2026-12-31T20:59:05.685378+00:00",
+      "action": "MONITOR_CHECK",
+      "ticker": "TMS,SEZL,LIFE,HLIO,CLBT,NRIX,AUNA",
+      "summary": "Monitorate 7 posizioni aperte (7 quote aggiornate, 0 TP1 parziali, 0 chiusure).",
+      "details": {
+        "checked_count": 7,
+        "rescan_ai": false
+      }
+    },
     {
       "id": "7b4b4a35",
       "ts": "2026-12-31T20:46:23.200746+00:00",
@@ -61013,17 +61024,6 @@
         "order_id": "ba369b78",
         "score": 86,
         "price_usd": 3.42
-      }
-    },
-    {
-      "id": "ddbd3cd6",
-      "ts": "2026-12-11T06:46:28.193825+00:00",
-      "action": "MONITOR_CHECK",
-      "ticker": "SEZL,LIFE,ASPI,HLIO,TMS,CLBT,NRIX,AUNA,EMBC,TMDX,DAVE,RKLB,RDW,ASTS",
-      "summary": "Monitorate 14 posizioni aperte (14 quote aggiornate, 0 TP1 parziali, 2 chiusure).",
-      "details": {
-        "checked_count": 14,
-        "rescan_ai": false
       }
     }
   ]
